@@ -729,6 +729,25 @@
     "Grizzlies": {
       "busca": "Memphis Grizzlies",
       "esporte": "nba"
+    },
+    "Toluca": {
+      "busca": "Toluca",
+      "esporte": "futebol",
+      "pais": "Mexico"
+    },
+    "Leeds": {
+      "busca": "Leeds United",
+      "esporte": "futebol",
+      "pais": "England"
+    },
+    "Fulham": {
+      "busca": "Fulham",
+      "esporte": "futebol",
+      "pais": "England"
+    },
+    "Ravens": {
+      "busca": "Baltimore Ravens",
+      "esporte": "nfl"
     }
   }
 }
