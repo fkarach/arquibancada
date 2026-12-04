@@ -748,6 +748,41 @@
     "Ravens": {
       "busca": "Baltimore Ravens",
       "esporte": "nfl"
+    },
+    "Espanyol": {
+      "busca": "Espanyol",
+      "esporte": "futebol",
+      "pais": "Spain"
+    },
+    "Getafe": {
+      "busca": "Getafe",
+      "esporte": "futebol",
+      "pais": "Spain"
+    },
+    "Levante": {
+      "busca": "Levante",
+      "esporte": "futebol",
+      "pais": "Spain"
+    },
+    "Valencia": {
+      "busca": "Valencia",
+      "esporte": "futebol",
+      "pais": "Spain"
+    },
+    "Lens": {
+      "busca": "Lens",
+      "esporte": "futebol",
+      "pais": "France"
+    },
+    "Porto": {
+      "busca": "FC Porto",
+      "esporte": "futebol",
+      "pais": "Portugal"
+    },
+    "The One": {
+      "busca": "The One",
+      "esporte": "esports",
+      "buscar": false
     }
   }
 }
