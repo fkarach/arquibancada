@@ -51,6 +51,7 @@
     "Crystal Palace": "https://r2.thesportsdb.com/images/media/team/badge/ia6i3m1656014992.png/small",
     "Deportivo La Coruña": "https://r2.thesportsdb.com/images/media/team/badge/js3j841783013173.png/small",
     "Eagles": "https://r2.thesportsdb.com/images/media/team/badge/pnpybf1515852421.png/small",
+    "Espanyol": "https://r2.thesportsdb.com/images/media/team/badge/867nzz1681703222.png/small",
     "Estudiantes": "https://r2.thesportsdb.com/images/media/team/badge/pf08dq1760634366.png/small",
     "Everton": "https://r2.thesportsdb.com/images/media/team/badge/eqayrf1523184794.png/small",
     "Flamengo": "https://r2.thesportsdb.com/images/media/team/badge/syptwx1473538074.png/small",
@@ -59,6 +60,7 @@
     "Freiburg": "https://r2.thesportsdb.com/images/media/team/badge/urwtup1473453288.png/small",
     "Frosinone": "https://r2.thesportsdb.com/images/media/team/badge/a7xa151603170120.png/small",
     "Fulham": "https://r2.thesportsdb.com/images/media/team/badge/xwwvyt1448811086.png/small",
+    "Getafe": "https://r2.thesportsdb.com/images/media/team/badge/eyh2891655594452.png/small",
     "Giants": "https://r2.thesportsdb.com/images/media/team/badge/i9muak1784751331.png/small",
     "Grizzlies": "https://r2.thesportsdb.com/images/media/team/badge/v44qp21778197640.png/small",
     "Grêmio": "https://r2.thesportsdb.com/images/media/team/badge/uvpwyt1473538089.png/small",
@@ -77,6 +79,8 @@
     "Lakers": "https://r2.thesportsdb.com/images/media/team/badge/d8uoxw1714254511.png/small",
     "Lazio": "https://r2.thesportsdb.com/images/media/team/badge/rwqyvs1448806608.png/small",
     "Leeds": "https://r2.thesportsdb.com/images/media/team/badge/jcgrml1756649030.png/small",
+    "Lens": "https://r2.thesportsdb.com/images/media/team/badge/3pxoum1598797195.png/small",
+    "Levante": "https://r2.thesportsdb.com/images/media/team/badge/xwtxsx1473503739.png/small",
     "Leverkusen": "https://r2.thesportsdb.com/images/media/team/badge/3x9k851726760113.png/small",
     "Lions": "https://r2.thesportsdb.com/images/media/team/badge/lgsgkr1546168257.png/small",
     "Liverpool": "https://r2.thesportsdb.com/images/media/team/badge/kfaher1737969724.png/small",
@@ -130,6 +134,7 @@
     "Toluca": "https://r2.thesportsdb.com/images/media/team/badge/y64wy91523913186.png/small",
     "Tottenham": "https://r2.thesportsdb.com/images/media/team/badge/dfyfhl1604094109.png/small",
     "Trail Blazers": "https://r2.thesportsdb.com/images/media/team/badge/umehtv1778226952.png/small",
+    "Valencia": "https://r2.thesportsdb.com/images/media/team/badge/dm8l6o1655594864.png/small",
     "Vasco": "https://r2.thesportsdb.com/images/media/team/badge/ynqlxo1630521109.png/small",
     "Vikings": "https://r2.thesportsdb.com/images/media/team/badge/nyp3ev1784722510.png/small",
     "Vila Nova": "https://r2.thesportsdb.com/images/media/team/badge/nwd4ns1740851638.png/small",
@@ -141,6 +146,7 @@
   },
   "sem_logo": [
     "FURIA",
-    "Lille"
+    "Lille",
+    "Porto"
   ]
 }
