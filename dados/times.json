@@ -783,6 +783,29 @@
       "busca": "The One",
       "esporte": "esports",
       "buscar": false
+    },
+    "Elche": {
+      "busca": "Elche",
+      "esporte": "futebol",
+      "pais": "Espanha"
+    },
+    "Nottingham Forest": {
+      "busca": "Nottingham Forest",
+      "esporte": "futebol",
+      "pais": "Inglaterra"
+    },
+    "Bucks": {
+      "busca": "Milwaukee Bucks",
+      "esporte": "nba"
+    },
+    "Suns": {
+      "busca": "Phoenix Suns",
+      "esporte": "nba"
+    },
+    "Spirit": {
+      "busca": "Team Spirit",
+      "esporte": "esports",
+      "buscar": false
     }
   }
 }
