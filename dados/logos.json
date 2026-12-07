@@ -29,6 +29,7 @@
     "Brighton": "https://r2.thesportsdb.com/images/media/team/badge/ywypts1448810904.png/small",
     "Broncos": "https://r2.thesportsdb.com/images/media/team/badge/zy3m9v1784718707.png/small",
     "Browns": "https://r2.thesportsdb.com/images/media/team/badge/g7qhkz1784717593.png/small",
+    "Bucks": "https://r2.thesportsdb.com/images/media/team/badge/olhug01621594702.png/small",
     "Bulls": "https://r2.thesportsdb.com/images/media/team/badge/ehq8l31778197349.png/small",
     "CRB": "https://r2.thesportsdb.com/images/media/team/badge/vpypuq1472069179.png/small",
     "Cavaliers": "https://r2.thesportsdb.com/images/media/team/badge/pch9ct1778195828.png/small",
@@ -51,6 +52,7 @@
     "Crystal Palace": "https://r2.thesportsdb.com/images/media/team/badge/ia6i3m1656014992.png/small",
     "Deportivo La Coruña": "https://r2.thesportsdb.com/images/media/team/badge/js3j841783013173.png/small",
     "Eagles": "https://r2.thesportsdb.com/images/media/team/badge/pnpybf1515852421.png/small",
+    "Elche": "https://r2.thesportsdb.com/images/media/team/badge/e4vaw51655594332.png/small",
     "Espanyol": "https://r2.thesportsdb.com/images/media/team/badge/867nzz1681703222.png/small",
     "Estudiantes": "https://r2.thesportsdb.com/images/media/team/badge/pf08dq1760634366.png/small",
     "Everton": "https://r2.thesportsdb.com/images/media/team/badge/eqayrf1523184794.png/small",
@@ -127,6 +129,7 @@
     "Singapura": "https://r2.thesportsdb.com/images/media/team/badge/cpctsg1597743506.png/small",
     "Spurs": "https://r2.thesportsdb.com/images/media/team/badge/yc5qfx1781459158.png/small",
     "Steelers": "https://r2.thesportsdb.com/images/media/team/badge/2975411515853129.png/small",
+    "Suns": "https://r2.thesportsdb.com/images/media/team/badge/xfyknc1778198971.png/small",
     "São Paulo": "https://r2.thesportsdb.com/images/media/team/badge/sxpupx1473538135.png/small",
     "Texans": "https://r2.thesportsdb.com/images/media/team/badge/o71ce41784719551.png/small",
     "Thunder": "https://r2.thesportsdb.com/images/media/team/badge/bkhj5p1778199006.png/small",
@@ -147,6 +150,7 @@
   "sem_logo": [
     "FURIA",
     "Lille",
+    "Nottingham Forest",
     "Porto"
   ]
 }
