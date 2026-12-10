@@ -806,6 +806,15 @@
       "busca": "Team Spirit",
       "esporte": "esports",
       "buscar": false
+    },
+    "Kings": {
+      "busca": "Sacramento Kings",
+      "esporte": "nba"
+    },
+    "Mamelodi Sundowns": {
+      "busca": "Mamelodi Sundowns",
+      "esporte": "futebol",
+      "pais": "South Africa"
     }
   }
 }
