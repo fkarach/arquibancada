@@ -815,6 +815,21 @@
       "busca": "Mamelodi Sundowns",
       "esporte": "futebol",
       "pais": "South Africa"
+    },
+    "Brentford": {
+      "busca": "Brentford",
+      "esporte": "futebol",
+      "pais": "England"
+    },
+    "Capivariano": {
+      "busca": "Capivariano",
+      "esporte": "futebol",
+      "pais": "Brazil"
+    },
+    "NAVI": {
+      "busca": "Natus Vincere",
+      "esporte": "esports",
+      "buscar": false
     }
   }
 }
