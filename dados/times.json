@@ -830,6 +830,25 @@
       "busca": "Natus Vincere",
       "esporte": "esports",
       "buscar": false
+    },
+    "Elversberg": {
+      "busca": "SV Elversberg",
+      "esporte": "futebol",
+      "pais": "Germany"
+    },
+    "Frankfurt": {
+      "busca": "Eintracht Frankfurt",
+      "esporte": "futebol",
+      "pais": "Germany"
+    },
+    "Pelicans": {
+      "busca": "New Orleans Pelicans",
+      "esporte": "nba"
+    },
+    "Argentina": {
+      "busca": "Argentina",
+      "esporte": "handebol",
+      "buscar": false
     }
   }
 }
