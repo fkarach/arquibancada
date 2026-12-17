@@ -18,9 +18,11 @@ Lista única e livre. Nada é fixo: o Felipe adiciona, muda o nível ou remove p
 ## O que entra
 
 1. **`meu_time`:** todo evento do interesse. Time: todos os jogos. Atleta: toda prova em que está inscrito. Campeonato: todos os jogos relevantes, todo o mata-mata. Tema: tudo o que o `detalhe` descreve (ex.: "Brasil em grandes eventos" = seleções e atletas brasileiros em Copas do Mundo, inclusive a feminina, Olimpíadas, Pan, Mundiais e amistosos das seleções principais).
+   - **Clube não é "Brasil":** time de clube brasileiro (ex.: Sada Cruzeiro, Vôlei Renata) nunca entra por "Brasil em grandes eventos", em nenhum esporte. Clube só entra se for um interesse próprio ou pelas regras de uma modalidade seguida (ex.: final da Libertadores pelo `futebol`).
+   - **Vôlei:** só a seleção brasileira, masculina ou feminina, em grandes campeonatos (Olimpíadas, Mundial, Pan). Nunca clubes (Mundial de Clubes, Superliga, Sul-Americano) nem amistosos, nem como mega-evento da regra 4.
 2. **`silenciar`:** nunca entra, nem em mega-evento — a não ser que o evento também seja de um interesse `meu_time`.
 3. **`normal` (modalidades e campeonatos):** entram os mega-eventos e os jogos que passam na régua abaixo.
-4. **Mega-eventos, sempre:** finais (Copa do Brasil, Libertadores, Sul-Americana, Champions, Super Bowl, NBA Finals), todo GP de F1, cards numerados de UFC, eventos com brasileiro protagonista. Em eSports seguidos como modalidade: o Mundial a partir das quartas, playoffs e final do campeonato brasileiro, Majors a partir dos playoffs.
+4. **Mega-eventos, sempre:** finais (Copa do Brasil, Libertadores, Sul-Americana, Champions, Super Bowl, NBA Finals), todo GP de F1, cards numerados de UFC, eventos com brasileiro protagonista (atleta ou seleção; clube não conta). Em eSports seguidos como modalidade: o Mundial a partir das quartas, playoffs e final do campeonato brasileiro, Majors a partir dos playoffs.
 5. **Régua — demais jogos entram com 3 pontos ou mais:**
    - dá pra ver (TV aberta, YouTube ou um serviço de `servicos`): +2
    - os dois lados em boa fase (metade de cima da tabela/conferência): +2

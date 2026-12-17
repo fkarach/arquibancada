@@ -25,7 +25,8 @@
     "G3X/Kings League, seleção masculina e Rocket League: nada anunciado na janela (seleção e Rocket League conforme a atualização de 13/12). LoL: LEC abre em 15/1 e CBLOL em 23/1, sem mega-evento na janela. UFC e F1: sem evento numerado ou GP até 15/1, conforme o levantamento de 13/12.",
     "Supercopa da Espanha é de 2 a 6/2, na Turquia: fora da janela. Semifinais da Carabao Cup na semana de 11/1, sem confrontos nem datas definidos (sorteio em 17/12).",
     "Esqui: canal no Brasil segue sem confirmação para 2026/27; previsto pelo que a ESPN/Disney+ fez em 2025/26.",
-    "Páginas que falharam: Sheep Esports, Eurosport España e CBJ (convocação do judô)."
+    "Páginas que falharam: Sheep Esports, Eurosport España e CBJ (convocação do judô).",
+    "Ajuste de 17/12 a pedido do Felipe: saiu o Mundial de Clubes de vôlei. Vôlei só entra com a seleção em grandes campeonatos; clubes não contam como \"Brasil em grandes eventos\"."
   ],
   "fontes": [
     "https://webvolei.com.br/mundial-de-clubes-masculino-resultados-classificacao-e-proximos-jogos/",
@@ -115,59 +116,6 @@
   ],
   "eventos": [
     {
-      "id": "volei-2026-mcm-renata-foolad",
-      "esporte": "volei",
-      "categoria": {
-        "chave": "volei",
-        "sigla": "VOL",
-        "rotulo": "Vôlei"
-      },
-      "competicao": "Mundial de Clubes de vôlei masculino · grupo A",
-      "titulo": "Vôlei Renata x Foolad Sirjan",
-      "inicio": "2026-12-16T12:00:00-03:00",
-      "horario_definido": true,
-      "situacao": "agendado",
-      "inicio_anterior": null,
-      "local": "Silésia, Polônia (Katowice, Sosnowiec e Częstochowa)",
-      "onde_assistir": [
-        {
-          "canal": "sportv2",
-          "tipo": "tv_fechada",
-          "gratis": false,
-          "servico": "sportv"
-        },
-        {
-          "canal": "VBTV (Volleyball World)",
-          "tipo": "streaming",
-          "gratis": false,
-          "servico": "vbtv"
-        }
-      ],
-      "status_canal": "confirmado",
-      "origem_canal": "Web Vôlei (15/12): sportv2 e VBTV",
-      "meu_time": true,
-      "pontos": 5,
-      "motivos": [
-        "Mundial",
-        "clube brasileiro"
-      ],
-      "por_que_vale": [
-        "Os dois perderam na estreia em 15/12: Renata 1x3 Ziraat (Bruninho torceu o tornozelo direito) e Foolad 0x3 Zawiercie (Web Vôlei).",
-        "Só os dois primeiros de cada grupo vão à semifinal."
-      ],
-      "interesses": [
-        "brasil-grandes-eventos"
-      ],
-      "times": [
-        "Vôlei Renata",
-        "Foolad Sirjan"
-      ],
-      "monogramas": [
-        "REN",
-        "FOO"
-      ]
-    },
-    {
       "id": "int-2026-final",
       "esporte": "futebol",
       "competicao": "Copa Intercontinental · final",
@@ -226,58 +174,6 @@
       ]
     },
     {
-      "id": "volei-2026-mcm-jakarta-cruzeiro",
-      "esporte": "volei",
-      "categoria": {
-        "chave": "volei",
-        "sigla": "VOL",
-        "rotulo": "Vôlei"
-      },
-      "competicao": "Mundial de Clubes de vôlei masculino · grupo B",
-      "titulo": "Jakarta Bhayangkara x Sada Cruzeiro",
-      "inicio": "2026-12-16T13:00:00-03:00",
-      "horario_definido": true,
-      "situacao": "agendado",
-      "inicio_anterior": null,
-      "local": "Silésia, Polônia (Katowice, Sosnowiec e Częstochowa)",
-      "onde_assistir": [
-        {
-          "canal": "ge TV (YouTube)",
-          "tipo": "youtube",
-          "gratis": true
-        },
-        {
-          "canal": "VBTV (Volleyball World)",
-          "tipo": "streaming",
-          "gratis": false,
-          "servico": "vbtv"
-        }
-      ],
-      "status_canal": "confirmado",
-      "origem_canal": "Web Vôlei (15/12): ge TV e VBTV",
-      "meu_time": true,
-      "pontos": 5,
-      "motivos": [
-        "Mundial",
-        "clube brasileiro"
-      ],
-      "por_que_vale": [
-        "Cruzeiro perdeu do Perugia por 3 a 0 na estreia e ficou sem Wallace, com luxação no ombro; o Bhayangkara venceu o Al Ahly por 3 a 2 (Web Vôlei, 15/12).",
-        "Só os dois primeiros de cada grupo vão à semifinal."
-      ],
-      "interesses": [
-        "brasil-grandes-eventos"
-      ],
-      "times": [
-        "Jakarta Bhayangkara",
-        "Sada Cruzeiro"
-      ],
-      "monogramas": [
-        "JAK",
-        "CRU"
-      ]
-    },
-    {
       "id": "nba-2026-12-16-uta-chi",
       "esporte": "nba",
       "competicao": "NBA · temporada regular",
@@ -319,110 +215,6 @@
         "nba"
       ],
       "observacao": null
-    },
-    {
-      "id": "volei-2026-mcm-cruzeiro-alahly",
-      "esporte": "volei",
-      "categoria": {
-        "chave": "volei",
-        "sigla": "VOL",
-        "rotulo": "Vôlei"
-      },
-      "competicao": "Mundial de Clubes de vôlei masculino · grupo B",
-      "titulo": "Sada Cruzeiro x Al Ahly",
-      "inicio": "2026-12-17T13:00:00-03:00",
-      "horario_definido": true,
-      "situacao": "agendado",
-      "inicio_anterior": null,
-      "local": "Silésia, Polônia (Katowice, Sosnowiec e Częstochowa)",
-      "onde_assistir": [
-        {
-          "canal": "VBTV (Volleyball World)",
-          "tipo": "streaming",
-          "gratis": false,
-          "servico": "vbtv"
-        },
-        {
-          "canal": "Globoplay",
-          "tipo": "streaming",
-          "gratis": false,
-          "servico": "globoplay"
-        }
-      ],
-      "status_canal": "confirmado",
-      "origem_canal": "Volleyball World (18/11): ao vivo no VBTV; Antenados na TV (6/12) diz que o Globoplay cobre o Mundial masculino, sem detalhar jogos (por isso o Globoplay é a parte menos firme)",
-      "meu_time": true,
-      "pontos": 5,
-      "motivos": [
-        "Mundial",
-        "clube brasileiro"
-      ],
-      "por_que_vale": [
-        "Última rodada do grupo B; Cruzeiro (0 ponto) e Al Ahly (1) perderam na estreia (Web Vôlei, 15/12)."
-      ],
-      "interesses": [
-        "brasil-grandes-eventos"
-      ],
-      "times": [
-        "Sada Cruzeiro",
-        "Al Ahly"
-      ],
-      "monogramas": [
-        "CRU",
-        "AHL"
-      ]
-    },
-    {
-      "id": "volei-2026-mcm-renata-zawiercie",
-      "esporte": "volei",
-      "categoria": {
-        "chave": "volei",
-        "sigla": "VOL",
-        "rotulo": "Vôlei"
-      },
-      "competicao": "Mundial de Clubes de vôlei masculino · grupo A",
-      "titulo": "Vôlei Renata x Zawiercie",
-      "inicio": "2026-12-17T15:30:00-03:00",
-      "horario_definido": true,
-      "situacao": "agendado",
-      "inicio_anterior": null,
-      "local": "Silésia, Polônia (Katowice, Sosnowiec e Częstochowa)",
-      "onde_assistir": [
-        {
-          "canal": "VBTV (Volleyball World)",
-          "tipo": "streaming",
-          "gratis": false,
-          "servico": "vbtv"
-        },
-        {
-          "canal": "Globoplay",
-          "tipo": "streaming",
-          "gratis": false,
-          "servico": "globoplay"
-        }
-      ],
-      "status_canal": "confirmado",
-      "origem_canal": "Volleyball World (18/11): ao vivo no VBTV; Antenados na TV (6/12) diz que o Globoplay cobre o Mundial masculino, sem detalhar jogos (por isso o Globoplay é a parte menos firme)",
-      "meu_time": true,
-      "pontos": 6,
-      "motivos": [
-        "Mundial",
-        "clube brasileiro"
-      ],
-      "por_que_vale": [
-        "Última rodada do grupo A, contra o anfitrião polonês, que estreou com 3 a 0 no Foolad Sirjan (Web Vôlei, 15/12)."
-      ],
-      "interesses": [
-        "brasil-grandes-eventos"
-      ],
-      "times": [
-        "Vôlei Renata",
-        "Zawiercie"
-      ],
-      "monogramas": [
-        "REN",
-        "ZAW"
-      ]
     },
     {
       "id": "nba-2026-12-17-atl-den",
@@ -675,54 +467,6 @@
         "SEV",
         "RAC"
       ]
-    },
-    {
-      "id": "volei-2026-mcm-semifinais",
-      "esporte": "volei",
-      "categoria": {
-        "chave": "volei",
-        "sigla": "VOL",
-        "rotulo": "Vôlei"
-      },
-      "competicao": "Mundial de Clubes de vôlei masculino · semifinais",
-      "titulo": "Semifinais do Mundial de Clubes masculino",
-      "inicio": "2026-12-19T11:00:00-03:00",
-      "horario_definido": true,
-      "situacao": "agendado",
-      "inicio_anterior": null,
-      "local": "Silésia, Polônia (Katowice, Sosnowiec e Częstochowa)",
-      "onde_assistir": [
-        {
-          "canal": "VBTV (Volleyball World)",
-          "tipo": "streaming",
-          "gratis": false,
-          "servico": "vbtv"
-        },
-        {
-          "canal": "Globoplay",
-          "tipo": "streaming",
-          "gratis": false,
-          "servico": "globoplay"
-        }
-      ],
-      "status_canal": "confirmado",
-      "origem_canal": "Volleyball World (18/11): ao vivo no VBTV; Antenados na TV (6/12) diz que o Globoplay cobre o Mundial masculino, sem detalhar jogos (por isso o Globoplay é a parte menos firme)",
-      "meu_time": true,
-      "pontos": 6,
-      "motivos": [
-        "Mundial",
-        "mata-mata"
-      ],
-      "por_que_vale": [
-        "Passam os dois primeiros de cada grupo; Renata e Cruzeiro perderam na estreia em 15/12 e precisam reagir (Web Vôlei)."
-      ],
-      "interesses": [
-        "brasil-grandes-eventos"
-      ],
-      "monogramas": [
-        "VOL"
-      ],
-      "observacao": "Semifinais às 11h e 14h30 de Brasília (Antenados na TV, 6/12). Sada Cruzeiro e Vôlei Renata só jogam se ficarem entre os dois primeiros do grupo."
     },
     {
       "id": "pl-2026-r16-mci-hul",
@@ -1025,54 +769,6 @@
       "monogramas": [
         "LPB"
       ]
-    },
-    {
-      "id": "volei-2026-mcm-final",
-      "esporte": "volei",
-      "categoria": {
-        "chave": "volei",
-        "sigla": "VOL",
-        "rotulo": "Vôlei"
-      },
-      "competicao": "Mundial de Clubes de vôlei masculino · final",
-      "titulo": "Final do Mundial de Clubes masculino",
-      "inicio": "2026-12-20T14:00:00-03:00",
-      "horario_definido": true,
-      "situacao": "agendado",
-      "inicio_anterior": null,
-      "local": "Silésia, Polônia (Katowice, Sosnowiec e Częstochowa)",
-      "onde_assistir": [
-        {
-          "canal": "VBTV (Volleyball World)",
-          "tipo": "streaming",
-          "gratis": false,
-          "servico": "vbtv"
-        },
-        {
-          "canal": "Globoplay",
-          "tipo": "streaming",
-          "gratis": false,
-          "servico": "globoplay"
-        }
-      ],
-      "status_canal": "confirmado",
-      "origem_canal": "Volleyball World (18/11): ao vivo no VBTV; Antenados na TV (6/12) diz que o Globoplay cobre o Mundial masculino, sem detalhar jogos (por isso o Globoplay é a parte menos firme)",
-      "meu_time": true,
-      "pontos": 6,
-      "motivos": [
-        "Mundial",
-        "final"
-      ],
-      "por_que_vale": [
-        "Sada Cruzeiro divide com o Trentino o recorde de cinco títulos mundiais; um sexto o deixaria sozinho (Surto Olímpico)."
-      ],
-      "interesses": [
-        "brasil-grandes-eventos"
-      ],
-      "monogramas": [
-        "VOL"
-      ],
-      "observacao": "Disputa do bronze às 10h30 e final às 14h de Brasília (14h30 e 18h locais, WorldOfVolley), em Częstochowa. Sada Cruzeiro e Vôlei Renata só jogam se avançarem."
     },
     {
       "id": "laliga-2026-r17-get-lev",
