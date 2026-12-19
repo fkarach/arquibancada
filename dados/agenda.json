@@ -1,34 +1,217 @@
 {
   "versao": 2,
-  "atualizado_em": "2026-12-16T06:12:17-03:00",
-  "proxima_atualizacao": "2026-12-19T06:00:00-03:00",
+  "atualizado_em": "2026-12-19T06:10:42-03:00",
+  "proxima_atualizacao": "2026-12-22T06:00:00-03:00",
   "janela": {
-    "de": "2026-12-16",
-    "ate": "2027-01-15"
+    "de": "2026-12-19",
+    "ate": "2027-01-18"
   },
   "observacoes": [
-    "Atualização de 16/12: janela 16/12/2026 a 15/01/2027. Interesses sem mudança em seguindo.json (15, nenhum silenciado).",
-    "Saíram por já terem sido disputados: esqui-2026-valdisere-sl, cs2-2026-pgl-major-final, seriea-2026-r15-laz-rom, skate-2026-sls-super-crown-finais, ligue1-2026-r14-ren-mon, nfl-2026-w15-kc-cin, volei-2026-mcf-bronze, ligue1-2026-r14-lyo-mar, laliga-2026-r16-rma-osa, rl-2026-kickoff-final, nfl-2026-w15-lar-sf, nfl-2026-w15-nyg-sea, nba-2026-12-13-hou-chi, nfl-2026-w14-buf-gb, nba-2026-12-14-mia-chi, nfl-2026-w15-pit-jax, volei-2026-mcm-renata-ziraat, volei-2026-mcm-cruzeiro-perugia.",
-    "Resultados: FURIA 3x1 NAVI na final do PGL Major Singapura, primeiro Major de uma organização brasileira (Mais Esports); Seahawks 38x10 Giants; Bulls 115x107 Rockets e 120x125 Heat; Lucas Pinheiro Braathen venceu o slalom de Val d'Isère; Renata 1x3 Ziraat e Cruzeiro 0x3 Perugia no Mundial de Clubes.",
-    "Nenhum horário mudou e nenhum evento foi adiado nas fontes consultadas. Conflito resolvido: uma matéria do OA Sport pôs o super-G de Val Gardena em 19/12, mas o programa oficial (saslong.org) e outra matéria do mesmo site confirmam 18/12, 12h locais.",
-    "Canais confirmados: Renata x Foolad (sportv2, VBTV) e Bhayangkara x Cruzeiro (ge TV, VBTV), segundo o Web Vôlei. Nos jogos de 17/12 em diante do Mundial de Clubes a grade do sportv/ge TV não foi encontrada.",
-    "Premier (Sky Sports, 14/12, 15 jogos): Arsenal 34, City 28, Brighton 27, Liverpool 26, Brentford 25, Hull 24, Leeds 24, Chelsea 23, Villa 22, Newcastle 22, Bournemouth 22, Tottenham 20. Entraram City x Hull, Chelsea x Villa, Villa x Leeds e Villa x Liverpool; saíram Tottenham x Bournemouth (12º x 11º) e Brighton x Bournemouth (Bournemouth caiu para 11º).",
-    "Saiu Lens x PSG (Lens é 10º, fora da metade de cima: 2 pontos).",
-    "Régua do meio da semana: Bundesliga 16ª (12 a 14/1) com Bayern x Leverkusen e Elversberg x Frankfurt; Ligue 1 16ª com Marseille x Lille (15/1).",
-    "Pisos por semana (seg–dom), só com o que ainda está no arquivo: futebol europeu 14–20/12 = 8, 21–27/12 = 5, 28/12–3/1 = 12, 4–10/1 = 13, 11–15/1 = 3 (semana parcial). NFL 14–20/12 = 3 (mais Jaguars x Steelers, já disputado), 21–27/12 = 5, 28/12–3/1 = 4, 4–10/1 = 5; 11–15/1 sem jogos (wild card só a partir de 16/1). NBA 14–20/12 = 5, 21–27/12 = 5, 28/12–3/1 = 6, 4–10/1 = 7, 11–15/1 = 5 (dois com 2 pontos, pelo piso).",
-    "NBA: voltaram Nuggets x Hawks (17/12) e Timberwolves x Nuggets (31/12), porque os Nuggets voltaram à metade de cima do Oeste. Metade de cima = 7 primeiros de cada conferência. Classificação do StatMuse lida em 16/12.",
-    "NFL: semana 16 fechada em 14/12 (NFL Media): Bengals @ Colts e Commanders @ Vikings no sábado 26/12, ambos fora da régua. Semana 17 (Broncos @ Patriots) e semana 18 seguem sem dia e hora. Grade brasileira das semanas 15 a 18 não encontrada.",
-    "CazéTV, SBT, SportyNet e Xsports: nenhuma escolha por jogo encontrada para os jogos europeus até 16/12, exceto Brest x Marseille e Monaco x Nice listados na CazéTV pelo LiveSoccerTV. Leipzig x Dortmund sem canal brasileiro listado.",
-    "Palmeiras: entra Palmeiras x Santos (13/1), sem horário nem estádio. Depois: Primavera x Palmeiras (17/1) e Supercopa do Brasil Flamengo x Palmeiras (24/1), fora da janela. Nenhum amistoso encontrado.",
-    "Brasil em grandes eventos: entram a estreia no Mundial de Handebol (14/1) e as etapas 3 a 5 do Dakar.",
-    "FURIA CS2: sem torneio até 15/1; a próxima é a PGL Bucareste, de 17 a 24/1 (Dust2 Brasil e Draft5).",
-    "G3X/Kings League, seleção masculina e Rocket League: nada anunciado na janela (seleção e Rocket League conforme a atualização de 13/12). LoL: LEC abre em 15/1 e CBLOL em 23/1, sem mega-evento na janela. UFC e F1: sem evento numerado ou GP até 15/1, conforme o levantamento de 13/12.",
-    "Supercopa da Espanha é de 2 a 6/2, na Turquia: fora da janela. Semifinais da Carabao Cup na semana de 11/1, sem confrontos nem datas definidos (sorteio em 17/12).",
-    "Esqui: canal no Brasil segue sem confirmação para 2026/27; previsto pelo que a ESPN/Disney+ fez em 2025/26.",
-    "Páginas que falharam: Sheep Esports, Eurosport España e CBJ (convocação do judô).",
-    "Ajuste de 17/12 a pedido do Felipe: saiu o Mundial de Clubes de vôlei. Vôlei só entra com a seleção em grandes campeonatos; clubes não contam como \"Brasil em grandes eventos\"."
+    "Atualização de 19/12: janela 19/12/2026 a 18/01/2027. Interesses sem mudança em seguindo.json (15, nenhum silenciado, nenhum novo).",
+    "Saíram por já terem sido disputados: int-2026-final, nba-2026-12-16-uta-chi, nba-2026-12-17-atl-den, esqui-2026-valgardena-sg, nba-2026-12-18-chi-sas.",
+    "Saíram pela régua (NBA, Denver caiu para 8º do Oeste e o piso fecha sem eles): nba-2026-12-24-den-lal, nba-2026-12-31-den-min, nba-2027-01-12-was-phi, nba-2027-01-15-gsw-atl.",
+    "Horários alterados: LaLiga 19ª rodada ganhou dia e hora — Elche x Getafe (8/1, 17h), Atlético x Racing (9/1, 10h) e Real Madrid x Levante (9/1, 17h) mudaram de data; os demais de 10/1 ganharam hora. Nenhum adiamento.",
+    "Pontos de interpretação: Celtics x Heat (Natal) entrou com 4 pontos contando +2 por briga direta pela liderança do Leste (1º x 3º, 1,5 jogo). Wild card da NFL entrou como um evento genérico por dia (16, 17 e 18/1), sem confrontos. Australian Open (chave principal a partir de 17/1, com João Fonseca e Thiago Wild) não entrou: tênis não é interesse e Grand Slam não está no detalhe de 'Brasil em grandes eventos'.",
+    "Resultado: 49ers 31 x 21 Chargers (quinta, 17/12); 49ers chegam a 13-1 (nfl.com).",
+    "Resultado: Bears @ Bills (19/12) e Browns @ Giants (20/12) ainda não foram jogados.",
+    "Resultado: Bulls 131 x 96 Jazz (16/12, Chicago): maior vitória do Bulls desde 2023; Buzelis 19 pts, Tre Jones 13 pts e 11 assist. (AP/TSN).",
+    "Resultado: Spurs 107 x 111 Bulls (18/12, San Antonio): Powell 24 pts e bola de 3 decisiva sobre Wembanyama; fim da série de 6 vitórias dos Spurs (KSAT/AP, ESPN recap).",
+    "Resultado: Recorde do Bulls: 12-15, 8º do Leste; 8 vitórias nos últimos 11 jogos (ESPN, 19/12; Daily Herald, 19/12).",
+    "Resultado: Copa Intercontinental, final (16/12, Doha): PSG 2 x 0 Mamelodi Sundowns, gols de Ferran Torres e Quentin Ndjantou; bicampeonato seguido do PSG. O Sundowns tinha eliminado o Palmeiras nos pênaltis (Al Jazeera, 16/12).",
+    "Resultado: Serie A, 16ª rodada (18/12): Frosinone 2 x 6 Lazio e Lecce 1 x 5 Inter; Lazio vai a 42 e Inter a 37 antes da Supercoppa entre as duas em 22/12 (TMW; Sky Sport Italia, 18/12).",
+    "Resultado: Bundesliga, 14ª rodada (18/12): Bayern 2 x 0 Werder Bremen (Luis Díaz e Upamecano); Bayern sobe a 2º, 1 ponto atrás do Dortmund (ZDF, 18/12).",
+    "Resultado: Coppa Italia, oitavas: Bologna 1 x 1 Palermo (Bologna nos pênaltis, 15/12) e Napoli 1 x 1 Fiorentina (Fiorentina 5 a 4 nos pênaltis, 16/12) (Sky Sport Italia).",
+    "Resultado: Carabao Cup: semifinais sorteadas em 17/12 — Everton x Manchester City (ida na casa do Everton na semana de 11/1) e Liverpool x Crystal Palace; voltas na semana de 1/2 (Man City; SI, 17/12).",
+    "Resultado: Copa del Rey: oitavas sorteadas em 18/12, jogo único de 5 a 7/1: Rayo Majadahonda x Atlético, CE Europa x Real Madrid, Antequera x Real Sociedad, Sporting x Barcelona, Tenerife x Sevilla, Castellón x Betis, Valencia x Alavés e Athletic x Deportivo (Deportes TVC, 18/12).",
+    "Resultado: Esqui: o super-G de Val Gardena (18/12) foi cancelado por neve e neblina após dois adiamentos, sem data de reposição (Ski Racing, 18/12). Lucas segue líder da geral: 580 pontos, 88 à frente de Odermatt, que foi 2º na descida de 17/12 vencida por Dominik Paris (Virgilio Sport, 17/12; Fanpage, 17/12).",
+    "Resultado: Judô, World Masters 1º dia (18/12): Shirlen Nascimento bronze nos -57kg; Rafaela Rodrigues 5ª nos -52kg; Natasha Ferreira, Gabriela Conceição, Sarah Souza, Michel Augusto e Ronald Lima eliminados (Jornal Opinião/ge, 18/12).",
+    "Resultado: Judô, 2º dia (19/12, em andamento): Nauana Silva (-70) na semifinal; Daniel Cargnin, Rafaela Silva e David Lima perderam nas quartas; Luana Carvalho, Guilherme de Oliveira e Kaillany Cardoso caíram na estreia (Olimpíada Todo Dia, 19/12).",
+    "Resultado: Nada relevante de 16 a 18/12 no grupo: futebol brasileiro em férias, FURIA parada desde o título do PGL Major Singapura (3x1 na NAVI, 13/12, HLTV); Kings Cup Brazil terminou em 1/12 com o título do Podpah Funkbol sobre o Dendele (kingsleague.pro).",
+    "Giants: 7-5-1, 1º da NFC East (Commanders 6-6-1, Cowboys 5-8, Eagles 4-9), 3º da NFC como líder de divisão, com duas derrotas seguidas (giants.com e FOX Sports, 19/12; Goal, 18/12). Jogos na janela: Browns (20/12, 15h), @ Lions (28/12, 22h15), @ Cowboys (3/1, 15h), Eagles (semana 18, 9 ou 10/1, sem horário) e eventual wild card (16–18/1).",
+    "Nenhum horário de jogo já listado mudou (nfl.com, 18–19/12). Flex da semana 17 (sábado 2/1) segue sem decisão; deve sair em 21–22/12. A semana 16 tem dois jogos de sábado 26/12 já definidos (Bengals @ Colts e Commanders @ Vikings, NFL Network nos EUA), ambos abaixo da régua (Colts 4-9; Commanders 6-6-1 fora da metade de cima da NFC, só 2 pontos), embora Commanders @ Vikings interesse aos Giants pela briga na divisão.",
+    "Piso NFL (3 por semana, seg–dom): 14–20/12 = 4 (a partir de 19/12); 21–27/12 = 5; 28/12–3/1 = 4; 4–10/1 = 5; 11–17/1 = 2 eventos genéricos de wild card (sábado e domingo, com 5 jogos ao todo). Não dá para chegar a 3 eventos sem inventar confrontos, porque a regra limita a um evento genérico por dia. A segunda 18/1 cai na semana seguinte.",
+    "Canais: a grade do sportv/ge TV da semana 15 saiu (Lance, 16/12; MKT Esportivo, 17/12). As grades brasileiras das semanas 16 a 18 (sportv, ge TV, ESPN) ainda não foram divulgadas em 19/12. Netflix confirmada só para os dois jogos de Natal e para o sábado da semana 18 (13h ET, confronto a definir) (Netflix Tudum). CazéTV não aparece em nenhuma fonte de NFL nesta temporada.",
+    "Conflito de fonte: Antenados (17/12) põe Bears @ Bills e Seahawks @ Eagles também no ge TV; Lance e MKT Esportivo só no sportv. O ge TV ficou fora de Bears @ Bills.",
+    "Seahawks @ Eagles (sábado 19/12, 19h, sportv) ficou fora porque os Eagles estão 4-9.",
+    "Classificação usada: ESPN (espn.com/nba/table), cópia de 19/12 06h13 UTC, após os jogos de 18/12. Top 7 Leste: BOS 20-8, PHI 19-9, MIA 18-9, ATL 16-10, DET 16-11, ORL 14-12, NYK 15-13. Top 7 Oeste: SAS 23-6, LAL 21-6, HOU 21-7, MIN 20-9, MEM 19-10, POR 16-11, DAL 15-11 (DEN 8º, 14-11).",
+    "Piso por semana (seg–dom): 14–20/12 = 5 (Bulls 14, 16, 18 já jogados + Bulls x Mavericks 19/12 + Celtics x Pistons 20/12; na janela a partir de 19/12 só 2); 21–27/12 = 5 (Bulls 21, 23, 26 + 76ers x Rockets + Celtics x Heat no Natal); 28/12–3/1 = 5 (Bulls 29, 30/12, 2/1 + Mavericks x Heat + Lakers x Rockets); 4–10/1 = 7 (5 do Bulls + Rockets x Timberwolves + Lakers x Celtics); 11–17/1 = 5 (Bulls 12, 14, 17 + Paris + Manchester); 18/1 (parcial) = 0.",
+    "18/1 (MLK Day, parcial): nenhum jogo passa a régua. Os melhores (76ers x Hawks 16h30, Timberwolves x Knicks 19h, Rockets x Grizzlies 21h30, todos top 7 x top 7) estão só na ESPN 2/Disney+ segundo o Hoops Brasil, com 2 pts (precisariam de 3 com a régua baixada). O próximo jogo do Bulls é em 19/1 (em Toronto), fora da janela.",
+    "Natal (25/12, todos na ESPN/Disney+ no Brasil, ABC/ESPN nos EUA): Spurs x Knicks 14h, Heat x Celtics 16h30, 76ers x Lakers 19h, Thunder x Timberwolves 22h, Nuggets x Warriors 0h30 de 26/12. Só Celtics x Heat entrou (4 pts, contando a briga direta pela liderança do Leste; se a curadoria não aceitar esse critério, o jogo fica com 2 pts e a semana 21–27/12 precisa manter Lakers x Nuggets de 24/12 pela régua baixada). Os demais têm 2 pts ou menos, fora dos serviços.",
+    "Conflito de canal no Natal: a Guaíra News (17/12) diz Prime Video para 76ers x Lakers; ESPN (via Hoop78, atualizado 16/12), Atleta Pro (17/12) e Hoops Brasil dizem ESPN/Disney+ para os cinco. Prevalece ESPN/Disney+.",
+    "Canal do Bulls: o calendário de TV apurado pelo Hoops Brasil (02/10) põe 4 jogos do Bulls na ESPN 2/Disney+ (26/12, 2/1, 4/1, 9/1). Foram marcados como 'previsto'; nem ESPN Brasil nem Prime Video publicaram grade oficial de janeiro (a Amazon, em 21/10, só citou Paris em 14/1 e jogos de 21 e 28/1). O Prime Video segue sem lista semanal; os jogos do Prime ficam como 'previsto' pelo Hoops Brasil.",
+    "Horários do Bulls conferidos contra NBA.com e ESPN: nenhuma mudança. Novo na janela: Bulls x Raptors 17/1, 17h30.",
+    "Mavericks x Heat (29/12) segue com 4 pts, mas Dallas está só meio jogo à frente de Denver; vale reconferir na próxima atualização.",
+    "Classificações usadas: Premier League após 15 rodadas — Arsenal 34, Man City 28, Brighton 27, Liverpool 26, Brentford 25, Hull 24, Leeds 24, Chelsea 23, Aston Villa 22, Newcastle 22, Bournemouth 22 (footballwebpages, atualizada 14/12).",
+    "LaLiga — Barcelona 48, Real Madrid 40, Atlético 35, Betis 31, Sevilla 26, Real Sociedad 25, Athletic 24, Villarreal 24, Alavés 21, Racing 21; zona: Getafe 13, Elche 12, Málaga 5 (FC Barcelona/futboltotal, 14/12). Rodada 17 começa hoje 19/12.",
+    "Serie A — Lazio 42 (16 j), Inter 37 (16 j), Milan 34, Roma 33, Como 32, Frosinone 27 (16 j), Juventus 24, Bologna 22, Atalanta 22, Napoli 20 (Sky Sport Italia, 18/12).",
+    "Bundesliga — Dortmund 30, Bayern 29 (14 j, após 2x0 no Werder em 18/12), Leverkusen 28, Freiburg 27, Leipzig 22, Frankfurt 20, Werder 19 (14 j), Elversberg 19 (sportschau após 13 rodadas + ZDF 18/12).",
+    "Ligue 1 após 14 rodadas (pausa até 2/1) — PSG 35, Marseille 27, Paris FC 24, Lyon 23, Monaco 23, Rennes 23, Lille 22, Lorient 22, Brest 21, Lens 20, Nice 20 (Foot Mercato, 18/12).",
+    "Piso de futebol europeu (4/semana seg–dom) batido em todas as semanas: 14–20/12: 9 jogos; 21–27/12: 6; 28/12–3/1: 13; 4–10/1: 13; 11–17/1: 13; 18/1 (seg, semana parcial): 1.",
+    "Topo de tabela que entra sempre: Bayern x Leverkusen (2º x 3º, 13/1) e Dortmund x Freiburg (1º x 4º, 16/1). Nenhum clássico da lista da curadoria cai na janela (Man United x Liverpool é 24/1; Monaco x PSG 30/1; Man City x Arsenal 31/1).",
+    "Champions: a 7ª rodada da fase de liga é em 19–20/1, logo após a janela; não há jogos da Champions de 19/12 a 18/1.",
+    "Copas: Supercoppa Italiana (22/12) já listada. Supercopa de España 2027 é em fevereiro, em Istambul (fora da janela). Copa del Rey (oitavas 5–7/1) passa na ESPN/Disney+ no Brasil (Revista Oeste, 16/12), sem dia/hora por jogo; nenhum confronto chega a 4 pontos (Sporting x Barcelona fica com 3). Carabao Cup: semis de ida na semana de 11/1, sem data e hora fechadas; Everton x City e Liverpool x Palace não chegam a 4 pontos sem canal grátis. Coppa Italia: Roma x Verona (12/1) e Milan x Monza (13/1) não pontuam. DFB-Pokal: sem jogos na janela (quartas em fevereiro).",
+    "Canais: CazéTV escolheu Man City x Hull (Premier) e Milan x Como (Serie A) como jogos grátis da rodada deste fim de semana; Leipzig x Dortmund aparece na Romário TV e Schalke x Gladbach na CazéTV (grades no LiveSoccerTV, 19/12). Para as rodadas seguintes da Premier e da Serie A a escolha grátis ainda não saiu. Lens x PSG (3/1) não está na grade da CazéTV.",
+    "Rodada 20 da LaLiga (16–18/1): LaLiga.com e footballwebpages mostram todos os jogos no domingo 17/1 sem horário (data-base); dia e hora podem mudar quando forem marcados.",
+    "Hull x Arsenal (16/1, 15h no Reino Unido) ainda não foi escolhido pela TV inglesa e pode mudar de horário.",
+    "Conflito de fonte: olhardigital lista Barcelona x Real Sociedad e Deportivo x Real Madrid em 20/12; a LaLiga e o futboltotal mantêm Barça x Real Sociedad no sábado 19/12, 21h na Espanha. Ficou o horário da LaLiga.",
+    "Ficaram de fora por pontos: Liverpool x Tottenham (19/12; Spurs 12º), Roma x Juventus (19/12; 9 pontos de distância, só ESPN/Disney+), Osasuna x Villarreal (19/12; Osasuna 12º), Arsenal x Man United (20/12; United 19º), Atalanta x Roma (15/1) e Lazio x Bologna (16/1) — apenas 2 pontos cada em canal que o Felipe não tem.",
+    "Piso semanal não se aplica a este grupo (pisos só de NBA, NFL e futebol). Contagem seg–dom: 14–20/12: 3 (judô 19 e 20, gigante de Alta Badia); 21–27/12: 2; 28/12–3/1: 3; 4–10/1: 4; 11–17/1: 9 (Dakar 2 a 6, ARG x BRA, FRA x BRA, super-G e slalom de Wengen); 18/1: 2 (Dakar 7, BRA x KUW).",
+    "World Masters de judô dividido: o id judo-2026-world-masters passa a ser o 2º dia (19/12, finais às 09h) e entra judo-2026-world-masters-d3 (20/12). O inicio muda de 18/12 (data) para 19/12 09h por divisão do evento, não por mudança de horário, por isso sem 'alterado'.",
+    "Canal do esqui em 2026/27 segue sem confirmação: nenhuma matéria de Val d'Isère cita emissora; XSports (TV aberta) só tem Sölden, Gurgl, Kitzbühel, Schladming e Saalbach (Portal Mídia Esporte, 24/10), todas fora da janela. Olympic Channel não apareceu em nenhuma fonte. Mantido ESPN/Disney+ como 'previsto'.",
+    "Inscrição de Lucas nos super-G de Bormio (29/12) e Wengen (15/1) não confirmada; a descida de Wengen (16/1) ficou de fora (ele não corre descida). Reposição do super-G de Val Gardena ainda sem data; se for marcada na janela, entra.",
+    "Dakar: conflito sobre a largada (Loulé, 29 km, segundo Atalayar/road2rally/Atleta Pro x Portimão, 22 km, segundo Motonline/Rio Times e uma manchete do Portugal Resident que não consegui abrir). Mantive Loulé. Marcelo Gastaldi e Cristiano Batista não aparecem na lista FIA de 15/12 citada pela Atleta Pro (que só cobre carros/SSV); não verifiquei a lista de motos/caminhões. Horários de largada das etapas não publicados.",
+    "Handebol: horário 14h de Brasília (18h CET) pode virar 14h30; transmissão 2027 no Brasil não anunciada.",
+    "Australian Open 2027: chave principal começa domingo 17/1 (Ministry of Sport); João Fonseca e Thiago Wild estão na chave principal (Metrópoles, 9/12; Tupi, 12/12); Bia Haddad Maia não citada. Datas das estreias dependem do sorteio (perto de 14–15/1). Tênis não é interesse e não proponho evento; se o editor quiser, a estreia de Fonseca em 17 ou 18/1 é o candidato.",
+    "Varredura sem outros eventos na janela: Mundial de piscina curta (1–6/12), SLS Super Crown (12–13/12), Mundial de levantamento de peso (out–nov) já passaram; seleção feminina de futebol não joga até fevereiro (amistosos de 2027 em fev–mar, abr e jun, Mixvale 16/10); circuito mundial de surfe (WSL) só começa em abril; Brasil fora da United Cup não verificado para 2027 (só achei a ausência de 2025).",
+    "Futebol brasileiro (piso 6, só Série A e copas): fora de temporada na janela inteira; o Brasileirão 2027 começa em 27/1 (O Liberal, calendário CBF). Piso não se aplica de 19/12 a 18/1.",
+    "Clássicos estaduais até 18/1: (1) São Paulo x Corinthians, Paulistão 3ª rodada, data-base domingo 17/1, horário/estádio/canal ainda não definidos (D'PontaNews 26/11) - só HBO Max garantido; passa na régua (clássico 2 + TV aberta/YouTube 2 = 4) apenas se Record ou CazéTV escolherem o jogo. (2) Cruzeiro x Atlético-MG, Mineiro 4ª rodada, domingo 17/1 às 17h, Mineirão (site do Atlético, 18/11; O Tempo) - sportv e Premiere têm todos os jogos dos dois; TV Globo/ge TV mostram jogos escolhidos (Máquina do Esporte, 18/12), sem confirmação para o clássico: com Globo/ge TV seria 4 pontos, só com sportv/Premiere fica em 2 e não entra. Não incluí nenhum como novo; vale reconferir na próxima atualização.",
+    "Sem clássico na janela: Carioca começa 13-14/1 e o primeiro clássico (Vasco x Botafogo) é 20-21/1 (Diário do Rio, 28/11); Gauchão começa 9/1 e o Gre-Nal é 20 ou 21/1, na Arena do Grêmio (Itatiaia, 10/12). Paulistão: Santos x São Paulo só em 20/1.",
+    "Palmeiras: FPF ainda não publicou a tabela detalhada do Paulistão 2027 (horários, estádios e emissoras por jogo) até 19/12; em 2026 ela saiu em sábado 20/12, então pode sair já na próxima atualização. Copinha (sub-20) e amistosos não incluídos, como pedido.",
+    "G3X / Kings League: a temporada 2026/27 da Kings League Brasil teve a Kings Cup Brazil (19/10 a 1/12, campeão Podpah). Não achei data de início da próxima competição da Kings League Brasil nem edição 2027 da Kings World Cup Nations (a página oficial só traz a de jan/2026). Nenhum jogo da G3X confirmado na janela.",
+    "LoL: nada de mega-evento na janela. LEC volta em 15/1 (temporada regular, não entra) e o CBLOL/Copa CBLOL 2027 começa em 23/1 (Sheep Esports); playoffs muito depois.",
+    "Rocket League: RLCS 2027 Club Kick-Off foi em Londres, 9-13/12 (Strafe); depois só ligas regionais online, sem Major nem playoffs do campeonato sul-americano na janela.",
+    "UFC: nenhum card numerado na janela. UFC 335 foi em 12/12; UFC 336 é em 30/1/2027, Toronto (Cageside Press). Em 16/1 há um Fight Night em Dallas (não numerado, Cageside Press), fora da regra.",
+    "F1: nenhum GP até 18/1; testes de pré-temporada em 24-27/2 no Bahrein, onde abre a temporada (formula1.com).",
+    "Seleção Brasileira masculina: sem jogo na janela; próximos amistosos previstos para a data FIFA de 22-30/3/2027, adversários a definir (Diário do Rio, 17/11).",
+    "Times: 'Primavera' é novo (EC Primavera, Indaiatuba); se o banco de logos não achar, trocar para buscar: false."
   ],
   "fontes": [
+    "https://www.nfl.com/schedules/2026/by-week/reg-15",
+    "https://www.nfl.com/schedules/2026/by-week/reg-16",
+    "https://www.nfl.com/schedules/2026/by-week/reg-17",
+    "https://www.nfl.com/schedules/2026/by-week/reg-18",
+    "https://www.nfl.com/news/2026-27-national-football-league-important-dates",
+    "https://fbschedules.com/nfl/nfl-playoffs-schedule.php",
+    "https://www.giants.com/team/standings/",
+    "https://www.foxsports.com/nfl/new-york-giants-team-standings",
+    "https://www.commanders.com/news/nfc-east-roundup-commanders-giants-eagles-cowboys-week-15",
+    "https://www.goal.com/br/not%C3%ADcias/onde-assistir-ao-vivo-a-new-york-giants-x-cleveland-browns-pela-nfl-giants-tentam-encerrar-sequencia-de-derrotas-transmissao-online-canais-de-tv-e-horario/blt692a73c90834c771",
+    "https://www.lance.com.br/mais-esportes/nfl-amplia-transmissao-na-globo-com-jogos-aos-sabados-no-sportv-e-ge-tv.html",
+    "https://www.mktesportivo.com/2026/12/sportv-amplia-transmissoes-da-nfl-e-passa-a-exibir-jogos-tambem-aos-sabados/",
+    "https://www.antenadosnatvestreaming.com/2026/12/nfl-sportv-getv-jogos-sabados-transmissoes.html",
+    "https://www.mktesportivo.com/2026/09/nfl-saiba-onde-assistir-as-partidas-da-temporada-2026-2027/",
+    "https://www.netflix.com/tudum/features/nfl-on-netflix-schedule",
+    "https://sports.yahoo.com/nfl/articles/nfl-1-week-saturday-flex-133025090.html",
+    "https://sportscal.io/blog/nfl-flex-schedule-2026",
+    "https://www.nba.com/team/1610612741/bulls/schedule",
+    "https://africa.espn.com/nba/team/schedule/_/name/chi/chicago",
+    "https://www.espn.com/nba/table",
+    "https://www.tsn.ca/nba/article/buzelis-scores-19-and-reserves-help-bulls-to-biggest-win-since-2023-over-jazz/",
+    "https://www.ksat.com/sports/2026/12/19/powells-24-points-helps-bulls-hold-off-wembanyama-harper-for-111-107-victory-to-snap-spurs-streak/",
+    "https://www.espn.com/nba/recap?gameId=401910144",
+    "https://www.dailyherald.com/2026/12/19/chicago-bulls-san-antonio-spurs-upset/",
+    "https://www.foxsports.com/stories/nba/2026-nba-christmas-games-schedule-matchups-start-times",
+    "https://www.espn.com/nba/story/_/id/50220519/nba-season-2026-2027-espn-abc-schedule",
+    "https://www.hoop78.com/artigos/jogos_de_natal_da_nba_2026_horarios_e_onde_assistir",
+    "https://www.atletapro.com.br/jogos-de-natal-nba-2026-horarios-onde-assistir/",
+    "https://www.guairanews.com/2026/12/17/nba-natal-2026-cinco-jogos-horarios-brasilia-lakers/",
+    "https://hoopsbrasil.com.br/nba-2026-27-calendario-de-transmissoes-da-tv-para-o-brasil/",
+    "https://hoopsbrasil.com.br/nba-2026-27-calendario-de-transmissoes-do-prime-video/",
+    "https://www.aboutamazon.com.br/noticias/entretenimento/nba-no-modo-prime-voltou-com-nova-programacao-e-comentarista-para-a-temporada-2026-27",
+    "https://www.nba.com/news/spurs-pelicans-nba-paris-nba-manchester-2027",
+    "https://www.cooplive.com/events/nba-regular-season-game-52tn",
+    "https://www.sportsmole.co.uk/basketball/san-antonio-spurs/feature/nba-schedule-2026-27-full-season-calendar-and-uk-tv-times_606480.html",
+    "https://lakersbrasil.com/onde-assistir-nba/",
+    "https://www.aljazeera.com/sports/2026/12/16/psg-beat-mamelodi-sundowns-to-retain-the-fifa-intercontinental-cup-in-qatar",
+    "https://www.footballwebpages.co.uk/league-table/premier-league",
+    "https://www.footballwebpages.co.uk/premier-league/fixtures-results/december",
+    "https://www.footballwebpages.co.uk/premier-league/fixtures-results/january",
+    "https://www.footballwebpages.co.uk/spanish-la-liga/fixtures-results/january",
+    "https://www.fcbarcelona.es/es/football/first-team/standings",
+    "https://futboltotal.futbol/league/la-liga/noticias/resumen-jornada-16-laliga-2026-27",
+    "https://www.laliga.com/partido/temporada-2026-2027-laliga-ea-sports-real-madrid-levante-ud-19",
+    "https://www.laliga.com/partido/temporada-2026-2027-laliga-ea-sports-elche-cf-getafe-cf-19",
+    "https://www.laliga.com/partido/temporada-2026-2027-laliga-ea-sports-atletico-de-madrid-r-racing-club-19",
+    "https://www.laliga.com/partido/temporada-2026-2027-laliga-ea-sports-atletico-de-madrid-real-sociedad-20",
+    "https://www.laliga.com/partido/temporada-2026-2027-laliga-ea-sports-villarreal-cf-deportivo-alaves-20",
+    "https://www.laliga.com/es-FR/partido/temporada-2026-2027-laliga-ea-sports-fc-barcelona-elche-cf-20",
+    "https://sport.sky.it/calcio/serie-a/classifica",
+    "https://www.tuttomercatoweb.com/calendario_classifica/serie_a",
+    "https://www.sosfanta.com/news/ufficiale-serie-a-date-orari-20a-21a-giornata/",
+    "https://www.juventus.com/en/news/articles/serie-a-2026-27-dates-and-kick-off-times-for-matchdays-20-and-21",
+    "https://www.inter.it/it/notizie/supercoppa-inter-lazio-supercoppa-italiana-dove-vederla-tv",
+    "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga/se121877/2026-2027/tabelle",
+    "https://www.zdfheute.de/sport/Bundesliga-26-27/12194236",
+    "https://anstosszeiten.de/bundesliga/spieltag-14/",
+    "https://anstosszeiten.de/bundesliga/spieltag-15/",
+    "https://anstosszeiten.de/bundesliga/spieltag-16/",
+    "https://anstosszeiten.de/bundesliga/spieltag-17/",
+    "https://www.bundesliga.com/pt/bundesliga/rodada/2026-2027/14/rb-leipzig-vs-borussia-dortmund/lineup",
+    "https://www.footmercato.net/ligue1/classement",
+    "https://www.maxifoot.fr/resultat-ligue-1.htm",
+    "https://ligue1.com/fr/articles/l1_article_5979-programmation-tv-de-la-j13-a-la-j18",
+    "https://www.livesoccertv.com/channels/cazetv/",
+    "https://www.livesoccertv.com/channels/romariotv/",
+    "https://www.livesoccertv.com/channels/canal-goat",
+    "https://www.livesoccertv.com/cs/channels/sbt-brazil/",
+    "https://www.livesoccertv.com/match/3767771/roma-vs-juventus/",
+    "https://www.brasil247.com/esporte/jogos-de-hoje-sabado-agenda-do-futebol-europeu-em-19-12/",
+    "https://olhardigital.com.br/esportes/futebol/jogos/19-12-2026/",
+    "https://sport.sky.it/calcio/coppa-italia/calendario-risultati",
+    "https://www.si.com/soccer/2026-27-carabao-cup-semifinal-draw-all-fixtures",
+    "https://www.mancity.com/news/mens/carabao-cup-semi-final-draw-2026-27-63933132",
+    "https://rfef.es/es/noticias/la-copa-del-rey-mapfre-sorteara-sus-octavos-de-final-el-18-de-diciembre",
+    "https://www.deportestvc.com/futbol-internacional/copa-del-rey-octavos-final-cruces-real-madrid-barcelona-2026-12-18",
+    "https://revistaoeste.com/esporte/arosa-atletico-de-madrid-onde-assistir-16-12-2026/",
+    "https://www.fcbarcelona.es/es/noticias/4623668/definidos-los-horarios-y-sedes-de-la-supercopa",
+    "https://skiracing.com/snowfall-and-fog-force-val-gardena-super-g-cancellation/",
+    "https://www.archysport.com/2026/12/heavy-snowfall-cancels-val-gardena-super-g-preventing-zabystran-title-defense/",
+    "https://www.virgilio.it/sport/sci-coppa-del-mondo-maschile-2026-27-classifica-generale-e-classifiche-di-specialita-977298",
+    "https://www.fanpage.it/sport/live/live-sci-alpino-oggi-la-discesa-maschile-in-val-gardena-in-diretta-tv-su-rai-2-e-in-streaming-a-che-ora-inizia-e-dove-vederla/",
+    "https://en.neveitalia.it/sport/scialpino/calendario",
+    "https://www.lauberhorn.ch/en/races/",
+    "https://en.wikipedia.org/wiki/2026%E2%80%9327_FIS_Alpine_Ski_World_Cup",
+    "https://www.portalmidiaesporte.com/2026/10/xsports-garante-direitos-da-copa-do-mundo-de-esqui-alpino-com-lucas-pinheiro-braathen.html",
+    "https://www.metropoles.com/esportes/lucas-pinheiro-vence-etapa-de-val-disere-da-copa-do-mundo-de-esqui-alpino",
+    "https://tvsimbrasil.com.br/brasil/esportes/noticia/2026/12/13/lucas-pinheiro-dobradinha-val-disere-lidera-copa-mundo",
+    "https://jornalopiniao.net/shirlen-nascimento-conquista-o-bronze-no-primeiro-dia-do-world-masters-de-judo",
+    "https://www.olimpiadatododia.com.br/judo/782246-world-masters-dushanbe-2026-brasil",
+    "https://cortedosesportes.com.br/world-masters-judo-2026-brasileiros-programacao-horarios-onde-assistir.html",
+    "https://road2rally.de/en/2026/10/31/dakar-2027-moves-to-portugal-and-morocco-the-route-at-a-glance/",
+    "https://www.atalayar.com/en/sports/2027-dakar-rally-official-route-between-portugal-and-morocco-key-dates-and-reasons-for-the-change-of-venue/20261030110854230172.html",
+    "https://www.atletapro.com.br/rally-dakar-2027-onde-assistir-datas-brasileiros/",
+    "https://www.atletapro.com.br/mundial-handebol-2027-jogos-do-brasil-onde-assistir/",
+    "https://handball2027.de/handball-wm-2027-spielplan/",
+    "https://www.ihf.info/media-center/news/match-schedule-confirmed-2027-ihf-mens-world-championship",
+    "https://ministryofsport.com/australian-open-2027-dates-confirmed-following-record-breaking-2026/",
+    "https://www.metropoles.com/esportes/sem-sinner-australian-open-2027-confirma-joao-fonseca-e-thiago-wild",
+    "https://www.tupi.fm/esportes/joao-fonseca-e-thiago-wild-garantem-vaga-na-chave-principal-do-australian-open-2027/",
+    "https://www.mixvale.com.br/2026/10/16/cbf-negocia-seis-amistosos-da-selecao-feminina-no-brasil-para-2027/",
+    "https://www.correiobraziliense.com.br/esportes/2026/11/7536281-selecao-brasileira-feminina-e-convocada-para-amistosos.html",
+    "https://www.cob.org.br/comunicacao/noticias/jogos-olimpicos-de-inverno-copa-do-mundo-da-fifa-e-dois-mundiais-no-brasil-confira-os-campeonatos-mundiais-de-esportes-olimpicos-em-2026",
+    "https://www.centauro.com.br/arena/artigo/esportes/sls-super-crown-2026",
+    "https://www.ezhejiang.gov.cn/2026-07/17/c_1198397.htm",
+    "https://www.redbull.com/br-pt/surfe-wsl-calendario-championship-tour-ct",
+    "https://www.paulistao2027.com.br/clubes/palmeiras/",
+    "https://dpontanews.com.br/esporte/fpf-divulga-tabela-do-paulistao-2027-confira-os-jogos-da-primeira-fase/",
+    "https://www.metropoles.com/esportes/federacao-detalha-tabela-do-paulistao-2027-confira-1a-rodada-e-classicos",
+    "https://auvaromaia.com/2026/11/25/fpf-divulga-tabela-do-paulistao-2027-veja-os-jogos-e-onde-assistir/",
+    "https://br.soccerway.com/noticias/futebol-paulista-fpf-divulga-tabela-detalhada-do-paulistao-veja-jogos-datas-e-horarios/Q1AgAGne",
+    "https://www.portalmidiaesporte.com/2026/12/fpf-divulga-tabela-da-copinha-2027-com-mais-jogos-na-record-e-possivel-saida-da-xsports.html",
+    "https://www.flashscore.com.br/noticias/quando-comecam-os-estaduais-de-2027-veja-as-datas-dos-principais-campeonatos-do-brasil/Gjy3cyNb/",
+    "https://diariodorio.com/esporte/2026/11/28/carioca-2027-ferj-divulga-tabela-completa-com-datas-dos-jogos-e-classicos-veja-os-confrontos.html",
+    "https://atletico.com.br/fmf-detalha-tabela-de-jogos-do-galo-no-mineiro-2027/",
+    "https://www.otempo.com.br/sports/cruzeiro/2026/11/18/campeonato-mineiro-classico-entre-cruzeiro-e-atletico-sera-na-disputado-na-quarta-rodada",
+    "https://maquinadoesporte.com.br/midia/globo-chega-a-acordo-com-fmf-para-transmitir-campeonato-mineiro-de-2027/",
+    "https://www.antenadosnatvestreaming.com/2026/12/campeonato-mineiro-2027-onde-assistir-globo-getv-sportv-premiere.html",
+    "https://www.itatiaia.com.br/esportes/futebol/futebol-nacional/campeonato-gaucho/quando-sera-o-grenal-pelo-gauchao-de-2027-veja-tabela-divulgada-pela-fgf/",
+    "https://www.hltv.org/team/8297/furia",
+    "https://cs2news.com/news/pgl-bucharest-2027-spirit-falcons-g2-furia-invites",
+    "https://www.talkesport.com/wiki/counter-strike/pgl-bucharest/2027/",
+    "https://www.strafe.com/news/read/all-16-cs2-teams-set-for-pgl-bucharest-2027/",
+    "https://gameoverdrive.com.br/furia-x-nemiga-final-pgl-masters-bucharest-2026/",
+    "https://kingsleague.pro/pt/brazil/noticias",
+    "https://kingsleague.pro/pt/brazil/noticias/podpah-funkbol-clube-campeao-kings-cup-brazil-2026",
+    "https://kingsleague.pro/en/kwc-nations/tournament",
+    "https://www.terra.com.br/esportes/kings-league/kings-league-esta-de-volta-veja-data-e-formato-da-competicao,696364ba4bf8b01ce2dfa342e5a4336ektkhnho0.html",
+    "https://www.sheepesports.com/en/articles/cblol-2027-comeca-em-23-de-janeiro-anuncia-riot/en",
+    "https://www.sheepesports.com/kr/articles/lec-returns-on-january-15-with-a-single-format-for-2027-and-no-more-best-of-ones/en",
+    "https://www.strafe.com/news/read/rlcs-club-kick-off-2027-all-you-need-to-know/",
+    "https://cagesidepress.com/2026/10/17/ufc-336-announced-for-toronto-on-january-30/",
+    "https://cagesidepress.com/2026/10/24/ufc-heads-back-to-dallas-on-january-16-2027/",
+    "https://www.formula1.com/en/latest/article/formula-1-reveals-calendar-for-2027-season-with-10-sprint-events.5J8ePLyjRuMyWEIDNUKgY4",
+    "https://diariodorio.com/esporte/2026/11/17/saiba-quando-o-brasil-volta-a-jogar.html",
+    "https://www.oliberal.com/esportes/brasileirao-de-2027-vai-comecar-em-27-de-janeiro-e-pausara-para-copa-feminina-veja-calendario-1.1179843",
     "https://webvolei.com.br/mundial-de-clubes-masculino-resultados-classificacao-e-proximos-jogos/",
     "https://www.365scores.com/pt-br/news/magazine/volei-renata-sada-cruzeiro-estreiam-derrota-mundial/",
     "https://www.olimpiadatododia.com.br/volei/780551-perugia-x-sada-cruzeiro-mundial-de-clubes-masculino-onde-assistir/",
@@ -59,10 +242,8 @@
     "https://lagrada.org/laliga-26-27-jornada-16-resultados-clasificacion-cronica-resumen-partidos-espanyol-celta-lunes/",
     "https://futbolweb.net/calendario-laliga-2026-2027/jornada/19",
     "https://www.bloooog.it/2026/12/12/serie-a-2026-2027-15a-giornata-risultati-classifica-marcatori-tabellini-e-statistiche/",
-    "https://anstosszeiten.de/bundesliga/spieltag-16/",
     "https://datencenter.dfb.de/de/competitions/bundesliga/seasons/2026-2027/matchday/16",
     "https://lepetitlillois.com/2026/12/14/losc-sort-places-europeennes-bilan-14e-journee/",
-    "https://www.livesoccertv.com/channels/cazetv/",
     "https://www.livesoccertv.com/match/borussia-dortmund-vs-rb-leipzig/657h9",
     "https://www.formatoposicional.com/supercopa-espana-2027-fechas-partidos-horarios/",
     "https://www.mancity.com/news/mens/carabao-cup-2026-27-semi-final-draw-explainer-63932855",
@@ -72,24 +253,17 @@
     "https://fpj.com.br/sao-paulo-tem-dez-judocas-entre-os-convocados-do-brasil-para-o-world-masters/",
     "https://www.oneracingapp.com/events/dakar-saudi-arabia-2027",
     "https://www.umnyadesertcamp.com/pt/blog/dakar-2027-marrocos-percurso-erg-chegaga-etapas/",
-    "https://www.sheepesports.com/en/articles/cblol-2027-comeca-em-23-de-janeiro-anuncia-riot/en",
     "https://www.vavel.com/en/data/laliga/fixtures/",
-    "https://www.footballwebpages.co.uk/spanish-la-liga/fixtures-results/january",
     "https://calciodangolo.com/serie-a-anticipi-posticipi-13-19-giornata-orari-tv/",
     "https://www.inter.it/en/news/supercoppa-italiana-inter-lazio-22-december-2026-san-siro",
     "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga/ma12194251/rb-leipzig_borussia-dortmund/info",
-    "https://anstosszeiten.de/bundesliga/spieltag-14/",
-    "https://ligue1.com/fr/articles/l1_article_5979-programmation-tv-de-la-j13-a-la-j18",
     "https://maquinadoesporte.com.br/midia/bundesliga-fecha-com-romario-tv-e-consolida-estrategia-multiplataforma-no-brasil/",
     "https://maquinadoesporte.com.br/midia/cazetv-transmitira-premier-league-em-acordo-com-espn/",
     "https://www.diariodepernambuco.com.br/esportes-dp/internacional/2026/08/11721857-onde-assistir-a-premier-league-2026-27-veja-a-divisao-de-transmissoes.html",
     "https://gameoverdrive.com.br/cazetv-todas-competicoes-campeonatos-transmissoes-2026/",
     "https://www.mktesportivo.com/2026/08/laliga-tera-jogos-transmitidos-pela-sportynet-apos-acordo-com-a-cazetv/",
     "https://www.sportcal.com/news/xsports-to-share-ligue-1-rights-with-cazetv-in-brazil/",
-    "https://africa.espn.com/nba/team/schedule/_/name/chi/chicago",
     "https://www.fanduel.com/research/2026-27-chicago-bulls-schedule-results-tv-channel",
-    "https://hoopsbrasil.com.br/nba-2026-27-calendario-de-transmissoes-do-prime-video/",
-    "https://www.hoop78.com/artigos/jogos_de_natal_da_nba_2026_horarios_e_onde_assistir",
     "https://www.portalmidiaesporte.com/2026/08/espn-jogos-nba-temporada-2026-27-semana-abertura-natal.html",
     "https://www.espn.com/nfl/schedule/_/week/15",
     "https://www.pro-football-reference.com/years/2026/week_17.htm",
@@ -107,7 +281,6 @@
     "https://motonline.com.br/noticia/veja-roteiro-do-dakar-2027-ira-passar/",
     "https://braziljournal.com/o-brasileiro-da-aston-martin-no-rally-dakar",
     "https://snowbrains.com/2026-27-fis-alpine-world-cup-calendar-men/",
-    "https://en.wikipedia.org/wiki/2026%E2%80%9327_FIS_Alpine_Ski_World_Cup",
     "https://www.schneehoehen.de/artikel/ski-weltcup-adelboden",
     "https://www.espn.com.br/artigo/_/id/16401418/lucas-pinheiro-braathen-hoje-slalom-horario-onde-assistir-ao-vivo-apos-ouro-copa-mundo-esqui-alpino",
     "https://www.elitesports.com/blogs/news/ufc-upcoming-fights-december-2026-february-2027",
@@ -115,155 +288,6 @@
     "https://www.planetf1.com/news/f1-2027-calendar-schedule-race-dates"
   ],
   "eventos": [
-    {
-      "id": "int-2026-final",
-      "esporte": "futebol",
-      "competicao": "Copa Intercontinental · final",
-      "titulo": "PSG x Mamelodi Sundowns",
-      "monogramas": [
-        "PSG",
-        "MAM"
-      ],
-      "inicio": "2026-12-16T13:00:00-03:00",
-      "horario_definido": true,
-      "situacao": "agendado",
-      "inicio_anterior": null,
-      "local": "Estádio Ahmad bin Ali, Al Rayyan (Catar)",
-      "onde_assistir": [
-        {
-          "canal": "TV Globo",
-          "tipo": "tv_aberta",
-          "gratis": true
-        },
-        {
-          "canal": "ge TV",
-          "tipo": "youtube",
-          "gratis": true
-        },
-        {
-          "canal": "CazéTV",
-          "tipo": "youtube",
-          "gratis": true
-        },
-        {
-          "canal": "sportv / Globoplay",
-          "tipo": "tv_fechada",
-          "gratis": false,
-          "servico": "globoplay"
-        }
-      ],
-      "status_canal": "confirmado",
-      "origem_canal": "Máquina do Esporte (15/12) e No Ataque (16/12): TV Globo, sportv, ge TV, CazéTV e Globoplay",
-      "meu_time": false,
-      "pontos": 6,
-      "motivos": [
-        "final de torneio da FIFA",
-        "TV aberta e YouTube"
-      ],
-      "por_que_vale": [
-        "Decisão da Copa Intercontinental: o PSG defende o título conquistado em 2025 contra o Flamengo, nos pênaltis (No Ataque, 16/12).",
-        "O Sundowns eliminou o Palmeiras nos pênaltis em 12/12; nenhum clube africano venceu o torneio (No Ataque)."
-      ],
-      "interesses": [
-        "futebol"
-      ],
-      "observacao": "O Palmeiras caiu na semifinal (Copa Challenger) em 12/12: 0x0 com prorrogação e 4x5 nos pênaltis; Ronwen Williams defendeu as cobranças de Gustavo Gómez e Felipe Anderson, e Carlos Miguel defendeu a de Arthur Sales. A final deixou de ser meu_time.",
-      "times": [
-        "PSG",
-        "Mamelodi Sundowns"
-      ]
-    },
-    {
-      "id": "nba-2026-12-16-uta-chi",
-      "esporte": "nba",
-      "competicao": "NBA · temporada regular",
-      "titulo": "Bulls x Jazz",
-      "times": [
-        "Bulls",
-        "Jazz"
-      ],
-      "monogramas": [
-        "CHI",
-        "UTA"
-      ],
-      "inicio": "2026-12-16T22:00:00-03:00",
-      "horario_definido": true,
-      "situacao": "agendado",
-      "inicio_anterior": null,
-      "local": "Chicago",
-      "onde_assistir": [
-        {
-          "canal": "NBA League Pass",
-          "tipo": "streaming",
-          "gratis": false,
-          "servico": "league_pass"
-        }
-      ],
-      "status_canal": "previsto",
-      "origem_canal": "regra de pacote: League Pass tem todos; fora do calendário do Prime Video (Hoops Brasil, 01/10) e sem jogo do Bulls na grade divulgada da ESPN/Disney+ (só a rodada de Natal foi publicada)",
-      "meu_time": true,
-      "pontos": 6,
-      "motivos": [
-        "meu time"
-      ],
-      "por_que_vale": [
-        "Jazz são 13º do Oeste (7-20); Bulls 9º do Leste (10-15) (StatMuse, 16/12).",
-        "O Bulls venceu os Rockets por 115 a 107 em 13/12 e perdeu do Heat por 125 a 120 em 14/12 (ESPN)."
-      ],
-      "interesses": [
-        "chicago-bulls",
-        "nba"
-      ],
-      "observacao": null
-    },
-    {
-      "id": "nba-2026-12-17-atl-den",
-      "esporte": "nba",
-      "competicao": "NBA · temporada regular",
-      "titulo": "Nuggets x Hawks",
-      "times": [
-        "Nuggets",
-        "Hawks"
-      ],
-      "monogramas": [
-        "DEN",
-        "ATL"
-      ],
-      "inicio": "2026-12-17T23:00:00-03:00",
-      "horario_definido": true,
-      "situacao": "agendado",
-      "inicio_anterior": null,
-      "local": "Denver",
-      "onde_assistir": [
-        {
-          "canal": "Prime Video",
-          "tipo": "streaming",
-          "gratis": false,
-          "servico": "prime_video"
-        },
-        {
-          "canal": "NBA League Pass",
-          "tipo": "streaming",
-          "gratis": false,
-          "servico": "league_pass"
-        }
-      ],
-      "status_canal": "previsto",
-      "origem_canal": "calendário do Prime 2026/27 apurado pelo Hoops Brasil (01/10, reconferido em 16/12); o Prime ainda não publicou lista semanal",
-      "meu_time": false,
-      "pontos": 4,
-      "motivos": [
-        "dois times da metade de cima",
-        "no seu Prime"
-      ],
-      "por_que_vale": [
-        "Nuggets são 7º do Oeste (14-10) e Hawks 4º do Leste (15-10) (StatMuse, 16/12)."
-      ],
-      "interesses": [
-        "nba"
-      ],
-      "observacao": null
-    },
     {
       "id": "judo-2026-world-masters",
       "esporte": "judo",
@@ -273,111 +297,38 @@
         "rotulo": "Judô"
       },
       "competicao": "World Judo Masters · IJF",
-      "titulo": "World Judo Masters",
+      "titulo": "World Masters de judô: 2º dia, finais",
       "monogramas": [
         "JUD"
       ],
-      "inicio": "2026-12-18",
-      "horario_definido": false,
+      "inicio": "2026-12-19T09:00:00-03:00",
+      "horario_definido": true,
       "situacao": "agendado",
       "inicio_anterior": null,
       "local": "Dushanbe, Tajiquistão",
-      "onde_assistir": [],
-      "status_canal": "desconhecido",
-      "origem_canal": "nenhuma emissora brasileira divulgou a transmissão nas fontes consultadas",
+      "onde_assistir": [
+        {
+          "canal": "SporTV",
+          "tipo": "tv_fechada",
+          "gratis": false
+        }
+      ],
+      "status_canal": "confirmado",
+      "origem_canal": "ge/SporTV indicou o SporTV 3 no 1º dia (Jornal Opinião, via ge, 18/12); Corte dos Esportes (15/12) lista o bloco de finais no SporTV, na CazéTV e no JudoTV (CazéTV sem confirmação própria)",
       "meu_time": true,
-      "pontos": 5,
+      "pontos": 6,
       "motivos": [
-        "torneio de elite mundial"
+        "brasileiro protagonista",
+        "semifinal com brasileira"
       ],
       "por_que_vale": [
-        "A CBJ convocou 21 judocas para o Masters, último evento do ano, em Dushanbe (FPJ, 8/12).",
-        "Entre eles Michael Augusto (-60kg), Guilherme Oliveira (-73kg), Rafaela Rodrigues (-52kg), Shirlen Nascimento (-57kg) e Beatriz Freitas (-78kg)."
+        "Nauana Silva (-70kg) venceu nas quartas e está na semifinal (Olimpíada Todo Dia, 19/12).",
+        "No 1º dia, Shirlen Nascimento (-57kg) ganhou o bronze e Rafaela Rodrigues (-52kg) ficou em 5º (Jornal Opinião/ge, 18/12)."
       ],
       "interesses": [
         "brasil-grandes-eventos"
       ],
-      "observacao": "18 a 20/12 em Dushanbe, Tajiquistão (8h à frente de Brasília). Sessões diárias começam às 10h locais (IJF), 02h de Brasília. Ordem das categorias por dia e transmissão no Brasil não encontradas. O Brasil tem 21 inscritos (9 homens e 12 mulheres)."
-    },
-    {
-      "id": "esqui-2026-valgardena-sg",
-      "esporte": "esqui",
-      "competicao": "Copa do Mundo de esqui alpino · super-G",
-      "titulo": "Super-G de Val Gardena",
-      "inicio": "2026-12-18T08:00:00-03:00",
-      "horario_definido": true,
-      "situacao": "agendado",
-      "inicio_anterior": null,
-      "local": "Val Gardena, Itália",
-      "onde_assistir": [
-        {
-          "canal": "ESPN / Disney+",
-          "tipo": "streaming",
-          "gratis": false,
-          "servico": "espn_disney"
-        }
-      ],
-      "status_canal": "previsto",
-      "origem_canal": "ESPN/Disney+ (plano premium) transmitiu a Copa do Mundo em 2025/26 (ESPN.com.br, Kranjska Gora, 8/3/2026); nenhuma confirmação de canal para 2026/27 encontrada (XSports só tem as etapas da Áustria)",
-      "meu_time": true,
-      "pontos": 5,
-      "motivos": [
-        "meu time"
-      ],
-      "por_que_vale": [
-        "Lucas também corre super-G nesta temporada: largou no de Beaver Creek e não completou a descida (olympics.com/pt); o de Copper Mountain (28/11) foi cancelado.",
-        "Lidera a geral da Copa do Mundo com 168 pontos de vantagem sobre Marco Odermatt e o ranking do slalom com 81 sobre Fabian Ax Swartz (Scimagazine, 13/12)."
-      ],
-      "interesses": [
-        "lucas-pinheiro-braathen"
-      ],
-      "observacao": "Sexta 18/12, 12h locais, 08h de Brasília: confirmado no programa oficial (saslong.org, 15/12), que ganhou uma descida extra na quinta 17/12 (reposição de Beaver Creek). Inscrição de Lucas no super-G ainda não confirmada; sai na lista de largada da véspera.",
-      "monogramas": [
-        "LPB"
-      ]
-    },
-    {
-      "id": "nba-2026-12-18-chi-sas",
-      "esporte": "nba",
-      "competicao": "NBA · temporada regular",
-      "titulo": "Bulls x Spurs",
-      "times": [
-        "Bulls",
-        "Spurs"
-      ],
-      "monogramas": [
-        "CHI",
-        "SAS"
-      ],
-      "inicio": "2026-12-18T22:00:00-03:00",
-      "horario_definido": true,
-      "situacao": "agendado",
-      "inicio_anterior": null,
-      "local": "San Antonio",
-      "onde_assistir": [
-        {
-          "canal": "NBA League Pass",
-          "tipo": "streaming",
-          "gratis": false,
-          "servico": "league_pass"
-        }
-      ],
-      "status_canal": "previsto",
-      "origem_canal": "regra de pacote: League Pass tem todos; fora do calendário do Prime Video (Hoops Brasil, 01/10) e sem jogo do Bulls na grade divulgada da ESPN/Disney+ (só a rodada de Natal foi publicada)",
-      "meu_time": true,
-      "pontos": 6,
-      "motivos": [
-        "meu time"
-      ],
-      "por_que_vale": [
-        "Spurs lideram o Oeste (22-5); Bulls 9º do Leste (10-15) (StatMuse, 16/12).",
-        "Abre uma série de quatro jogos fora do Bulls (Spurs, Mavericks e duas vezes Heat)."
-      ],
-      "interesses": [
-        "chicago-bulls",
-        "nba"
-      ],
-      "observacao": null
+      "observacao": "Sábado 19/12 em Dushanbe: preliminares desde as 02h de Brasília, bloco de medalhas às 09h (Olimpíada Todo Dia; Corte dos Esportes). Brasileiros do dia: Rafaela Silva (-63), Nauana Silva, Kaillany Cardoso e Luana Carvalho (-70), Daniel Cargnin e Guilherme de Oliveira (-73), David Lima (-81). Cargnin, Rafaela Silva e David Lima perderam nas quartas (repescagem de Rafaela e David sem resultado ainda). O 3º dia (20/12) virou evento separado."
     },
     {
       "id": "pl-2026-r16-bre-new",
@@ -424,7 +375,8 @@
       "monogramas": [
         "BRE",
         "NEW"
-      ]
+      ],
+      "observacao": null
     },
     {
       "id": "laliga-2026-r17-sev-rac",
@@ -449,7 +401,7 @@
         }
       ],
       "status_canal": "previsto",
-      "origem_canal": "Pacote 2026/27: CazéTV exibe 8 jogos por rodada e a SportyNet 2, os dois grátis no YouTube (MKT Esportivo, 13/08/2026). Divisão deste jogo ainda não divulgada.",
+      "origem_canal": "LiveSoccerTV (grade da CazéTV, consultada em 19/12) lista este jogo na CazéTV; pacote 2026/27: CazéTV 8 jogos por rodada e SportyNet 2, grátis no YouTube (MKT Esportivo, 13/08/2026).",
       "meu_time": false,
       "pontos": 4,
       "motivos": [
@@ -469,6 +421,49 @@
       ]
     },
     {
+      "id": "bundesliga-2026-r14-lev-sge",
+      "esporte": "futebol",
+      "competicao": "Bundesliga · 14ª rodada",
+      "titulo": "Leverkusen x Frankfurt",
+      "times": [
+        "Leverkusen",
+        "Frankfurt"
+      ],
+      "monogramas": [
+        "LEV",
+        "SGE"
+      ],
+      "inicio": "2026-12-19T11:30:00-03:00",
+      "horario_definido": true,
+      "situacao": "agendado",
+      "inicio_anterior": null,
+      "local": "BayArena, Leverkusen",
+      "onde_assistir": [
+        {
+          "canal": "OneFootball (pay-per-view)",
+          "tipo": "ppv",
+          "gratis": false,
+          "servico": "onefootball"
+        }
+      ],
+      "status_canal": "previsto",
+      "origem_canal": "Pacote 2026/27 (Máquina do Esporte, 28/08/2026): OneFootball tem os 9 jogos da rodada (pay-per-view); grátis, Goat (4), SportyNet (3), CazéTV (2), Xsports (2, TV aberta), Romário TV (1) e Jovem Pan (1); Sportv tem 2. Canal grátis deste jogo ainda não divulgado",
+      "meu_time": false,
+      "pontos": 4,
+      "motivos": [
+        "os dois na metade de cima",
+        "briga pelo título e por vaga na Champions"
+      ],
+      "por_que_vale": [
+        "Leverkusen 3º (28), a 2 pontos do líder Dortmund; Frankfurt 6º (20) (sportschau; ZDF, 18/12).",
+        "Sábado 19/12, 15h30 na Alemanha (anstosszeiten.de)."
+      ],
+      "interesses": [
+        "futebol"
+      ],
+      "observacao": null
+    },
+    {
       "id": "pl-2026-r16-mci-hul",
       "esporte": "futebol",
       "competicao": "Premier League · 16ª rodada",
@@ -484,6 +479,12 @@
       "local": "Etihad Stadium, Manchester",
       "onde_assistir": [
         {
+          "canal": "CazéTV (YouTube)",
+          "tipo": "youtube",
+          "gratis": true,
+          "servico": "cazetv"
+        },
+        {
           "canal": "Disney+",
           "tipo": "streaming",
           "gratis": false,
@@ -497,10 +498,11 @@
         }
       ],
       "status_canal": "previsto",
-      "origem_canal": "Pacote 2026/27: Disney+ tem os 380 jogos; ESPN exibe jogos escolhidos por rodada; CazéTV exibe 1 jogo por rodada grátis no YouTube, por sublicença da ESPN (Diário de Pernambuco, ago/2026), escolhido perto da data e ainda não divulgado para esta rodada.",
+      "origem_canal": "LiveSoccerTV (grade da CazéTV, consultada em 19/12) lista este jogo na CazéTV; é o jogo da rodada sublicenciado pela ESPN (pacote 2026/27, Diário de Pernambuco, ago/2026). Disney+ tem os 380 jogos.",
       "meu_time": false,
-      "pontos": 4,
+      "pontos": 6,
       "motivos": [
+        "dá pra ver (YouTube)",
         "os dois na metade de cima",
         "briga direta por vaga na Champions"
       ],
@@ -532,6 +534,12 @@
       "local": "San Siro, Milão",
       "onde_assistir": [
         {
+          "canal": "CazéTV (YouTube)",
+          "tipo": "youtube",
+          "gratis": true,
+          "servico": "cazetv"
+        },
+        {
           "canal": "Disney+",
           "tipo": "streaming",
           "gratis": false,
@@ -545,15 +553,16 @@
         }
       ],
       "status_canal": "previsto",
-      "origem_canal": "Pacote 2026/27: ESPN/Disney+ têm todos os jogos; CazéTV tem 1 jogo por rodada em parceria com a Disney (Game Over Drive, 23/08/2026), escolha ainda não divulgada para esta rodada.",
+      "origem_canal": "LiveSoccerTV (grade da CazéTV, consultada em 19/12) lista este jogo na CazéTV; é o jogo da rodada em parceria com a Disney (Game Over Drive, 23/08/2026). ESPN/Disney+ têm todos os jogos.",
       "meu_time": false,
-      "pontos": 4,
+      "pontos": 6,
       "motivos": [
+        "dá pra ver (YouTube)",
         "3º x 5º (topo de tabela)",
         "briga por vaga na Champions"
       ],
       "por_que_vale": [
-        "Milan 3º (34) e Como 5º (32), separados por 2 pontos na briga pelo G4 (bloooog.it, 15/12)."
+        "Milan 3º (34) e Como 5º (32), separados por 2 pontos; Lazio (42) e Inter (37) já jogaram a 16ª rodada (Sky Sport Italia, 18/12)."
       ],
       "interesses": [
         "futebol"
@@ -561,7 +570,8 @@
       "monogramas": [
         "MIL",
         "COM"
-      ]
+      ],
+      "observacao": null
     },
     {
       "id": "bundesliga-2026-r14-rbl-bvb",
@@ -579,6 +589,12 @@
       "local": "Red Bull Arena, Leipzig",
       "onde_assistir": [
         {
+          "canal": "Romário TV (YouTube)",
+          "tipo": "youtube",
+          "gratis": true,
+          "servico": "youtube"
+        },
+        {
           "canal": "OneFootball (pay-per-view)",
           "tipo": "ppv",
           "gratis": false,
@@ -586,16 +602,17 @@
         }
       ],
       "status_canal": "previsto",
-      "origem_canal": "Pacote 2026/27 (Máquina do Esporte, 28/08/2026): OneFootball tem os 9 jogos da rodada (pay-per-view); grátis, Goat (4), SportyNet (3), CazéTV (2), Xsports (2, TV aberta), Romário TV (1) e Jovem Pan (1); Sportv tem 2. Canal grátis deste jogo ainda não divulgado",
+      "origem_canal": "LiveSoccerTV (grade da Romário TV, consultada em 19/12) lista este jogo na Romário TV, que tem 1 jogo grátis por rodada no pacote 2026/27 (Máquina do Esporte, 28/08/2026); OneFootball tem os 9 jogos em pay-per-view.",
       "meu_time": false,
-      "pontos": 4,
+      "pontos": 6,
       "motivos": [
-        "5º x 1º (topo de tabela)",
+        "dá pra ver (YouTube)",
+        "5º x 1º",
         "briga pelo título e por vaga na Champions"
       ],
       "por_que_vale": [
-        "Dortmund lidera com 30 e Leipzig é 5º (22), a 4 pontos do G4 (DFB, após 13 rodadas).",
-        "Horário confirmado: sábado 19/12, 18h30 na Alemanha (sportschau; anstosszeiten.de)."
+        "Dortmund lidera com 30, 1 ponto à frente do Bayern, que venceu o Werder por 2 a 0 na sexta 18/12 (ZDF, 18/12); Leipzig é 5º (22) (sportschau, após 13 rodadas).",
+        "Sábado 19/12, 18h30 na Alemanha (bundesliga.com; anstosszeiten.de)."
       ],
       "interesses": [
         "futebol"
@@ -603,7 +620,8 @@
       "monogramas": [
         "RBL",
         "BVB"
-      ]
+      ],
+      "observacao": null
     },
     {
       "id": "laliga-2026-r17-bar-rso",
@@ -628,7 +646,7 @@
         }
       ],
       "status_canal": "previsto",
-      "origem_canal": "Pacote 2026/27: CazéTV exibe 8 jogos por rodada e a SportyNet 2, os dois grátis no YouTube (MKT Esportivo, 13/08/2026). Divisão deste jogo ainda não divulgada.",
+      "origem_canal": "LiveSoccerTV (grade da CazéTV, consultada em 19/12) lista este jogo na CazéTV; pacote 2026/27: CazéTV 8 jogos por rodada e SportyNet 2, grátis no YouTube (MKT Esportivo, 13/08/2026).",
       "meu_time": false,
       "pontos": 5,
       "motivos": [
@@ -676,14 +694,15 @@
         }
       ],
       "status_canal": "previsto",
-      "origem_canal": "regra de pacote: League Pass tem todos; fora do calendário do Prime Video (Hoops Brasil, 01/10) e sem jogo do Bulls na grade divulgada da ESPN/Disney+ (só a rodada de Natal foi publicada)",
+      "origem_canal": "regra de pacote: League Pass tem todos; fora do calendário do Prime Video e da ESPN 2/Disney+ apurados pelo Hoops Brasil (01-02/10, reconferidos em 19/12)",
       "meu_time": true,
       "pontos": 6,
       "motivos": [
         "meu time"
       ],
       "por_que_vale": [
-        "Mavericks são 6º do Oeste (14-10); Bulls 9º do Leste (10-15) (StatMuse, 16/12)."
+        "Mavericks são 7º do Oeste (15-11); Bulls 8º do Leste (12-15) (ESPN, 19/12).",
+        "Bulls chegam de vitória por 111 a 107 sobre os Spurs, líderes do Oeste, em San Antonio em 18/12 (ESPN)."
       ],
       "interesses": [
         "chicago-bulls",
@@ -715,19 +734,25 @@
       "inicio_anterior": null,
       "onde_assistir": [
         {
+          "canal": "sportv",
+          "tipo": "tv_fechada",
+          "gratis": false,
+          "servico": "globoplay"
+        },
+        {
           "canal": "NFL Game Pass (DAZN)",
           "tipo": "streaming",
           "gratis": false,
           "servico": "nfl_game_pass"
         }
       ],
-      "status_canal": "previsto",
-      "origem_canal": "Game Pass tem todos (Máquina do Esporte, 9/9); jogos de sábado não estão nas regras de pacote de sportv/ESPN e canal brasileiro não divulgado até 7/12; CBS nos EUA (nfl.com); grade brasileira desta semana ainda não encontrada em 16/12",
+      "status_canal": "confirmado",
+      "origem_canal": "sportv anunciou jogos de sábado da NFL a partir desta semana, com Bears x Bills às 22h (Lance, 16/12; MKT Esportivo, 17/12); Game Pass tem todos; CBS nos EUA (nfl.com)",
       "interesses": [
         "nfl"
       ],
       "meu_time": false,
-      "observacao": null,
+      "observacao": "Sábado, 20h20 ET (CBS nos EUA, nfl.com): 22h20 de Brasília. Lance e MKT Esportivo citam 22h; Antenados (17/12) cita 22h20 no sportv4 e também ge TV, mas o ge TV não aparece nas outras fontes, por isso ficou fora.",
       "monogramas": [
         "CHI",
         "BUF"
@@ -740,10 +765,10 @@
       "local": "Gran Risa, Alta Badia, Itália",
       "por_que_vale": [
         "Lucas fez a dobradinha em Val d'Isère: venceu o gigante em 12/12 e o slalom em 13/12, este com 0s80 sobre Antoine Azzolin (Sky Sport Italia).",
-        "Lidera a geral da Copa do Mundo com 168 pontos de vantagem sobre Marco Odermatt e o ranking do slalom com 81 sobre Fabian Ax Swartz (Scimagazine, 13/12)."
+        "Lidera a geral da Copa do Mundo com 580 pontos, 88 à frente de Marco Odermatt, e os rankings do gigante (380 x 232 de Odermatt) e do slalom (200 x 119 de Fabian Ax Swartz) (Virgilio Sport, 17/12)."
       ],
       "status_canal": "previsto",
-      "origem_canal": "ESPN/Disney+ (plano premium) transmitiu a Copa do Mundo em 2025/26 (ESPN.com.br, Kranjska Gora, 8/3/2026); nenhuma confirmação de canal para 2026/27 encontrada (XSports só tem as etapas da Áustria)",
+      "origem_canal": "ESPN/Disney+ (plano premium) transmitiu a Copa do Mundo em 2025/26 (ESPN.com.br, Kranjska Gora, 8/3/2026); nenhuma confirmação para 2026/27 nas coberturas de Val d'Isère (Metrópoles 12/12, TV Sim 13/12); a XSports (TV aberta) só tem as etapas da Áustria (Portal Mídia Esporte, 24/10)",
       "id": "esqui-2026-altabadia-gs",
       "esporte": "esqui",
       "competicao": "Copa do Mundo de esqui alpino · slalom gigante",
@@ -771,6 +796,48 @@
       ]
     },
     {
+      "id": "judo-2026-world-masters-d3",
+      "esporte": "judo",
+      "categoria": {
+        "chave": "judo",
+        "sigla": "JUD",
+        "rotulo": "Judô"
+      },
+      "competicao": "World Judo Masters · IJF",
+      "titulo": "World Masters de judô: 3º dia, finais",
+      "monogramas": [
+        "JUD"
+      ],
+      "inicio": "2026-12-20T09:00:00-03:00",
+      "horario_definido": true,
+      "situacao": "agendado",
+      "inicio_anterior": null,
+      "local": "Dushanbe, Tajiquistão",
+      "onde_assistir": [
+        {
+          "canal": "SporTV",
+          "tipo": "tv_fechada",
+          "gratis": false
+        }
+      ],
+      "status_canal": "confirmado",
+      "origem_canal": "ge/SporTV indicou o SporTV 3 no 1º dia (Jornal Opinião, via ge, 18/12); Corte dos Esportes (15/12) lista o bloco de finais no SporTV, na CazéTV e no JudoTV (CazéTV sem confirmação própria)",
+      "meu_time": true,
+      "pontos": 5,
+      "motivos": [
+        "brasileiro protagonista",
+        "último torneio do ano"
+      ],
+      "por_que_vale": [
+        "Sete brasileiros no último dia: Beatriz Freitas e Karol Gimenes (-78), Giovanna Santos (+78), Guilherme Schimidt e Marcelo Gomes (-90), Leonardo Gonçalves e Giovani Ferreira (-100) (Corte dos Esportes, 15/12).",
+        "Shirlen Nascimento abriu o Masters com bronze nos -57kg (Jornal Opinião/ge, 18/12)."
+      ],
+      "interesses": [
+        "brasil-grandes-eventos"
+      ],
+      "observacao": "Domingo 20/12. Lutas preliminares a partir das 02h de Brasília (previsões da ordem de luta: Karol ~02h16, Beatriz ~02h48, Schimidt ~03h20, Marcelo ~03h44, Giovanna ~03h52, Giovani ~04h32, Leonardo ~04h56, Olimpíada Todo Dia); bloco de medalhas às 09h. Preliminares só no JudoTV."
+    },
+    {
       "id": "laliga-2026-r17-get-lev",
       "esporte": "futebol",
       "competicao": "LaLiga · 17ª rodada",
@@ -793,7 +860,7 @@
         }
       ],
       "status_canal": "previsto",
-      "origem_canal": "Pacote 2026/27: CazéTV exibe 8 jogos por rodada e a SportyNet 2, os dois grátis no YouTube (MKT Esportivo, 13/08/2026). Divisão deste jogo ainda não divulgada.",
+      "origem_canal": "LiveSoccerTV (grade da CazéTV, consultada em 19/12) lista este jogo na CazéTV; pacote 2026/27: CazéTV 8 jogos por rodada e SportyNet 2, grátis no YouTube (MKT Esportivo, 13/08/2026).",
       "meu_time": false,
       "pontos": 4,
       "motivos": [
@@ -829,8 +896,8 @@
         "dois times com campanha positiva"
       ],
       "por_que_vale": [
-        "Giants (7-5-1) lideram a NFC East e ocupam a 3ª vaga da NFC, com os Commanders (6-6-1) a um jogo, depois de perder por 38 a 10 em Seattle em 13/12.",
-        "Browns (8-5) são 6º da AFC, em posição de wild card (FOX Sports e FanSided)."
+        "Giants (7-5-1) lideram a NFC East, um jogo à frente dos Commanders (6-6-1), e tentam encerrar uma sequência de duas derrotas (giants.com e Goal, 18/12).",
+        "Browns (8-5) brigam por vaga de wild card na AFC (giants.com, classificação)."
       ],
       "esporte": "nfl",
       "situacao": "agendado",
@@ -844,13 +911,13 @@
         }
       ],
       "status_canal": "previsto",
-      "origem_canal": "Game Pass tem todos (Máquina do Esporte, 9/9); grade da semana no Brasil (sportv, ESPN, ge TV) ainda não divulgada em 4/12; nos EUA é na CBS (giants.com); grade brasileira desta semana ainda não encontrada em 16/12",
+      "origem_canal": "Game Pass tem todos (Máquina do Esporte, 9/9); o jogo não está na grade do sportv/ge TV da semana (Lance, 16/12; MKT Esportivo, 17/12) e a Goal (18/12) cita só o NFL Game Pass no Brasil; grade da ESPN desta semana não encontrada; CBS nos EUA (nfl.com)",
       "interesses": [
         "new-york-giants",
         "nfl"
       ],
       "meu_time": true,
-      "observacao": "Domingo às 13h ET (CBS nos EUA). Horário sem mudança (ESPN, 15/12).",
+      "observacao": "Domingo 20/12, 13h ET (CBS nos EUA). Horário sem mudança (nfl.com, 18/12).",
       "monogramas": [
         "CLE",
         "NYG"
@@ -879,7 +946,7 @@
         }
       ],
       "status_canal": "previsto",
-      "origem_canal": "Pacote 2026/27: CazéTV exibe 8 jogos por rodada e a SportyNet 2, os dois grátis no YouTube (MKT Esportivo, 13/08/2026). Divisão deste jogo ainda não divulgada.",
+      "origem_canal": "LiveSoccerTV (grade da CazéTV, consultada em 19/12) lista este jogo na CazéTV; pacote 2026/27: CazéTV 8 jogos por rodada e SportyNet 2, grátis no YouTube (MKT Esportivo, 13/08/2026).",
       "meu_time": false,
       "pontos": 3,
       "motivos": [
@@ -898,6 +965,60 @@
         "DEP",
         "RMA"
       ]
+    },
+    {
+      "id": "nfl-2026-w15-dal-lar",
+      "esporte": "nfl",
+      "competicao": "NFL · temporada regular",
+      "titulo": "Cowboys @ Rams",
+      "times": [
+        "Cowboys",
+        "Rams"
+      ],
+      "monogramas": [
+        "DAL",
+        "LAR"
+      ],
+      "inicio": "2026-12-20T18:25:00-03:00",
+      "horario_definido": true,
+      "situacao": "agendado",
+      "inicio_anterior": null,
+      "local": "Inglewood (SoFi Stadium)",
+      "onde_assistir": [
+        {
+          "canal": "ge TV",
+          "tipo": "youtube",
+          "gratis": true
+        },
+        {
+          "canal": "sportv",
+          "tipo": "tv_fechada",
+          "gratis": false,
+          "servico": "globoplay"
+        },
+        {
+          "canal": "NFL Game Pass (DAZN)",
+          "tipo": "streaming",
+          "gratis": false,
+          "servico": "nfl_game_pass"
+        }
+      ],
+      "status_canal": "confirmado",
+      "origem_canal": "sportv 2 e ge TV (YouTube, grátis) na grade da semana (Lance, 16/12; MKT Esportivo e Antenados, 17/12); Game Pass tem todos; CBS nos EUA (nfl.com)",
+      "meu_time": false,
+      "pontos": 4,
+      "motivos": [
+        "dá pra ver de graça (ge TV)",
+        "briga por vaga nos playoffs"
+      ],
+      "por_que_vale": [
+        "Rams (7-6) estão um jogo atrás dos Seahawks (8-5), donos da última vaga de wild card da NFC (giants.com, classificação).",
+        "Cowboys (5-8) são rivais de divisão dos Giants na NFC East (giants.com)."
+      ],
+      "interesses": [
+        "nfl"
+      ],
+      "observacao": "Domingo 20/12, 16h25 ET (CBS nos EUA, nfl.com). As fontes brasileiras citam 18h25 ou 18h30."
     },
     {
       "id": "nba-2026-12-20-det-bos",
@@ -932,7 +1053,7 @@
         }
       ],
       "status_canal": "previsto",
-      "origem_canal": "calendário do Prime Video 2026/27 apurado pelo Hoops Brasil (01/10, reconferido em 16/12); o Prime ainda não publicou lista semanal",
+      "origem_canal": "calendário do Prime Video 2026/27 apurado pelo Hoops Brasil (01/10, reconferido em 19/12); o Prime ainda não publicou lista semanal",
       "meu_time": false,
       "pontos": 4,
       "motivos": [
@@ -940,7 +1061,7 @@
         "no seu Prime"
       ],
       "por_que_vale": [
-        "Celtics lideram o Leste (18-8); Pistons são 5º (15-10) (StatMuse, 16/12).",
+        "Celtics lideram o Leste (20-8); Pistons são 5º (16-11) (ESPN, 19/12).",
         "Celtics são os campeões da NBA Cup 2026 (94 a 84 nos Spurs em 11/12; Tatum MVP, Hoops Rumors)."
       ],
       "interesses": [
@@ -984,13 +1105,13 @@
           "servico": "nfl_game_pass"
         }
       ],
-      "status_canal": "previsto",
-      "origem_canal": "sportv tem os jogos de domingo à noite (Máquina do Esporte); Game Pass tem todos; grade brasileira desta semana ainda não encontrada em 16/12",
+      "status_canal": "confirmado",
+      "origem_canal": "sportv 2 às 22h20 (Lance, 16/12; MKT Esportivo e Antenados, 17/12); Game Pass tem todos; NBC nos EUA (nfl.com)",
       "interesses": [
         "nfl"
       ],
       "meu_time": false,
-      "observacao": "Sunday Night, 20h20 ET (NBC nos EUA). Horário sem mudança (ESPN, 15/12).",
+      "observacao": "Sunday Night, 20h20 ET (NBC nos EUA). Horário sem mudança (nfl.com, 18/12).",
       "monogramas": [
         "DET",
         "MIN"
@@ -1003,10 +1124,10 @@
       "local": "Gran Risa, Alta Badia, Itália",
       "por_que_vale": [
         "Lucas fez a dobradinha em Val d'Isère: venceu o gigante em 12/12 e o slalom em 13/12, este com 0s80 sobre Antoine Azzolin (Sky Sport Italia).",
-        "Lidera a geral da Copa do Mundo com 168 pontos de vantagem sobre Marco Odermatt e o ranking do slalom com 81 sobre Fabian Ax Swartz (Scimagazine, 13/12)."
+        "Lidera a geral da Copa do Mundo com 580 pontos, 88 à frente de Marco Odermatt, e os rankings do gigante (380 x 232 de Odermatt) e do slalom (200 x 119 de Fabian Ax Swartz) (Virgilio Sport, 17/12)."
       ],
       "status_canal": "previsto",
-      "origem_canal": "ESPN/Disney+ (plano premium) transmitiu a Copa do Mundo em 2025/26 (ESPN.com.br, Kranjska Gora, 8/3/2026); nenhuma confirmação de canal para 2026/27 encontrada (XSports só tem as etapas da Áustria)",
+      "origem_canal": "ESPN/Disney+ (plano premium) transmitiu a Copa do Mundo em 2025/26 (ESPN.com.br, Kranjska Gora, 8/3/2026); nenhuma confirmação para 2026/27 nas coberturas de Val d'Isère (Metrópoles 12/12, TV Sim 13/12); a XSports (TV aberta) só tem as etapas da Áustria (Portal Mídia Esporte, 24/10)",
       "id": "esqui-2026-altabadia-sl",
       "esporte": "esqui",
       "competicao": "Copa do Mundo de esqui alpino · slalom",
@@ -1049,14 +1170,14 @@
       "local": "San Mamés, Bilbao",
       "onde_assistir": [
         {
-          "canal": "CazéTV (YouTube)",
+          "canal": "SportyNet (YouTube)",
           "tipo": "youtube",
           "gratis": true,
-          "servico": "cazetv"
+          "servico": "youtube"
         }
       ],
       "status_canal": "previsto",
-      "origem_canal": "Pacote 2026/27: CazéTV exibe 8 jogos por rodada e a SportyNet 2, os dois grátis no YouTube (MKT Esportivo, 13/08/2026). Divisão deste jogo ainda não divulgada.",
+      "origem_canal": "A grade da CazéTV no LiveSoccerTV (19/12) traz 8 jogos da 17ª rodada e não inclui Athletic x Betis nem Osasuna x Villarreal; pelo pacote 2026/27 (CazéTV 8, SportyNet 2, MKT Esportivo 13/08/2026) este deve ser um dos 2 da SportyNet, grátis no YouTube. Não confirmado pela emissora.",
       "meu_time": false,
       "pontos": 4,
       "motivos": [
@@ -1150,14 +1271,14 @@
         }
       ],
       "status_canal": "previsto",
-      "origem_canal": "regra de pacote: League Pass tem todos; fora do calendário do Prime Video (Hoops Brasil, 01/10) e sem jogo do Bulls na grade divulgada da ESPN/Disney+ (só a rodada de Natal foi publicada)",
+      "origem_canal": "regra de pacote: League Pass tem todos; fora do calendário do Prime Video e da ESPN 2/Disney+ apurados pelo Hoops Brasil (01-02/10, reconferidos em 19/12)",
       "meu_time": true,
       "pontos": 6,
       "motivos": [
         "meu time"
       ],
       "por_que_vale": [
-        "Primeiro de dois jogos seguidos do Bulls em Miami (21 e 23/12); Heat é 2º do Leste (17-8) (StatMuse, 16/12).",
+        "Primeiro de dois jogos seguidos do Bulls em Miami (21 e 23/12); Heat é 3º do Leste (18-9) (ESPN, 19/12).",
         "O Heat venceu o Bulls por 125 a 120 em Chicago em 14/12 (ESPN)."
       ],
       "interesses": [
@@ -1203,7 +1324,7 @@
         }
       ],
       "status_canal": "previsto",
-      "origem_canal": "regra de pacote: ESPN/Disney+ tem a segunda à noite; Game Pass tem todos; grade brasileira desta semana ainda não encontrada em 16/12",
+      "origem_canal": "regra de pacote: ESPN/Disney+ tem a segunda à noite (MKT Esportivo, 9/9); Game Pass tem todos; ESPN nos EUA (nfl.com); grade da ESPN Brasil desta semana não encontrada em 19/12",
       "interesses": [
         "nfl"
       ],
@@ -1246,8 +1367,8 @@
         "decisão (jogo único valendo taça)"
       ],
       "por_que_vale": [
-        "Jogo único, terça 22/12, 21h na Itália, em San Siro: Inter (campeã italiana) x Lazio (finalista da Coppa Italia) (Inter.it; Calcio e Finanza, 01/10/2026).",
-        "Lazio lidera a Serie A (39) e a Inter é 2ª (34) após 15 rodadas (bloooog.it, 15/12)."
+        "Jogo único, terça 22/12, 21h na Itália, em San Siro, com Canale 5 na Itália (Inter.it, 17/12).",
+        "Lazio lidera a Serie A com 42 e a Inter é 2ª com 37 após 16 rodadas; na sexta 18/12 a Lazio fez 6 a 2 no Frosinone e a Inter 5 a 1 no Lecce (Sky Sport Italia; TMW, 18/12)."
       ],
       "interesses": [
         "futebol"
@@ -1277,7 +1398,7 @@
         }
       ],
       "status_canal": "previsto",
-      "origem_canal": "ESPN/Disney+ (plano premium) transmitiu a Copa do Mundo em 2025/26 (ESPN.com.br, Kranjska Gora, 8/3/2026); nenhuma confirmação de canal para 2026/27 encontrada (XSports só tem as etapas da Áustria)",
+      "origem_canal": "ESPN/Disney+ (plano premium) transmitiu a Copa do Mundo em 2025/26 (ESPN.com.br, Kranjska Gora, 8/3/2026); nenhuma confirmação para 2026/27 nas coberturas de Val d'Isère (Metrópoles 12/12, TV Sim 13/12); a XSports (TV aberta) só tem as etapas da Áustria (Portal Mídia Esporte, 24/10)",
       "meu_time": true,
       "pontos": 6,
       "motivos": [
@@ -1285,7 +1406,7 @@
       ],
       "por_que_vale": [
         "Lucas fez a dobradinha em Val d'Isère: venceu o gigante em 12/12 e o slalom em 13/12, este com 0s80 sobre Antoine Azzolin (Sky Sport Italia).",
-        "Lidera a geral da Copa do Mundo com 168 pontos de vantagem sobre Marco Odermatt e o ranking do slalom com 81 sobre Fabian Ax Swartz (Scimagazine, 13/12)."
+        "Lidera a geral da Copa do Mundo com 580 pontos, 88 à frente de Marco Odermatt, e os rankings do gigante (380 x 232 de Odermatt) e do slalom (200 x 119 de Fabian Ax Swartz) (Virgilio Sport, 17/12)."
       ],
       "interesses": [
         "lucas-pinheiro-braathen"
@@ -1322,14 +1443,14 @@
         }
       ],
       "status_canal": "previsto",
-      "origem_canal": "regra de pacote: League Pass tem todos; fora do calendário do Prime Video (Hoops Brasil, 01/10) e sem jogo do Bulls na grade divulgada da ESPN/Disney+ (só a rodada de Natal foi publicada)",
+      "origem_canal": "regra de pacote: League Pass tem todos; fora do calendário do Prime Video e da ESPN 2/Disney+ apurados pelo Hoops Brasil (01-02/10, reconferidos em 19/12)",
       "meu_time": true,
       "pontos": 6,
       "motivos": [
         "meu time"
       ],
       "por_que_vale": [
-        "Segundo jogo seguido do Bulls em Miami; Heat é 2º do Leste (17-8) (StatMuse, 16/12)."
+        "Segundo jogo seguido do Bulls em Miami; Heat é 3º do Leste (18-9) (ESPN, 19/12)."
       ],
       "interesses": [
         "chicago-bulls",
@@ -1378,60 +1499,12 @@
         "no seu Prime"
       ],
       "por_que_vale": [
-        "76ers são 3º do Leste (18-9); Rockets 4º do Oeste (19-7) (StatMuse, 16/12)."
+        "76ers são 2º do Leste (19-9); Rockets 3º do Oeste (21-7) (ESPN, 19/12)."
       ],
       "interesses": [
         "nba"
       ],
       "observacao": null
-    },
-    {
-      "id": "nba-2026-12-24-den-lal",
-      "esporte": "nba",
-      "competicao": "NBA · temporada regular",
-      "titulo": "Lakers x Nuggets",
-      "times": [
-        "Lakers",
-        "Nuggets"
-      ],
-      "monogramas": [
-        "LAL",
-        "DEN"
-      ],
-      "inicio": "2026-12-24T00:00:00-03:00",
-      "horario_definido": true,
-      "situacao": "agendado",
-      "inicio_anterior": null,
-      "local": "Los Angeles (Crypto.com Arena)",
-      "onde_assistir": [
-        {
-          "canal": "Prime Video",
-          "tipo": "streaming",
-          "gratis": false,
-          "servico": "prime_video"
-        },
-        {
-          "canal": "NBA League Pass",
-          "tipo": "streaming",
-          "gratis": false,
-          "servico": "league_pass"
-        }
-      ],
-      "status_canal": "confirmado",
-      "origem_canal": "anúncio do Prime Video de agosto/2026 (Portal Mídia Esporte) e calendário do Hoops Brasil",
-      "meu_time": false,
-      "pontos": 4,
-      "motivos": [
-        "dois times da metade de cima do Oeste",
-        "no seu Prime"
-      ],
-      "por_que_vale": [
-        "Lakers são 2º do Oeste (19-6); Nuggets 7º (14-10) (StatMuse, 16/12)."
-      ],
-      "interesses": [
-        "nba"
-      ],
-      "observacao": "Jogo de quarta 23/12 nos EUA; começa à meia-noite de quarta para quinta."
     },
     {
       "id": "nfl-2026-w16-gb-chi",
@@ -1480,6 +1553,61 @@
         "GB",
         "CHI"
       ]
+    },
+    {
+      "id": "nba-2026-12-25-mia-bos",
+      "esporte": "nba",
+      "competicao": "NBA · rodada de Natal",
+      "titulo": "Celtics x Heat",
+      "times": [
+        "Celtics",
+        "Heat"
+      ],
+      "monogramas": [
+        "BOS",
+        "MIA"
+      ],
+      "inicio": "2026-12-25T16:30:00-03:00",
+      "horario_definido": true,
+      "situacao": "agendado",
+      "inicio_anterior": null,
+      "local": "Boston (TD Garden)",
+      "onde_assistir": [
+        {
+          "canal": "ESPN",
+          "tipo": "tv_fechada",
+          "gratis": false,
+          "servico": "espn_disney"
+        },
+        {
+          "canal": "Disney+",
+          "tipo": "streaming",
+          "gratis": false,
+          "servico": "espn_disney"
+        },
+        {
+          "canal": "NBA League Pass",
+          "tipo": "streaming",
+          "gratis": false,
+          "servico": "league_pass"
+        }
+      ],
+      "status_canal": "confirmado",
+      "origem_canal": "rodada de Natal anunciada pela ESPN Brasil (13/08, via Portal Mídia Esporte; Hoop78 atualizado 16/12 e Atleta Pro 17/12): os 5 jogos na ESPN e Disney+ (plano Premium); League Pass tem todos",
+      "meu_time": false,
+      "pontos": 4,
+      "motivos": [
+        "dois times do topo do Leste",
+        "briga direta pela liderança do Leste"
+      ],
+      "por_que_vale": [
+        "Celtics lideram o Leste (20-8) e Heat é 3º (18-9), a 1,5 jogo (ESPN, 19/12).",
+        "Jogo da rodada de Natal, 2:30pm ET na ABC/ESPN (ESPN, calendário 2026/27)."
+      ],
+      "interesses": [
+        "nba"
+      ],
+      "observacao": "Só na ESPN/Disney+ e League Pass, fora dos serviços do Felipe."
     },
     {
       "id": "nfl-2026-w16-buf-den",
@@ -1665,7 +1793,57 @@
       "monogramas": [
         "HUL",
         "LIV"
-      ]
+      ],
+      "observacao": null
+    },
+    {
+      "id": "pl-2026-r17-new-mci",
+      "esporte": "futebol",
+      "competicao": "Premier League · 17ª rodada (Boxing Day)",
+      "titulo": "Newcastle x Manchester City",
+      "times": [
+        "Newcastle",
+        "Manchester City"
+      ],
+      "monogramas": [
+        "NEW",
+        "MCI"
+      ],
+      "inicio": "2026-12-26T17:00:00-03:00",
+      "horario_definido": true,
+      "situacao": "agendado",
+      "inicio_anterior": null,
+      "local": "St James' Park, Newcastle",
+      "onde_assistir": [
+        {
+          "canal": "Disney+",
+          "tipo": "streaming",
+          "gratis": false,
+          "servico": "espn_disney"
+        },
+        {
+          "canal": "ESPN",
+          "tipo": "tv_fechada",
+          "gratis": false,
+          "servico": "espn_disney"
+        }
+      ],
+      "status_canal": "previsto",
+      "origem_canal": "Pacote 2026/27: Disney+ tem os 380 jogos; ESPN exibe jogos escolhidos por rodada; CazéTV exibe 1 jogo por rodada grátis no YouTube, por sublicença da ESPN (Diário de Pernambuco, ago/2026), escolhido perto da data e ainda não divulgado para esta rodada.",
+      "meu_time": false,
+      "pontos": 4,
+      "motivos": [
+        "os dois na metade de cima",
+        "briga pelo título"
+      ],
+      "por_que_vale": [
+        "Manchester City 2º (28), 6 atrás do líder Arsenal; Newcastle 10º (22) (footballwebpages, 14/12).",
+        "Sábado 26/12, 20h no Reino Unido (footballwebpages)."
+      ],
+      "interesses": [
+        "futebol"
+      ],
+      "observacao": null
     },
     {
       "id": "nba-2026-12-26-det-chi",
@@ -1687,6 +1865,18 @@
       "local": "Chicago",
       "onde_assistir": [
         {
+          "canal": "ESPN 2",
+          "tipo": "tv_fechada",
+          "gratis": false,
+          "servico": "espn_disney"
+        },
+        {
+          "canal": "Disney+",
+          "tipo": "streaming",
+          "gratis": false,
+          "servico": "espn_disney"
+        },
+        {
           "canal": "NBA League Pass",
           "tipo": "streaming",
           "gratis": false,
@@ -1694,14 +1884,14 @@
         }
       ],
       "status_canal": "previsto",
-      "origem_canal": "regra de pacote: League Pass tem todos; fora do calendário do Prime Video (Hoops Brasil, 01/10) e sem jogo do Bulls na grade divulgada da ESPN/Disney+ (só a rodada de Natal foi publicada)",
+      "origem_canal": "calendário de TV do Brasil 2026/27 apurado pelo Hoops Brasil (02/10) põe este jogo do Bulls na ESPN 2/Disney+; ESPN Brasil ainda não confirmou a grade de janeiro. League Pass tem todos",
       "meu_time": true,
       "pontos": 6,
       "motivos": [
         "meu time"
       ],
       "por_que_vale": [
-        "Primeiro jogo do Bulls depois do Natal; Pistons são 5º do Leste (15-10) (StatMuse, 16/12)."
+        "Primeiro jogo do Bulls depois do Natal; Pistons são 5º do Leste (16-11) (ESPN, 19/12)."
       ],
       "interesses": [
         "chicago-bulls",
@@ -1726,7 +1916,7 @@
         "briga pela melhor campanha"
       ],
       "por_que_vale": [
-        "49ers (12-1) têm a melhor campanha da NFL e já garantiram a NFC West; Chiefs (9-4) são 5º da AFC (FOX Sports e FanSided)."
+        "49ers (13-1) têm a melhor campanha da NFL depois de vencer os Chargers por 31 a 21 em 17/12; Chiefs (9-4) são 2º da AFC West (nfl.com; giants.com, classificação)."
       ],
       "esporte": "nfl",
       "situacao": "agendado",
@@ -1795,7 +1985,7 @@
         "nfl"
       ],
       "meu_time": true,
-      "observacao": "Horário e emissora confirmados pela NFL em 14/12 (semana 16 fechada): segunda 28/12, 20h15 ET, ESPN/ABC nos EUA.",
+      "observacao": "Segunda 28/12, 20h15 ET, ESPN nos EUA; sem mudança (nfl.com, 19/12).",
       "monogramas": [
         "NYG",
         "DET"
@@ -1820,15 +2010,15 @@
         }
       ],
       "status_canal": "previsto",
-      "origem_canal": "ESPN/Disney+ (plano premium) transmitiu a Copa do Mundo em 2025/26 (ESPN.com.br, Kranjska Gora, 8/3/2026); nenhuma confirmação de canal para 2026/27 encontrada (XSports só tem as etapas da Áustria)",
+      "origem_canal": "ESPN/Disney+ (plano premium) transmitiu a Copa do Mundo em 2025/26 (ESPN.com.br, Kranjska Gora, 8/3/2026); nenhuma confirmação para 2026/27 nas coberturas de Val d'Isère (Metrópoles 12/12, TV Sim 13/12); a XSports (TV aberta) só tem as etapas da Áustria (Portal Mídia Esporte, 24/10)",
       "meu_time": true,
       "pontos": 5,
       "motivos": [
         "meu time"
       ],
       "por_que_vale": [
-        "Lucas também corre super-G nesta temporada: largou no de Beaver Creek e não completou a descida (olympics.com/pt); o de Copper Mountain (28/11) foi cancelado.",
-        "Lidera a geral da Copa do Mundo com 168 pontos de vantagem sobre Marco Odermatt e o ranking do slalom com 81 sobre Fabian Ax Swartz (Scimagazine, 13/12)."
+        "O super-G de Val Gardena (18/12) foi cancelado por neve e neblina, sem data de reposição (Ski Racing, 18/12); no único super-G disputado, em Beaver Creek, Lucas não completou a descida (olympics.com/pt).",
+        "Lidera a geral da Copa do Mundo com 580 pontos, 88 à frente de Marco Odermatt, e os rankings do gigante (380 x 232 de Odermatt) e do slalom (200 x 119 de Fabian Ax Swartz) (Virgilio Sport, 17/12)."
       ],
       "interesses": [
         "lucas-pinheiro-braathen"
@@ -1883,7 +2073,8 @@
       "monogramas": [
         "HUL",
         "LEE"
-      ]
+      ],
+      "observacao": null
     },
     {
       "id": "nba-2026-12-29-chi-atl",
@@ -1912,14 +2103,14 @@
         }
       ],
       "status_canal": "previsto",
-      "origem_canal": "regra de pacote: League Pass tem todos; fora do calendário do Prime Video (Hoops Brasil, 01/10) e sem jogo do Bulls na grade divulgada da ESPN/Disney+ (só a rodada de Natal foi publicada)",
+      "origem_canal": "regra de pacote: League Pass tem todos; fora do calendário do Prime Video e da ESPN 2/Disney+ apurados pelo Hoops Brasil (01-02/10, reconferidos em 19/12)",
       "meu_time": true,
       "pontos": 6,
       "motivos": [
         "meu time"
       ],
       "por_que_vale": [
-        "Hawks são 4º do Leste (15-10); Bulls 9º do Leste (10-15) (StatMuse, 16/12)."
+        "Hawks são 4º do Leste (16-10); Bulls 8º (12-15) (ESPN, 19/12)."
       ],
       "interesses": [
         "chicago-bulls",
@@ -1968,11 +2159,12 @@
         "no seu Prime"
       ],
       "por_que_vale": [
-        "Heat é 2º do Leste (17-8); Mavericks 6º do Oeste (14-10) (StatMuse, 16/12)."
+        "Heat é 3º do Leste (18-9); Mavericks 7º do Oeste (15-11) (ESPN, 19/12)."
       ],
       "interesses": [
         "nba"
-      ]
+      ],
+      "observacao": "Mavericks estão só meio jogo à frente dos Nuggets (8º); se caírem para fora do top 7, o jogo fica com 2 pontos."
     },
     {
       "id": "nba-2026-12-30-hou-lal",
@@ -2015,7 +2207,7 @@
         "no seu Prime"
       ],
       "por_que_vale": [
-        "Lakers 2º (19-6) e Rockets 4º (19-7) do Oeste (StatMuse, 16/12).",
+        "Lakers 2º (21-6) e Rockets 3º (21-7) do Oeste (ESPN, 19/12).",
         "Jogo em rede nacional nos EUA (NBC)."
       ],
       "interesses": [
@@ -2098,65 +2290,17 @@
         }
       ],
       "status_canal": "previsto",
-      "origem_canal": "regra de pacote: League Pass tem todos; fora do calendário do Prime Video (Hoops Brasil, 01/10) e sem jogo do Bulls na grade divulgada da ESPN/Disney+ (só a rodada de Natal foi publicada)",
+      "origem_canal": "regra de pacote: League Pass tem todos; fora do calendário do Prime Video e da ESPN 2/Disney+ apurados pelo Hoops Brasil (01-02/10, reconferidos em 19/12)",
       "meu_time": true,
       "pontos": 6,
       "motivos": [
         "meu time"
       ],
       "por_que_vale": [
-        "Celtics lideram o Leste (18-8) (StatMuse, 16/12) e são os campeões da NBA Cup 2026."
+        "Celtics lideram o Leste (20-8) (ESPN, 19/12) e são os campeões da NBA Cup 2026."
       ],
       "interesses": [
         "chicago-bulls",
-        "nba"
-      ],
-      "observacao": null
-    },
-    {
-      "id": "nba-2026-12-31-den-min",
-      "esporte": "nba",
-      "competicao": "NBA · temporada regular",
-      "titulo": "Timberwolves x Nuggets",
-      "times": [
-        "Timberwolves",
-        "Nuggets"
-      ],
-      "monogramas": [
-        "MIN",
-        "DEN"
-      ],
-      "inicio": "2026-12-31T18:00:00-03:00",
-      "horario_definido": true,
-      "situacao": "agendado",
-      "inicio_anterior": null,
-      "local": "Minneapolis",
-      "onde_assistir": [
-        {
-          "canal": "Prime Video",
-          "tipo": "streaming",
-          "gratis": false,
-          "servico": "prime_video"
-        },
-        {
-          "canal": "NBA League Pass",
-          "tipo": "streaming",
-          "gratis": false,
-          "servico": "league_pass"
-        }
-      ],
-      "status_canal": "previsto",
-      "origem_canal": "calendário do Prime 2026/27 apurado pelo Hoops Brasil (01/10, reconferido em 16/12); o Prime ainda não publicou lista semanal",
-      "meu_time": false,
-      "pontos": 4,
-      "motivos": [
-        "dois times da metade de cima do Oeste",
-        "no seu Prime"
-      ],
-      "por_que_vale": [
-        "Timberwolves 3º (20-7) e Nuggets 7º (14-10) do Oeste (StatMuse, 16/12)."
-      ],
-      "interesses": [
         "nba"
       ],
       "observacao": null
@@ -2180,7 +2324,7 @@
         }
       ],
       "status_canal": "previsto",
-      "origem_canal": "ESPN/Disney+ (plano premium) transmitiu a Copa do Mundo em 2025/26 (ESPN.com.br, Kranjska Gora, 8/3/2026); nenhuma confirmação de canal para 2026/27 encontrada (XSports só tem as etapas da Áustria)",
+      "origem_canal": "ESPN/Disney+ (plano premium) transmitiu a Copa do Mundo em 2025/26 (ESPN.com.br, Kranjska Gora, 8/3/2026); nenhuma confirmação para 2026/27 nas coberturas de Val d'Isère (Metrópoles 12/12, TV Sim 13/12); a XSports (TV aberta) só tem as etapas da Áustria (Portal Mídia Esporte, 24/10)",
       "meu_time": true,
       "pontos": 6,
       "motivos": [
@@ -2188,7 +2332,7 @@
       ],
       "por_que_vale": [
         "Lucas fez a dobradinha em Val d'Isère: venceu o gigante em 12/12 e o slalom em 13/12, este com 0s80 sobre Antoine Azzolin (Sky Sport Italia).",
-        "Lidera a geral da Copa do Mundo com 168 pontos de vantagem sobre Marco Odermatt e o ranking do slalom com 81 sobre Fabian Ax Swartz (Scimagazine, 13/12)."
+        "Lidera a geral da Copa do Mundo com 580 pontos, 88 à frente de Marco Odermatt, e os rankings do gigante (380 x 232 de Odermatt) e do slalom (200 x 119 de Fabian Ax Swartz) (Virgilio Sport, 17/12)."
       ],
       "interesses": [
         "lucas-pinheiro-braathen"
@@ -2281,7 +2425,8 @@
       "monogramas": [
         "BRE",
         "MAR"
-      ]
+      ],
+      "observacao": null
     },
     {
       "id": "laliga-2027-r18-esp-bar",
@@ -2365,7 +2510,8 @@
       "monogramas": [
         "MON",
         "NIC"
-      ]
+      ],
+      "observacao": null
     },
     {
       "id": "nba-2027-01-02-lal-chi",
@@ -2387,6 +2533,18 @@
       "local": "Chicago",
       "onde_assistir": [
         {
+          "canal": "ESPN 2",
+          "tipo": "tv_fechada",
+          "gratis": false,
+          "servico": "espn_disney"
+        },
+        {
+          "canal": "Disney+",
+          "tipo": "streaming",
+          "gratis": false,
+          "servico": "espn_disney"
+        },
+        {
           "canal": "NBA League Pass",
           "tipo": "streaming",
           "gratis": false,
@@ -2394,14 +2552,14 @@
         }
       ],
       "status_canal": "previsto",
-      "origem_canal": "regra de pacote: League Pass tem todos; fora do calendário do Prime Video (Hoops Brasil, 01/10) e sem jogo do Bulls na grade divulgada da ESPN/Disney+ (só a rodada de Natal foi publicada)",
+      "origem_canal": "calendário de TV do Brasil 2026/27 apurado pelo Hoops Brasil (02/10) põe este jogo do Bulls na ESPN 2/Disney+; ESPN Brasil ainda não confirmou a grade de janeiro. League Pass tem todos",
       "meu_time": true,
       "pontos": 6,
       "motivos": [
         "meu time"
       ],
       "por_que_vale": [
-        "Lakers são 2º do Oeste (19-6); Bulls 9º do Leste (10-15) (StatMuse, 16/12)."
+        "Lakers são 2º do Oeste (21-6); Bulls 8º do Leste (12-15) (ESPN, 19/12)."
       ],
       "interesses": [
         "chicago-bulls",
@@ -2445,7 +2603,7 @@
         "nfl"
       ],
       "meu_time": false,
-      "observacao": "Jogo flex da semana 17 sem data: a NFL decide até 21/12 se vai para sábado 2/1 (16h30 NBC/Peacock ou 20h Peacock exclusivo, ET) ou fica no domingo 3/1. Nada anunciado até 16/12; a data 3/1 é provisória (PFR mostra 13h ET de domingo como marcador).",
+      "observacao": "Jogo flex da semana 17 sem data: é um dos quatro candidatos (com Commanders @ Jaguars, Chiefs @ Chargers e Rams @ Buccaneers) a dois horários de sábado 2/1 (16h30 ET NBC/Peacock e 20h ET só no Peacock). Nada anunciado até 19/12 (nfl.com); decisão prevista para 21–22/12 (Yahoo Sports, 15/12). A data 3/1 é provisória.",
       "monogramas": [
         "DEN",
         "NE"
@@ -2470,7 +2628,7 @@
         }
       ],
       "status_canal": "previsto",
-      "origem_canal": "ESPN/Disney+ (plano premium) transmitiu a Copa do Mundo em 2025/26 (ESPN.com.br, Kranjska Gora, 8/3/2026); nenhuma confirmação de canal para 2026/27 encontrada (XSports só tem as etapas da Áustria)",
+      "origem_canal": "ESPN/Disney+ (plano premium) transmitiu a Copa do Mundo em 2025/26 (ESPN.com.br, Kranjska Gora, 8/3/2026); nenhuma confirmação para 2026/27 nas coberturas de Val d'Isère (Metrópoles 12/12, TV Sim 13/12); a XSports (TV aberta) só tem as etapas da Áustria (Portal Mídia Esporte, 24/10)",
       "meu_time": true,
       "pontos": 6,
       "motivos": [
@@ -2478,7 +2636,7 @@
       ],
       "por_que_vale": [
         "Lucas fez a dobradinha em Val d'Isère: venceu o gigante em 12/12 e o slalom em 13/12, este com 0s80 sobre Antoine Azzolin (Sky Sport Italia).",
-        "Lidera a geral da Copa do Mundo com 168 pontos de vantagem sobre Marco Odermatt e o ranking do slalom com 81 sobre Fabian Ax Swartz (Scimagazine, 13/12)."
+        "Lidera a geral da Copa do Mundo com 580 pontos, 88 à frente de Marco Odermatt, e os rankings do gigante (380 x 232 de Odermatt) e do slalom (200 x 119 de Fabian Ax Swartz) (Virgilio Sport, 17/12)."
       ],
       "interesses": [
         "lucas-pinheiro-braathen"
@@ -2576,7 +2734,8 @@
       "monogramas": [
         "CHE",
         "NEW"
-      ]
+      ],
+      "observacao": null
     },
     {
       "id": "laliga-2027-r18-rma-get",
@@ -2659,7 +2818,8 @@
       "monogramas": [
         "MAL",
         "ELC"
-      ]
+      ],
+      "observacao": null
     },
     {
       "id": "laliga-2027-r18-rac-ath",
@@ -2741,11 +2901,60 @@
         "nfl"
       ],
       "meu_time": true,
-      "observacao": "Domingo 3/1, 13h ET (FOX nos EUA). Não está entre os quatro jogos flex da semana 17 que podem ir para sábado 2/1 (nfl.com).",
+      "observacao": "Domingo 3/1, 13h ET (FOX nos EUA). Não está entre os quatro jogos flex da semana 17 (nfl.com, 19/12).",
       "monogramas": [
         "NYG",
         "DAL"
       ]
+    },
+    {
+      "id": "seriea-2027-r17-bol-juv",
+      "esporte": "futebol",
+      "competicao": "Serie A · 17ª rodada",
+      "titulo": "Bologna x Juventus",
+      "times": [
+        "Bologna",
+        "Juventus"
+      ],
+      "monogramas": [
+        "BOL",
+        "JUV"
+      ],
+      "inicio": "2027-01-03T16:45:00-03:00",
+      "horario_definido": true,
+      "situacao": "agendado",
+      "inicio_anterior": null,
+      "local": "Stadio Renato Dall'Ara, Bolonha",
+      "onde_assistir": [
+        {
+          "canal": "Disney+",
+          "tipo": "streaming",
+          "gratis": false,
+          "servico": "espn_disney"
+        },
+        {
+          "canal": "ESPN",
+          "tipo": "tv_fechada",
+          "gratis": false,
+          "servico": "espn_disney"
+        }
+      ],
+      "status_canal": "previsto",
+      "origem_canal": "Pacote 2026/27: ESPN/Disney+ têm todos os jogos; CazéTV tem 1 jogo por rodada em parceria com a Disney (Game Over Drive, 23/08/2026), escolha ainda não divulgada para esta rodada.",
+      "meu_time": false,
+      "pontos": 4,
+      "motivos": [
+        "os dois na metade de cima",
+        "briga direta por vaga europeia"
+      ],
+      "por_que_vale": [
+        "Juventus 7ª (24) e Bologna 8º (22), separados por 2 pontos (Sky Sport Italia, 18/12).",
+        "Domingo 3/1, 20h45 na Itália (TMW, calendário da Serie A)."
+      ],
+      "interesses": [
+        "futebol"
+      ],
+      "observacao": null
     },
     {
       "id": "laliga-2027-r18-cel-dep",
@@ -2894,6 +3103,18 @@
       "local": "Indianápolis",
       "onde_assistir": [
         {
+          "canal": "ESPN 2",
+          "tipo": "tv_fechada",
+          "gratis": false,
+          "servico": "espn_disney"
+        },
+        {
+          "canal": "Disney+",
+          "tipo": "streaming",
+          "gratis": false,
+          "servico": "espn_disney"
+        },
+        {
           "canal": "NBA League Pass",
           "tipo": "streaming",
           "gratis": false,
@@ -2901,16 +3122,15 @@
         }
       ],
       "status_canal": "previsto",
-      "origem_canal": "regra de pacote: League Pass tem todos; fora do calendário do Prime Video (Hoops Brasil, 01/10) e sem jogo do Bulls na grade divulgada da ESPN/Disney+ (só a rodada de Natal foi publicada)",
+      "origem_canal": "calendário de TV do Brasil 2026/27 apurado pelo Hoops Brasil (02/10) põe este jogo do Bulls na ESPN 2/Disney+; ESPN Brasil ainda não confirmou a grade de janeiro. League Pass tem todos",
       "meu_time": true,
       "pontos": 6,
       "motivos": [
-        "meu time",
-        "briga pelo play-in"
+        "meu time"
       ],
       "por_que_vale": [
-        "Pacers e Bulls têm a mesma campanha (10-15), na faixa do play-in do Leste (StatMuse, 16/12).",
-        "Jogo em rede nacional nos EUA (Peacock/NBCSN, FanDuel Research)."
+        "Pacers são 10º do Leste (11-16), na faixa do play-in, um jogo atrás do Bulls (8º, 12-15) (ESPN, 19/12).",
+        "Jogo em rede nacional nos EUA (Peacock/NBC Sports Network, NBA.com)."
       ],
       "interesses": [
         "chicago-bulls",
@@ -2963,7 +3183,8 @@
       "monogramas": [
         "ARS",
         "BRE"
-      ]
+      ],
+      "observacao": null
     },
     {
       "id": "nba-2027-01-05-mil-chi",
@@ -2992,14 +3213,14 @@
         }
       ],
       "status_canal": "previsto",
-      "origem_canal": "regra de pacote: League Pass tem todos; fora do calendário do Prime Video (Hoops Brasil, 01/10) e sem jogo do Bulls na grade divulgada da ESPN/Disney+ (só a rodada de Natal foi publicada)",
+      "origem_canal": "regra de pacote: League Pass tem todos; fora do calendário do Prime Video e da ESPN 2/Disney+ apurados pelo Hoops Brasil (01-02/10, reconferidos em 19/12)",
       "meu_time": true,
       "pontos": 6,
       "motivos": [
         "meu time"
       ],
       "por_que_vale": [
-        "Bucks são lanternas do Leste (5-22); Bulls 9º do Leste (10-15) (StatMuse, 16/12)."
+        "Bucks são lanternas do Leste (5-24); Bulls 8º (12-15) (ESPN, 19/12)."
       ],
       "interesses": [
         "chicago-bulls",
@@ -3048,7 +3269,7 @@
         "no seu Prime"
       ],
       "por_que_vale": [
-        "Timberwolves 3º (20-7) e Rockets 4º (19-7) do Oeste (StatMuse, 16/12)."
+        "Rockets 3º (21-7) e Timberwolves 4º (20-9) do Oeste (ESPN, 19/12)."
       ],
       "interesses": [
         "nba"
@@ -3092,7 +3313,8 @@
         "briga pelo título"
       ],
       "por_que_vale": [
-        "Lazio lidera com 39, 5 à frente da Inter, 2ª (34) (bloooog.it, 15/12)."
+        "Lazio lidera com 42, 5 à frente da Inter, 2ª (37), após 16 rodadas (Sky Sport Italia, 18/12).",
+        "Quarta 6/1, 20h45 na Itália (TMW, calendário da Serie A)."
       ],
       "interesses": [
         "futebol"
@@ -3100,7 +3322,8 @@
       "monogramas": [
         "LAZ",
         "INT"
-      ]
+      ],
+      "observacao": null
     },
     {
       "id": "pl-2027-r20-lee-mci",
@@ -3147,7 +3370,8 @@
       "monogramas": [
         "LEE",
         "MCI"
-      ]
+      ],
+      "observacao": null
     },
     {
       "id": "nba-2027-01-08-bos-lal",
@@ -3190,7 +3414,7 @@
         "no seu Prime"
       ],
       "por_que_vale": [
-        "Lakers 2º do Oeste (19-6); Celtics líderes do Leste (18-8) (StatMuse, 16/12) e campeões da NBA Cup 2026."
+        "Lakers 2º do Oeste (21-6); Celtics líderes do Leste (20-8) (ESPN, 19/12) e campeões da NBA Cup 2026."
       ],
       "interesses": [
         "nba"
@@ -3224,14 +3448,14 @@
         }
       ],
       "status_canal": "previsto",
-      "origem_canal": "regra de pacote: League Pass tem todos; fora do calendário do Prime Video (Hoops Brasil, 01/10) e sem jogo do Bulls na grade divulgada da ESPN/Disney+ (só a rodada de Natal foi publicada)",
+      "origem_canal": "regra de pacote: League Pass tem todos; fora do calendário do Prime Video e da ESPN 2/Disney+ apurados pelo Hoops Brasil (01-02/10, reconferidos em 19/12)",
       "meu_time": true,
       "pontos": 6,
       "motivos": [
         "meu time"
       ],
       "por_que_vale": [
-        "Kings têm a pior campanha da NBA (3-21); Bulls 9º do Leste (10-15) (StatMuse, 16/12).",
+        "Kings têm a pior campanha do Oeste (4-22); Bulls 8º do Leste (12-15) (ESPN, 19/12).",
         "Abre a viagem do Bulls pelo Oeste (Kings, Warriors, Suns e Jazz)."
       ],
       "interesses": [
@@ -3239,6 +3463,49 @@
         "nba"
       ],
       "observacao": "Jogo de quinta 7/1 nos EUA; começa à meia-noite de quinta para sexta."
+    },
+    {
+      "id": "laliga-2027-r19-elc-get",
+      "competicao": "LaLiga · 19ª rodada",
+      "titulo": "Elche x Getafe",
+      "times": [
+        "Elche",
+        "Getafe"
+      ],
+      "inicio": "2027-01-08T17:00:00-03:00",
+      "horario_definido": true,
+      "local": "Martínez Valero, Elche",
+      "pontos": 4,
+      "motivos": [
+        "dá pra ver (YouTube)",
+        "briga direta contra o rebaixamento"
+      ],
+      "por_que_vale": [
+        "Getafe 18º (13) e Elche 19º (12), os dois na zona (FC Barcelona, classificação de 14/12).",
+        "Sexta 8/1, 21h na Espanha; abre a 19ª rodada (laliga.com)."
+      ],
+      "esporte": "futebol",
+      "situacao": "alterado",
+      "inicio_anterior": "2027-01-10",
+      "onde_assistir": [
+        {
+          "canal": "CazéTV (YouTube)",
+          "tipo": "youtube",
+          "gratis": true,
+          "servico": "cazetv"
+        }
+      ],
+      "status_canal": "previsto",
+      "origem_canal": "Pacote 2026/27: CazéTV exibe 8 jogos por rodada e a SportyNet 2, os dois grátis no YouTube (MKT Esportivo, 13/08/2026). Divisão deste jogo ainda não divulgada.",
+      "interesses": [
+        "futebol"
+      ],
+      "meu_time": false,
+      "monogramas": [
+        "ELC",
+        "GET"
+      ],
+      "observacao": "LaLiga marcou para sexta 8/1, 21h na Espanha (antes previsto para domingo 10/1, sem hora)."
     },
     {
       "id": "rally-2027-dakar-prologo",
@@ -3257,10 +3524,10 @@
       "horario_definido": false,
       "situacao": "agendado",
       "inicio_anterior": null,
-      "local": "Algarve, Portugal",
+      "local": "Loulé (Estádio Algarve), Portugal",
       "onde_assistir": [],
       "status_canal": "desconhecido",
-      "origem_canal": "nenhuma emissora brasileira anunciou a transmissão; o OneRacing cita ESPN e Red Bull TV para o Brasil, sem fonte oficial",
+      "origem_canal": "nenhuma emissora brasileira anunciou a transmissão; a grade da ESPN para o Dakar 2027 ainda não saiu (Atleta Pro, 17/12); em edições recentes ESPN e Red Bull TV cobriram a prova. Ao vivo: rastreamento no site e app oficiais do Dakar",
       "meu_time": true,
       "pontos": 5,
       "motivos": [
@@ -3269,12 +3536,12 @@
       ],
       "por_que_vale": [
         "Lucas Moraes, campeão mundial de Rally-Raid em 2025, corre o Dakar 2027 pela Aston Martin, estreante na prova, ao lado de Fernando Alonso e Sébastien Loeb (Brazil Journal, 17/11).",
-        "Dakar 2027 vai de 9 a 23/1, de Portugal ao Marrocos, depois de sair da Arábia Saudita (Racer, 30/10)."
+        "Prólogo de 29 km cronometrados em Loulé; o Dakar 2027 vai de 9 a 23/1, de Portugal a Marrakech, com 4.341 km cronometrados (Atalayar, 30/10; road2rally, 31/10)."
       ],
       "interesses": [
         "brasil-grandes-eventos"
       ],
-      "observacao": "Sábado 9/1. Racer (30/10) põe a largada no Estádio Algarve (Loulé-Faro); as tabelas de percurso (Rio Times, Motonline) dão Portimão > Portimão, 287 km com 22 km cronometrados. Horário de largada não publicado; transmissão no Brasil não encontrada. O blog da Umnya (30/10) dá Loulé, 29 km cronometrados."
+      "observacao": "Sábado 9/1. Três fontes (Atalayar, road2rally e Atleta Pro) dão prólogo Loulé > Loulé com 29 km cronometrados; Motonline/Rio Times davam Portimão com 22 km e o Portugal Resident noticiou mudança da largada para Portimão (página não acessível). Horário não publicado. Brasileiros inscritos na lista da FIA de 15/12 (Atleta Pro): Lucas Moraes (Ultimate, nº 223, navegador Pablo Moreno), Rodrigo Varela/Enio Bozzano (Challenger), Bruno Varela, Gustavo Gugelmin e Pedro Mac Dowell/Daniel Spolidorio (SSV)."
     },
     {
       "id": "esqui-2027-adelboden-gs",
@@ -3295,7 +3562,7 @@
         }
       ],
       "status_canal": "previsto",
-      "origem_canal": "ESPN/Disney+ (plano premium) transmitiu a Copa do Mundo em 2025/26 (ESPN.com.br, Kranjska Gora, 8/3/2026); nenhuma confirmação de canal para 2026/27 encontrada (XSports só tem as etapas da Áustria)",
+      "origem_canal": "ESPN/Disney+ (plano premium) transmitiu a Copa do Mundo em 2025/26 (ESPN.com.br, Kranjska Gora, 8/3/2026); nenhuma confirmação para 2026/27 nas coberturas de Val d'Isère (Metrópoles 12/12, TV Sim 13/12); a XSports (TV aberta) só tem as etapas da Áustria (Portal Mídia Esporte, 24/10)",
       "meu_time": true,
       "pontos": 6,
       "motivos": [
@@ -3303,15 +3570,58 @@
       ],
       "por_que_vale": [
         "Lucas fez a dobradinha em Val d'Isère: venceu o gigante em 12/12 e o slalom em 13/12, este com 0s80 sobre Antoine Azzolin (Sky Sport Italia).",
-        "Lidera a geral da Copa do Mundo com 168 pontos de vantagem sobre Marco Odermatt e o ranking do slalom com 81 sobre Fabian Ax Swartz (Scimagazine, 13/12)."
+        "Lidera a geral da Copa do Mundo com 580 pontos, 88 à frente de Marco Odermatt, e os rankings do gigante (380 x 232 de Odermatt) e do slalom (200 x 119 de Fabian Ax Swartz) (Virgilio Sport, 17/12)."
       ],
       "interesses": [
         "lucas-pinheiro-braathen"
       ],
-      "observacao": "1ª descida por volta das 10h30 locais e 2ª às 13h30 (alps2alps, horário aproximado): 06h30 e 09h30 de Brasília. Slalom de Adelboden no dia seguinte.",
+      "observacao": "1ª descida às 10h30 locais (calendário neveitalia) e 2ª por volta das 13h30: 06h30 e 09h30 de Brasília. Slalom de Adelboden no dia seguinte.",
       "monogramas": [
         "LPB"
       ]
+    },
+    {
+      "id": "laliga-2027-r19-atm-rac",
+      "competicao": "LaLiga · 19ª rodada",
+      "titulo": "Atlético de Madrid x Racing Santander",
+      "times": [
+        "Atlético de Madrid",
+        "Racing Santander"
+      ],
+      "inicio": "2027-01-09T10:00:00-03:00",
+      "horario_definido": true,
+      "local": "Riyadh Air Metropolitano, Madri",
+      "pontos": 4,
+      "motivos": [
+        "dá pra ver (YouTube)",
+        "os dois na metade de cima"
+      ],
+      "por_que_vale": [
+        "Atlético 3º (35) e Racing 10º (21) (FC Barcelona, classificação de 14/12).",
+        "Sábado 9/1, 14h na Espanha (laliga.com)."
+      ],
+      "esporte": "futebol",
+      "situacao": "alterado",
+      "inicio_anterior": "2027-01-10",
+      "onde_assistir": [
+        {
+          "canal": "CazéTV (YouTube)",
+          "tipo": "youtube",
+          "gratis": true,
+          "servico": "cazetv"
+        }
+      ],
+      "status_canal": "previsto",
+      "origem_canal": "Pacote 2026/27: CazéTV exibe 8 jogos por rodada e a SportyNet 2, os dois grátis no YouTube (MKT Esportivo, 13/08/2026). Divisão deste jogo ainda não divulgada.",
+      "interesses": [
+        "futebol"
+      ],
+      "meu_time": false,
+      "monogramas": [
+        "ATM",
+        "RAC"
+      ],
+      "observacao": "LaLiga marcou para sábado 9/1, 14h na Espanha (antes previsto para domingo 10/1, sem hora)."
     },
     {
       "id": "seriea-2027-r19-rom-mil",
@@ -3350,7 +3660,8 @@
         "briga por vaga na Champions"
       ],
       "por_que_vale": [
-        "Milan 3º (34) e Roma 4ª (33), separados por 1 ponto (bloooog.it, 15/12)."
+        "Milan 3º (34) e Roma 4ª (33), separados por 1 ponto (Sky Sport Italia, 18/12).",
+        "Sábado 9/1, 18h na Itália (TMW, calendário da Serie A)."
       ],
       "interesses": [
         "futebol"
@@ -3358,7 +3669,51 @@
       "monogramas": [
         "ROM",
         "MIL"
-      ]
+      ],
+      "observacao": null
+    },
+    {
+      "id": "laliga-2027-r19-rma-lev",
+      "competicao": "LaLiga · 19ª rodada",
+      "titulo": "Real Madrid x Levante",
+      "times": [
+        "Real Madrid",
+        "Levante"
+      ],
+      "inicio": "2027-01-09T17:00:00-03:00",
+      "horario_definido": true,
+      "local": "Santiago Bernabéu, Madri",
+      "pontos": 3,
+      "motivos": [
+        "dá pra ver (YouTube)",
+        "brasileiro em destaque (Vini Jr.)"
+      ],
+      "por_que_vale": [
+        "Real Madrid 2º (40); Levante 17º (13), logo acima da zona (FC Barcelona, classificação de 14/12).",
+        "Sábado 9/1, 21h na Espanha (laliga.com)."
+      ],
+      "esporte": "futebol",
+      "situacao": "alterado",
+      "inicio_anterior": "2027-01-10",
+      "onde_assistir": [
+        {
+          "canal": "CazéTV (YouTube)",
+          "tipo": "youtube",
+          "gratis": true,
+          "servico": "cazetv"
+        }
+      ],
+      "status_canal": "previsto",
+      "origem_canal": "Pacote 2026/27: CazéTV exibe 8 jogos por rodada e a SportyNet 2, os dois grátis no YouTube (MKT Esportivo, 13/08/2026). Divisão deste jogo ainda não divulgada.",
+      "interesses": [
+        "futebol"
+      ],
+      "meu_time": false,
+      "monogramas": [
+        "RMA",
+        "LEV"
+      ],
+      "observacao": "LaLiga marcou para sábado 9/1, 21h na Espanha (antes previsto para domingo 10/1, sem hora)."
     },
     {
       "id": "nba-2027-01-09-chi-gsw",
@@ -3380,6 +3735,18 @@
       "local": "San Francisco (Chase Center)",
       "onde_assistir": [
         {
+          "canal": "ESPN 2",
+          "tipo": "tv_fechada",
+          "gratis": false,
+          "servico": "espn_disney"
+        },
+        {
+          "canal": "Disney+",
+          "tipo": "streaming",
+          "gratis": false,
+          "servico": "espn_disney"
+        },
+        {
           "canal": "NBA League Pass",
           "tipo": "streaming",
           "gratis": false,
@@ -3387,274 +3754,20 @@
         }
       ],
       "status_canal": "previsto",
-      "origem_canal": "regra de pacote: League Pass tem todos; fora do calendário do Prime Video (Hoops Brasil, 01/10) e sem jogo do Bulls na grade divulgada da ESPN/Disney+ (só a rodada de Natal foi publicada)",
+      "origem_canal": "calendário de TV do Brasil 2026/27 apurado pelo Hoops Brasil (02/10) põe este jogo do Bulls na ESPN 2/Disney+; ESPN Brasil ainda não confirmou a grade de janeiro. League Pass tem todos",
       "meu_time": true,
       "pontos": 6,
       "motivos": [
         "meu time"
       ],
       "por_que_vale": [
-        "Warriors são 9º do Oeste (14-11); Bulls 9º do Leste (10-15) (StatMuse, 16/12)."
+        "Warriors são 10º do Oeste (14-13); Bulls 8º do Leste (12-15) (ESPN, 19/12)."
       ],
       "interesses": [
         "chicago-bulls",
         "nba"
       ],
       "observacao": null
-    },
-    {
-      "id": "laliga-2027-r19-ala-rso",
-      "competicao": "LaLiga · 19ª rodada",
-      "titulo": "Alavés x Real Sociedad",
-      "times": [
-        "Alavés",
-        "Real Sociedad"
-      ],
-      "inicio": "2027-01-10",
-      "horario_definido": false,
-      "local": "Mendizorroza, Vitória",
-      "pontos": 4,
-      "motivos": [
-        "dá pra ver (YouTube)",
-        "os dois na metade de cima",
-        "dérbi basco"
-      ],
-      "por_que_vale": [
-        "Real Sociedad 6ª (25) e Alavés 9º (21) (La Grada, 15/12).",
-        "LaLiga ainda não marcou dia e hora dos jogos da 19ª rodada (data-base 10/1; futbolweb e VAVEL, 16/12)."
-      ],
-      "esporte": "futebol",
-      "situacao": "agendado",
-      "inicio_anterior": null,
-      "onde_assistir": [
-        {
-          "canal": "CazéTV (YouTube)",
-          "tipo": "youtube",
-          "gratis": true,
-          "servico": "cazetv"
-        }
-      ],
-      "status_canal": "previsto",
-      "origem_canal": "Pacote 2026/27: CazéTV exibe 8 jogos por rodada e a SportyNet 2, os dois grátis no YouTube (MKT Esportivo, 13/08/2026). Divisão deste jogo ainda não divulgada.",
-      "interesses": [
-        "futebol"
-      ],
-      "meu_time": false,
-      "monogramas": [
-        "ALA",
-        "RSO"
-      ]
-    },
-    {
-      "id": "laliga-2027-r19-ath-vil",
-      "competicao": "LaLiga · 19ª rodada",
-      "titulo": "Athletic x Villarreal",
-      "times": [
-        "Athletic",
-        "Villarreal"
-      ],
-      "inicio": "2027-01-10",
-      "horario_definido": false,
-      "local": "San Mamés, Bilbao",
-      "pontos": 6,
-      "motivos": [
-        "dá pra ver (YouTube)",
-        "os dois na metade de cima",
-        "briga direta por vaga europeia"
-      ],
-      "por_que_vale": [
-        "Athletic 7º e Villarreal 8º, ambos com 24 pontos (La Grada, 15/12).",
-        "LaLiga ainda não marcou dia e hora dos jogos da 19ª rodada (data-base 10/1; futbolweb e VAVEL, 16/12)."
-      ],
-      "esporte": "futebol",
-      "situacao": "agendado",
-      "inicio_anterior": null,
-      "onde_assistir": [
-        {
-          "canal": "CazéTV (YouTube)",
-          "tipo": "youtube",
-          "gratis": true,
-          "servico": "cazetv"
-        }
-      ],
-      "status_canal": "previsto",
-      "origem_canal": "Pacote 2026/27: CazéTV exibe 8 jogos por rodada e a SportyNet 2, os dois grátis no YouTube (MKT Esportivo, 13/08/2026). Divisão deste jogo ainda não divulgada.",
-      "interesses": [
-        "futebol"
-      ],
-      "meu_time": false,
-      "monogramas": [
-        "ATH",
-        "VIL"
-      ]
-    },
-    {
-      "id": "laliga-2027-r19-atm-rac",
-      "competicao": "LaLiga · 19ª rodada",
-      "titulo": "Atlético de Madrid x Racing Santander",
-      "times": [
-        "Atlético de Madrid",
-        "Racing Santander"
-      ],
-      "inicio": "2027-01-10",
-      "horario_definido": false,
-      "local": "Riyadh Air Metropolitano, Madri",
-      "pontos": 4,
-      "motivos": [
-        "dá pra ver (YouTube)",
-        "os dois na metade de cima"
-      ],
-      "por_que_vale": [
-        "Atlético 3º (35) e Racing 10º (21) (La Grada, 15/12).",
-        "LaLiga ainda não marcou dia e hora dos jogos da 19ª rodada (data-base 10/1; futbolweb e VAVEL, 16/12)."
-      ],
-      "esporte": "futebol",
-      "situacao": "agendado",
-      "inicio_anterior": null,
-      "onde_assistir": [
-        {
-          "canal": "CazéTV (YouTube)",
-          "tipo": "youtube",
-          "gratis": true,
-          "servico": "cazetv"
-        }
-      ],
-      "status_canal": "previsto",
-      "origem_canal": "Pacote 2026/27: CazéTV exibe 8 jogos por rodada e a SportyNet 2, os dois grátis no YouTube (MKT Esportivo, 13/08/2026). Divisão deste jogo ainda não divulgada.",
-      "interesses": [
-        "futebol"
-      ],
-      "meu_time": false,
-      "monogramas": [
-        "ATM",
-        "RAC"
-      ]
-    },
-    {
-      "id": "laliga-2027-r19-elc-get",
-      "competicao": "LaLiga · 19ª rodada",
-      "titulo": "Elche x Getafe",
-      "times": [
-        "Elche",
-        "Getafe"
-      ],
-      "inicio": "2027-01-10",
-      "horario_definido": false,
-      "local": "Martínez Valero, Elche",
-      "pontos": 4,
-      "motivos": [
-        "dá pra ver (YouTube)",
-        "briga direta contra o rebaixamento"
-      ],
-      "por_que_vale": [
-        "Getafe 18º (13) e Elche 19º (12), os dois na zona (La Grada, 15/12).",
-        "LaLiga ainda não marcou dia e hora dos jogos da 19ª rodada (data-base 10/1; futbolweb e VAVEL, 16/12)."
-      ],
-      "esporte": "futebol",
-      "situacao": "agendado",
-      "inicio_anterior": null,
-      "onde_assistir": [
-        {
-          "canal": "CazéTV (YouTube)",
-          "tipo": "youtube",
-          "gratis": true,
-          "servico": "cazetv"
-        }
-      ],
-      "status_canal": "previsto",
-      "origem_canal": "Pacote 2026/27: CazéTV exibe 8 jogos por rodada e a SportyNet 2, os dois grátis no YouTube (MKT Esportivo, 13/08/2026). Divisão deste jogo ainda não divulgada.",
-      "interesses": [
-        "futebol"
-      ],
-      "meu_time": false,
-      "monogramas": [
-        "ELC",
-        "GET"
-      ]
-    },
-    {
-      "id": "laliga-2027-r19-osa-bar",
-      "competicao": "LaLiga · 19ª rodada",
-      "titulo": "Osasuna x Barcelona",
-      "times": [
-        "Osasuna",
-        "Barcelona"
-      ],
-      "inicio": "2027-01-10",
-      "horario_definido": false,
-      "local": "El Sadar, Pamplona",
-      "pontos": 3,
-      "motivos": [
-        "dá pra ver (YouTube)",
-        "brasileiro em destaque (Raphinha)"
-      ],
-      "por_que_vale": [
-        "Barcelona lidera com 48, 8 à frente do Real Madrid; Osasuna é 12º (19) (La Grada, 15/12).",
-        "LaLiga ainda não marcou dia e hora dos jogos da 19ª rodada (data-base 10/1; futbolweb e VAVEL, 16/12)."
-      ],
-      "esporte": "futebol",
-      "situacao": "agendado",
-      "inicio_anterior": null,
-      "onde_assistir": [
-        {
-          "canal": "CazéTV (YouTube)",
-          "tipo": "youtube",
-          "gratis": true,
-          "servico": "cazetv"
-        }
-      ],
-      "status_canal": "previsto",
-      "origem_canal": "Pacote 2026/27: CazéTV exibe 8 jogos por rodada e a SportyNet 2, os dois grátis no YouTube (MKT Esportivo, 13/08/2026). Divisão deste jogo ainda não divulgada.",
-      "interesses": [
-        "futebol"
-      ],
-      "meu_time": false,
-      "monogramas": [
-        "OSA",
-        "BAR"
-      ]
-    },
-    {
-      "id": "laliga-2027-r19-rma-lev",
-      "competicao": "LaLiga · 19ª rodada",
-      "titulo": "Real Madrid x Levante",
-      "times": [
-        "Real Madrid",
-        "Levante"
-      ],
-      "inicio": "2027-01-10",
-      "horario_definido": false,
-      "local": "Santiago Bernabéu, Madri",
-      "pontos": 3,
-      "motivos": [
-        "dá pra ver (YouTube)",
-        "brasileiro em destaque (Vini Jr.)"
-      ],
-      "por_que_vale": [
-        "Real Madrid 2º (40); Levante 17º (13), logo acima da zona (La Grada, 15/12).",
-        "LaLiga ainda não marcou dia e hora dos jogos da 19ª rodada (data-base 10/1; futbolweb e VAVEL, 16/12)."
-      ],
-      "esporte": "futebol",
-      "situacao": "agendado",
-      "inicio_anterior": null,
-      "onde_assistir": [
-        {
-          "canal": "CazéTV (YouTube)",
-          "tipo": "youtube",
-          "gratis": true,
-          "servico": "cazetv"
-        }
-      ],
-      "status_canal": "previsto",
-      "origem_canal": "Pacote 2026/27: CazéTV exibe 8 jogos por rodada e a SportyNet 2, os dois grátis no YouTube (MKT Esportivo, 13/08/2026). Divisão deste jogo ainda não divulgada.",
-      "interesses": [
-        "futebol"
-      ],
-      "meu_time": false,
-      "monogramas": [
-        "RMA",
-        "LEV"
-      ]
     },
     {
       "id": "nfl-2026-w18-chi-min",
@@ -3693,7 +3806,7 @@
         "nfl"
       ],
       "meu_time": false,
-      "observacao": "Semana 18: CBS Sports lista todos os jogos em 10/1 com horário TBA; três irão para sábado 9/1 (13h ET Netflix, 16h30 e 20h ET), definidos após 4/1.",
+      "observacao": "Semana 18: nfl.com (18/12) lista todos os jogos com data, horário e emissora a definir; três irão para sábado 9/1 (13h ET na Netflix, 16h30 e 20h ET na ESPN/ABC) e o resto fica no domingo 10/1 (13h, 16h25 ou 20h20 ET). A NFL anuncia depois da semana 17 (após o Monday Night de 4/1).",
       "monogramas": [
         "CHI",
         "MIN"
@@ -3737,7 +3850,7 @@
         "nfl"
       ],
       "meu_time": false,
-      "observacao": "Semana 18: CBS Sports lista todos os jogos em 10/1 com horário TBA; três irão para sábado 9/1 (13h ET Netflix, 16h30 e 20h ET), definidos após 4/1.",
+      "observacao": "Semana 18: nfl.com (18/12) lista todos os jogos com data, horário e emissora a definir; três irão para sábado 9/1 (13h ET na Netflix, 16h30 e 20h ET na ESPN/ABC) e o resto fica no domingo 10/1 (13h, 16h25 ou 20h20 ET). A NFL anuncia depois da semana 17 (após o Monday Night de 4/1).",
       "monogramas": [
         "CLE",
         "CIN"
@@ -3779,7 +3892,7 @@
         "nfl"
       ],
       "meu_time": false,
-      "observacao": "Semana 18: CBS Sports lista todos os jogos em 10/1 com horário TBA; três irão para sábado 9/1 (13h ET Netflix, 16h30 e 20h ET), definidos após 4/1.",
+      "observacao": "Semana 18: nfl.com (18/12) lista todos os jogos com data, horário e emissora a definir; três irão para sábado 9/1 (13h ET na Netflix, 16h30 e 20h ET na ESPN/ABC) e o resto fica no domingo 10/1 (13h, 16h25 ou 20h20 ET). A NFL anuncia depois da semana 17 (após o Monday Night de 4/1).",
       "monogramas": [
         "DET",
         "GB"
@@ -3823,7 +3936,7 @@
         "nfl"
       ],
       "meu_time": true,
-      "observacao": "Semana 18: CBS Sports lista todos os jogos em 10/1 com horário TBA; três irão para sábado 9/1 (13h ET Netflix, 16h30 e 20h ET), definidos após 4/1.",
+      "observacao": "Semana 18: nfl.com (18/12) lista todos os jogos com data, horário e emissora a definir; três irão para sábado 9/1 (13h ET na Netflix, 16h30 e 20h ET na ESPN/ABC) e o resto fica no domingo 10/1 (13h, 16h25 ou 20h20 ET). A NFL anuncia depois da semana 17 (após o Monday Night de 4/1).",
       "monogramas": [
         "PHI",
         "NYG"
@@ -3865,7 +3978,7 @@
         "nfl"
       ],
       "meu_time": false,
-      "observacao": "Semana 18: CBS Sports lista todos os jogos em 10/1 com horário TBA; três irão para sábado 9/1 (13h ET Netflix, 16h30 e 20h ET), definidos após 4/1.",
+      "observacao": "Semana 18: nfl.com (18/12) lista todos os jogos com data, horário e emissora a definir; três irão para sábado 9/1 (13h ET na Netflix, 16h30 e 20h ET na ESPN/ABC) e o resto fica no domingo 10/1 (13h, 16h25 ou 20h20 ET). A NFL anuncia depois da semana 17 (após o Monday Night de 4/1).",
       "monogramas": [
         "SEA",
         "LAR"
@@ -3928,7 +4041,7 @@
         "palmeiras",
         "futebol"
       ],
-      "observacao": "Data-base 10/1; a FPF ainda não detalhou dia, horário e estádio (em 2026 a tabela detalhada saiu em 20/12). Só o HBO Max é garantido; Record/CazéTV dependem da escolha."
+      "observacao": "Data-base domingo 10/1. Conferido em 19/12: a FPF ainda não publicou a tabela detalhada (horário, estádio e emissora por jogo); o site paulistao2027.com.br (atualizado em 3/12) segue com 'horário a confirmar'. Em 2026 a tabela detalhada saiu num sábado 20/12. Só o HBO Max é garantido; Record/CazéTV/TNT dependem da escolha."
     },
     {
       "esporte": "rally",
@@ -3943,7 +4056,7 @@
       "inicio_anterior": null,
       "onde_assistir": [],
       "status_canal": "desconhecido",
-      "origem_canal": "nenhuma emissora brasileira anunciou a transmissão; o OneRacing cita ESPN e Red Bull TV para o Brasil, sem fonte oficial",
+      "origem_canal": "nenhuma emissora brasileira anunciou a transmissão; a grade da ESPN para o Dakar 2027 ainda não saiu (Atleta Pro, 17/12); em edições recentes ESPN e Red Bull TV cobriram a prova. Ao vivo: rastreamento no site e app oficiais do Dakar",
       "meu_time": true,
       "interesses": [
         "brasil-grandes-eventos"
@@ -3954,17 +4067,17 @@
       "id": "rally-2027-dakar-etapa1",
       "titulo": "Dakar: 1ª etapa com Lucas Moraes",
       "inicio": "2027-01-10",
-      "local": "Algarve, Portugal",
+      "local": "Loulé, Algarve, Portugal",
       "pontos": 5,
       "motivos": [
         "brasileiro protagonista",
         "1ª etapa"
       ],
       "por_que_vale": [
-        "1ª etapa especial do Dakar 2027: Portimão > Portimão, 600 km com 115 km cronometrados (Motonline e Rio Times).",
+        "1ª etapa do Dakar 2027: Loulé > Loulé com 100 km cronometrados, última em Portugal antes da travessia para o Marrocos (road2rally, 31/10; Atalayar, 30/10).",
         "Lucas Moraes estreia pela Aston Martin (Brazil Journal, 17/11)."
       ],
-      "observacao": "Domingo 10/1. Segunda 11/1 é a transferência de Portugal para o Marrocos (balsa até Nador), sem especial."
+      "observacao": "Domingo 10/1. Segunda 11/1 é só deslocamento de Loulé a Bouarfa (590 km), sem especial (road2rally). Motonline/Rio Times davam Portimão e 115 km cronometrados."
     },
     {
       "id": "esqui-2027-adelboden-sl",
@@ -3985,7 +4098,7 @@
         }
       ],
       "status_canal": "previsto",
-      "origem_canal": "ESPN/Disney+ transmitiu a Copa do Mundo na temporada 2025/26; direitos de 2026/27 no Brasil não confirmados (XSports só tem as etapas da Áustria)",
+      "origem_canal": "ESPN/Disney+ (plano premium) transmitiu a Copa do Mundo em 2025/26 (ESPN.com.br, Kranjska Gora, 8/3/2026); nenhuma confirmação para 2026/27 nas coberturas de Val d'Isère (Metrópoles 12/12, TV Sim 13/12); a XSports (TV aberta) só tem as etapas da Áustria (Portal Mídia Esporte, 24/10)",
       "meu_time": true,
       "pontos": 6,
       "motivos": [
@@ -3993,7 +4106,7 @@
       ],
       "por_que_vale": [
         "Lucas fez a dobradinha em Val d'Isère: venceu o gigante em 12/12 e o slalom em 13/12, este com 0s80 sobre Antoine Azzolin (Sky Sport Italia).",
-        "Lidera a geral da Copa do Mundo com 168 pontos de vantagem sobre Marco Odermatt e o ranking do slalom com 81 sobre Fabian Ax Swartz (Scimagazine, 13/12)."
+        "Lidera a geral da Copa do Mundo com 580 pontos, 88 à frente de Marco Odermatt, e os rankings do gigante (380 x 232 de Odermatt) e do slalom (200 x 119 de Fabian Ax Swartz) (Virgilio Sport, 17/12)."
       ],
       "interesses": [
         "lucas-pinheiro-braathen"
@@ -4020,8 +4133,8 @@
         "briga pelo título e por vaga na Champions"
       ],
       "por_que_vale": [
-        "Lazio lidera com 39; Como é 5º (32), a 1 ponto do G4 (bloooog.it, 15/12).",
-        "Domingo 10/1, 12h30 na Itália (calendário oficial, calciodangolo)."
+        "Lazio lidera com 42; Como é 5º (32), a 1 ponto do G4 (Sky Sport Italia, 18/12).",
+        "Domingo 10/1, 12h30 na Itália (TMW, calendário da Serie A)."
       ],
       "esporte": "futebol",
       "situacao": "agendado",
@@ -4049,7 +4162,96 @@
       "monogramas": [
         "COM",
         "LAZ"
-      ]
+      ],
+      "observacao": null
+    },
+    {
+      "id": "laliga-2027-r19-ala-rso",
+      "competicao": "LaLiga · 19ª rodada",
+      "titulo": "Alavés x Real Sociedad",
+      "times": [
+        "Alavés",
+        "Real Sociedad"
+      ],
+      "inicio": "2027-01-10T10:00:00-03:00",
+      "horario_definido": true,
+      "local": "Mendizorroza, Vitória",
+      "pontos": 4,
+      "motivos": [
+        "dá pra ver (YouTube)",
+        "os dois na metade de cima",
+        "dérbi basco"
+      ],
+      "por_que_vale": [
+        "Real Sociedad 6ª (25) e Alavés 9º (21) (FC Barcelona, classificação de 14/12).",
+        "Domingo 10/1, 14h na Espanha (footballwebpages, grade da LaLiga, 19/12)."
+      ],
+      "esporte": "futebol",
+      "situacao": "agendado",
+      "inicio_anterior": null,
+      "onde_assistir": [
+        {
+          "canal": "CazéTV (YouTube)",
+          "tipo": "youtube",
+          "gratis": true,
+          "servico": "cazetv"
+        }
+      ],
+      "status_canal": "previsto",
+      "origem_canal": "Pacote 2026/27: CazéTV exibe 8 jogos por rodada e a SportyNet 2, os dois grátis no YouTube (MKT Esportivo, 13/08/2026). Divisão deste jogo ainda não divulgada.",
+      "interesses": [
+        "futebol"
+      ],
+      "meu_time": false,
+      "monogramas": [
+        "ALA",
+        "RSO"
+      ],
+      "observacao": "LaLiga marcou a 19ª rodada: domingo 10/1, 14h na Espanha."
+    },
+    {
+      "id": "laliga-2027-r19-ath-vil",
+      "competicao": "LaLiga · 19ª rodada",
+      "titulo": "Athletic x Villarreal",
+      "times": [
+        "Athletic",
+        "Villarreal"
+      ],
+      "inicio": "2027-01-10T14:30:00-03:00",
+      "horario_definido": true,
+      "local": "San Mamés, Bilbao",
+      "pontos": 6,
+      "motivos": [
+        "dá pra ver (YouTube)",
+        "os dois na metade de cima",
+        "briga direta por vaga europeia"
+      ],
+      "por_que_vale": [
+        "Athletic 7º e Villarreal 8º, ambos com 24 pontos (FC Barcelona, classificação de 14/12).",
+        "Domingo 10/1, 18h30 na Espanha (footballwebpages, grade da LaLiga, 19/12)."
+      ],
+      "esporte": "futebol",
+      "situacao": "agendado",
+      "inicio_anterior": null,
+      "onde_assistir": [
+        {
+          "canal": "CazéTV (YouTube)",
+          "tipo": "youtube",
+          "gratis": true,
+          "servico": "cazetv"
+        }
+      ],
+      "status_canal": "previsto",
+      "origem_canal": "Pacote 2026/27: CazéTV exibe 8 jogos por rodada e a SportyNet 2, os dois grátis no YouTube (MKT Esportivo, 13/08/2026). Divisão deste jogo ainda não divulgada.",
+      "interesses": [
+        "futebol"
+      ],
+      "meu_time": false,
+      "monogramas": [
+        "ATH",
+        "VIL"
+      ],
+      "observacao": "LaLiga marcou a 19ª rodada: domingo 10/1, 18h30 na Espanha."
     },
     {
       "id": "seriea-2027-r19-int-juv",
@@ -4068,8 +4270,8 @@
         "os dois na metade de cima"
       ],
       "por_que_vale": [
-        "Derby d'Italia: Inter 2ª (34) e Juventus 7ª (24) (bloooog.it, 15/12).",
-        "Domingo 10/1, 20h45 na Itália (calendário oficial, calciodangolo)."
+        "Derby d'Italia: Inter 2ª (37) e Juventus 7ª (24) (Sky Sport Italia, 18/12).",
+        "Domingo 10/1, 20h45 na Itália (TMW, calendário da Serie A)."
       ],
       "esporte": "futebol",
       "situacao": "agendado",
@@ -4097,7 +4299,51 @@
       "monogramas": [
         "INT",
         "JUV"
-      ]
+      ],
+      "observacao": null
+    },
+    {
+      "id": "laliga-2027-r19-osa-bar",
+      "competicao": "LaLiga · 19ª rodada",
+      "titulo": "Osasuna x Barcelona",
+      "times": [
+        "Osasuna",
+        "Barcelona"
+      ],
+      "inicio": "2027-01-10T17:00:00-03:00",
+      "horario_definido": true,
+      "local": "El Sadar, Pamplona",
+      "pontos": 3,
+      "motivos": [
+        "dá pra ver (YouTube)",
+        "brasileiro em destaque (Raphinha)"
+      ],
+      "por_que_vale": [
+        "Barcelona lidera com 48, 8 à frente do Real Madrid; Osasuna é 12º (19) (FC Barcelona, classificação de 14/12).",
+        "Domingo 10/1, 21h na Espanha (footballwebpages, grade da LaLiga, 19/12)."
+      ],
+      "esporte": "futebol",
+      "situacao": "agendado",
+      "inicio_anterior": null,
+      "onde_assistir": [
+        {
+          "canal": "CazéTV (YouTube)",
+          "tipo": "youtube",
+          "gratis": true,
+          "servico": "cazetv"
+        }
+      ],
+      "status_canal": "previsto",
+      "origem_canal": "Pacote 2026/27: CazéTV exibe 8 jogos por rodada e a SportyNet 2, os dois grátis no YouTube (MKT Esportivo, 13/08/2026). Divisão deste jogo ainda não divulgada.",
+      "interesses": [
+        "futebol"
+      ],
+      "meu_time": false,
+      "monogramas": [
+        "OSA",
+        "BAR"
+      ],
+      "observacao": "LaLiga marcou a 19ª rodada: domingo 10/1, 21h na Espanha."
     },
     {
       "id": "nba-2027-01-10-chi-phx",
@@ -4126,20 +4372,21 @@
         }
       ],
       "status_canal": "previsto",
-      "origem_canal": "regra de pacote: League Pass tem todos; fora do calendário do Prime Video (Hoops Brasil, 01/10) e sem jogo do Bulls na grade divulgada da ESPN/Disney+ (só a rodada de Natal foi publicada)",
+      "origem_canal": "regra de pacote: League Pass tem todos; fora do calendário do Prime Video e da ESPN 2/Disney+ apurados pelo Hoops Brasil (01-02/10, reconferidos em 19/12)",
       "meu_time": true,
       "pontos": 6,
       "motivos": [
         "meu time"
       ],
       "por_que_vale": [
-        "Suns são 11º do Oeste (11-14); Bulls 9º do Leste (10-15) (StatMuse, 16/12).",
+        "Suns são 11º do Oeste (13-14); Bulls 8º do Leste (12-15) (ESPN, 19/12).",
         "Terceiro jogo da viagem do Bulls pelo Oeste."
       ],
       "interesses": [
         "chicago-bulls",
         "nba"
-      ]
+      ],
+      "observacao": null
     },
     {
       "esporte": "rally",
@@ -4154,7 +4401,7 @@
       "inicio_anterior": null,
       "onde_assistir": [],
       "status_canal": "desconhecido",
-      "origem_canal": "nenhuma emissora brasileira anunciou a transmissão; o OneRacing cita ESPN e Red Bull TV para o Brasil, sem fonte oficial",
+      "origem_canal": "nenhuma emissora brasileira anunciou a transmissão; a grade da ESPN para o Dakar 2027 ainda não saiu (Atleta Pro, 17/12); em edições recentes ESPN e Red Bull TV cobriram a prova. Ao vivo: rastreamento no site e app oficiais do Dakar",
       "meu_time": true,
       "interesses": [
         "brasil-grandes-eventos"
@@ -4175,53 +4422,6 @@
         "2ª etapa: Bouârfa > Bouârfa, 490 km com 390 km cronometrados, primeira no deserto marroquino (Motonline e Rio Times)."
       ],
       "observacao": "Terça 12/1. Datas por etapa vêm das tabelas de percurso publicadas por Motonline e Rio Times (baseadas no anúncio da A.S.O.); horário não publicado."
-    },
-    {
-      "id": "nba-2027-01-12-was-phi",
-      "esporte": "nba",
-      "competicao": "NBA · temporada regular",
-      "titulo": "76ers x Wizards",
-      "times": [
-        "76ers",
-        "Wizards"
-      ],
-      "monogramas": [
-        "PHI",
-        "WAS"
-      ],
-      "inicio": "2027-01-12T22:00:00-03:00",
-      "horario_definido": true,
-      "situacao": "agendado",
-      "inicio_anterior": null,
-      "local": "Filadélfia",
-      "onde_assistir": [
-        {
-          "canal": "Prime Video",
-          "tipo": "streaming",
-          "gratis": false,
-          "servico": "prime_video"
-        },
-        {
-          "canal": "NBA League Pass",
-          "tipo": "streaming",
-          "gratis": false,
-          "servico": "league_pass"
-        }
-      ],
-      "status_canal": "previsto",
-      "origem_canal": "calendário do Prime Video 2026/27 apurado pelo Hoops Brasil (01/10, reconferido em 16/12); o Prime ainda não publicou lista semanal",
-      "meu_time": false,
-      "pontos": 2,
-      "motivos": [
-        "no seu Prime",
-        "entra pelo piso semanal"
-      ],
-      "por_que_vale": [
-        "76ers são 3º do Leste (18-9); Wizards 13º (9-17) (StatMuse, 16/12)."
-      ],
-      "interesses": [
-        "nba"
-      ]
     },
     {
       "id": "nba-2027-01-12-chi-uta",
@@ -4250,20 +4450,21 @@
         }
       ],
       "status_canal": "previsto",
-      "origem_canal": "regra de pacote: League Pass tem todos; fora do calendário do Prime Video (Hoops Brasil, 01/10) e sem jogo do Bulls na grade divulgada da ESPN/Disney+ (só a rodada de Natal foi publicada)",
+      "origem_canal": "regra de pacote: League Pass tem todos; fora do calendário do Prime Video e da ESPN 2/Disney+ apurados pelo Hoops Brasil (01-02/10, reconferidos em 19/12)",
       "meu_time": true,
       "pontos": 6,
       "motivos": [
         "meu time"
       ],
       "por_que_vale": [
-        "Jazz são 13º do Oeste (7-20); os dois se enfrentam antes em Chicago em 16/12.",
+        "Jazz são 13º do Oeste (7-22) (ESPN, 19/12); o Bulls venceu o Jazz por 131 a 96 em Chicago em 16/12 (AP/TSN).",
         "Fecha a viagem do Bulls pelo Oeste (Kings, Warriors, Suns e Jazz)."
       ],
       "interesses": [
         "chicago-bulls",
         "nba"
-      ]
+      ],
+      "observacao": null
     },
     {
       "id": "paulista-2027-r02-palmeiras-santos",
@@ -4321,7 +4522,7 @@
         "palmeiras",
         "futebol"
       ],
-      "observacao": "Data-base quarta 13/1; a FPF ainda não definiu horário nem estádio. Só o HBO Max é garantido; Record/CazéTV dependem da escolha."
+      "observacao": "Data-base quarta 13/1. Conferido em 19/12: a FPF ainda não definiu horário, estádio nem emissora por jogo (paulistao2027.com.br, atualizado em 3/12). Só o HBO Max é garantido; Record/CazéTV/TNT dependem da escolha."
     },
     {
       "esporte": "rally",
@@ -4336,7 +4537,7 @@
       "inicio_anterior": null,
       "onde_assistir": [],
       "status_canal": "desconhecido",
-      "origem_canal": "nenhuma emissora brasileira anunciou a transmissão; o OneRacing cita ESPN e Red Bull TV para o Brasil, sem fonte oficial",
+      "origem_canal": "nenhuma emissora brasileira anunciou a transmissão; a grade da ESPN para o Dakar 2027 ainda não saiu (Atleta Pro, 17/12); em edições recentes ESPN e Red Bull TV cobriram a prova. Ao vivo: rastreamento no site e app oficiais do Dakar",
       "meu_time": true,
       "interesses": [
         "brasil-grandes-eventos"
@@ -4426,11 +4627,12 @@
       "meu_time": false,
       "pontos": 4,
       "motivos": [
-        "4º x 2º (topo de tabela)",
+        "2º x 3º (topo de tabela)",
         "briga pelo título"
       ],
       "por_que_vale": [
-        "Leverkusen 2º (28) e Bayern 4º (26), a 2 e 4 pontos do líder Dortmund após 13 rodadas (DFB)."
+        "Bayern subiu a 2º (29) com o 2 a 0 no Werder em 18/12 e fica a 1 ponto do líder Dortmund; Leverkusen é 3º (28) (ZDF, 18/12; sportschau).",
+        "Quarta 13/1, 20h30 na Alemanha (anstosszeiten.de)."
       ],
       "interesses": [
         "futebol"
@@ -4454,7 +4656,7 @@
       "inicio_anterior": null,
       "onde_assistir": [],
       "status_canal": "desconhecido",
-      "origem_canal": "nenhuma emissora brasileira anunciou a transmissão; o OneRacing cita ESPN e Red Bull TV para o Brasil, sem fonte oficial",
+      "origem_canal": "nenhuma emissora brasileira anunciou a transmissão; a grade da ESPN para o Dakar 2027 ainda não saiu (Atleta Pro, 17/12); em edições recentes ESPN e Red Bull TV cobriram a prova. Ao vivo: rastreamento no site e app oficiais do Dakar",
       "meu_time": true,
       "interesses": [
         "brasil-grandes-eventos"
@@ -4488,7 +4690,7 @@
       "inicio_anterior": null,
       "onde_assistir": [],
       "status_canal": "desconhecido",
-      "origem_canal": "transmissora de 2027 não encontrada; em 2025 a CazéTV exibiu o Mundial no YouTube (Olimpíada Todo Dia, 10/01/2025), mas os direitos eram daquela edição",
+      "origem_canal": "nenhuma emissora anunciou os direitos de 2027 até 17/12 (Atleta Pro); em 2025 a seleção passou na CazéTV (YouTube) e no SporTV, mas eram direitos daquela edição",
       "meu_time": true,
       "interesses": [
         "brasil-grandes-eventos"
@@ -4508,9 +4710,10 @@
         "clássico sul-americano"
       ],
       "por_que_vale": [
-        "Estreia do Brasil no Mundial; o grupo D tem ainda França (16/1) e Kuwait (18/1), e três dos quatro avançam (Olimpíada Todo Dia)."
+        "Estreia do Brasil no Mundial, na Porsche-Arena de Stuttgart; o grupo D tem ainda França (16/1) e Kuwait (18/1) (Atleta Pro, 17/12).",
+        "Três dos quatro de cada grupo avançam à fase principal (Olimpíada Todo Dia)."
       ],
-      "observacao": "A tabela é a programação inicial da competição e pode ter ajustes.",
+      "observacao": "18h de Stuttgart (14h de Brasília) na tabela do comitê organizador (handball2027.de); o IHF (18/6) avisa que os jogos do grupo D podem passar para 18h30 (14h30 de Brasília) conforme a TV francesa.",
       "times": [
         "Argentina",
         "Brasil"
@@ -4557,12 +4760,12 @@
         "NBA Paris Game"
       ],
       "por_que_vale": [
-        "Jogo da temporada regular em Paris, terra de Wembanyama; Spurs lideram o Oeste (22-5) e Pelicans são 12º (8-19) (StatMuse, 16/12)."
+        "Jogo da temporada regular em Paris, terra de Wembanyama; Spurs lideram o Oeste (23-6) e Pelicans são 12º (8-21) (ESPN, 19/12)."
       ],
       "interesses": [
         "nba"
       ],
-      "observacao": "14h ET (NBA.com), 16h de Brasília; os dois voltam a jogar em Manchester em 17/1."
+      "observacao": "19h GMT (Sports Mole), 16h de Brasília; os dois voltam a jogar em Manchester em 17/1."
     },
     {
       "id": "nba-2027-01-14-min-chi",
@@ -4591,14 +4794,14 @@
         }
       ],
       "status_canal": "previsto",
-      "origem_canal": "regra de pacote: League Pass tem todos; fora do calendário do Prime Video (Hoops Brasil, 01/10) e sem jogo do Bulls na grade divulgada da ESPN/Disney+ (só a rodada de Natal foi publicada)",
+      "origem_canal": "regra de pacote: League Pass tem todos; fora do calendário do Prime Video e da ESPN 2/Disney+ apurados pelo Hoops Brasil (01-02/10, reconferidos em 19/12)",
       "meu_time": true,
       "pontos": 6,
       "motivos": [
         "meu time"
       ],
       "por_que_vale": [
-        "Volta do Bulls para casa após quatro jogos no Oeste; Timberwolves são 3º do Oeste (20-7) (StatMuse, 16/12)."
+        "Volta do Bulls para casa após quatro jogos no Oeste; Timberwolves são 4º do Oeste (20-9) (ESPN, 19/12)."
       ],
       "interesses": [
         "chicago-bulls",
@@ -4619,7 +4822,7 @@
       "inicio_anterior": null,
       "onde_assistir": [],
       "status_canal": "desconhecido",
-      "origem_canal": "nenhuma emissora brasileira anunciou a transmissão; o OneRacing cita ESPN e Red Bull TV para o Brasil, sem fonte oficial",
+      "origem_canal": "nenhuma emissora brasileira anunciou a transmissão; a grade da ESPN para o Dakar 2027 ainda não saiu (Atleta Pro, 17/12); em edições recentes ESPN e Red Bull TV cobriram a prova. Ao vivo: rastreamento no site e app oficiais do Dakar",
       "meu_time": true,
       "interesses": [
         "brasil-grandes-eventos"
@@ -4659,20 +4862,20 @@
         }
       ],
       "status_canal": "previsto",
-      "origem_canal": "ESPN/Disney+ (plano premium) transmitiu a Copa do Mundo em 2025/26 (ESPN.com.br, Kranjska Gora, 8/3/2026); nenhuma confirmação de canal para 2026/27 encontrada (XSports só tem as etapas da Áustria)",
+      "origem_canal": "ESPN/Disney+ (plano premium) transmitiu a Copa do Mundo em 2025/26 (ESPN.com.br, Kranjska Gora, 8/3/2026); nenhuma confirmação para 2026/27 nas coberturas de Val d'Isère (Metrópoles 12/12, TV Sim 13/12); a XSports (TV aberta) só tem as etapas da Áustria (Portal Mídia Esporte, 24/10)",
       "meu_time": true,
       "pontos": 5,
       "motivos": [
         "meu time"
       ],
       "por_que_vale": [
-        "Lucas também corre super-G nesta temporada: largou no de Beaver Creek e não completou a descida (olympics.com/pt); o de Copper Mountain (28/11) foi cancelado.",
-        "Lidera a geral da Copa do Mundo com 168 pontos de vantagem sobre Marco Odermatt e o ranking do slalom com 81 sobre Fabian Ax Swartz (Scimagazine, 13/12)."
+        "O super-G de Val Gardena (18/12) foi cancelado por neve e neblina, sem data de reposição (Ski Racing, 18/12); no único super-G disputado, em Beaver Creek, Lucas não completou a descida (olympics.com/pt).",
+        "Lidera a geral da Copa do Mundo com 580 pontos, 88 à frente de Marco Odermatt, e os rankings do gigante (380 x 232 de Odermatt) e do slalom (200 x 119 de Fabian Ax Swartz) (Virgilio Sport, 17/12)."
       ],
       "interesses": [
         "lucas-pinheiro-braathen"
       ],
-      "observacao": "Largada às 12h30 locais (lauterbrunnenguide.com, com base no programa oficial), 08h30 de Brasília. Inscrição de Lucas no super-G não confirmada.",
+      "observacao": "Largada às 12h30 locais no programa oficial do Lauberhorn (lauberhorn.ch), 08h30 de Brasília. Inscrição de Lucas no super-G não confirmada; sai na lista de largada da véspera.",
       "monogramas": [
         "LPB"
       ]
@@ -4722,23 +4925,686 @@
       "observacao": null
     },
     {
-      "id": "nba-2027-01-15-gsw-atl",
-      "esporte": "nba",
-      "competicao": "NBA · temporada regular",
-      "titulo": "Hawks x Warriors",
-      "times": [
-        "Hawks",
-        "Warriors"
+      "id": "nfl-2026-wc-0116",
+      "esporte": "nfl",
+      "competicao": "NFL · playoffs (wild card)",
+      "titulo": "Rodada de wild card da NFL",
+      "monogramas": [],
+      "inicio": "2027-01-16",
+      "horario_definido": false,
+      "situacao": "agendado",
+      "inicio_anterior": null,
+      "local": "a definir",
+      "onde_assistir": [
+        {
+          "canal": "sportv",
+          "tipo": "tv_fechada",
+          "gratis": false,
+          "servico": "globoplay"
+        },
+        {
+          "canal": "ESPN / Disney+",
+          "tipo": "tv_fechada",
+          "gratis": false,
+          "servico": "espn_disney"
+        },
+        {
+          "canal": "NFL Game Pass (DAZN)",
+          "tipo": "streaming",
+          "gratis": false,
+          "servico": "nfl_game_pass"
+        }
+      ],
+      "status_canal": "previsto",
+      "origem_canal": "pacote 2026/27: sportv e ESPN/Disney+ têm 6 jogos de playoff cada e o ge TV (YouTube, grátis) tem 3 (MKT Esportivo, 9/9); quais jogos ficam com cada canal não foi divulgado; Game Pass tem todos",
+      "meu_time": false,
+      "pontos": 4,
+      "motivos": [
+        "mata-mata",
+        "times classificados aos playoffs"
+      ],
+      "por_que_vale": [
+        "Wild Card Weekend da temporada 2026 é de 16 a 18/1/2027 (nfl.com, datas importantes)."
+      ],
+      "interesses": [
+        "nfl"
+      ],
+      "observacao": "Confrontos, horários e emissoras só saem depois da semana 18 (10/1). Sábado 16/1: dois jogos, previstos para 16h30 e 20h ET (fbschedules). Evento genérico, sem times, porque os confrontos ainda não existem. Os Giants (7-5-1), hoje 3º da NFC como líderes da NFC East, jogariam o wild card se ganharem a divisão."
+    },
+    {
+      "esporte": "rally",
+      "categoria": {
+        "chave": "rally",
+        "sigla": "RAL",
+        "rotulo": "Rali"
+      },
+      "competicao": "Rally Dakar 2027 · Mundial de Rally-Raid",
+      "horario_definido": false,
+      "situacao": "agendado",
+      "inicio_anterior": null,
+      "onde_assistir": [],
+      "status_canal": "desconhecido",
+      "origem_canal": "nenhuma emissora brasileira anunciou a transmissão; a grade da ESPN para o Dakar 2027 ainda não saiu (Atleta Pro, 17/12); em edições recentes ESPN e Red Bull TV cobriram a prova. Ao vivo: rastreamento no site e app oficiais do Dakar",
+      "meu_time": true,
+      "interesses": [
+        "brasil-grandes-eventos"
       ],
       "monogramas": [
-        "ATL",
-        "GSW"
+        "DKR"
       ],
-      "inicio": "2027-01-15T21:00:00-03:00",
+      "id": "rally-2027-dakar-etapa6",
+      "titulo": "Dakar: 6ª etapa com Lucas Moraes",
+      "inicio": "2027-01-16",
+      "local": "Zagora > Agadir, Marrocos",
+      "pontos": 5,
+      "motivos": [
+        "brasileiro protagonista",
+        "fecha a 1ª semana"
+      ],
+      "por_que_vale": [
+        "6ª etapa: Zagora > Agadir, 760 km no dia com 365 km cronometrados, última antes do descanso (road2rally, 31/10; Atalayar, 30/10).",
+        "Lucas Moraes estreia pela Aston Martin (Brazil Journal, 17/11)."
+      ],
+      "observacao": "Sábado 16/1. Domingo 17/1 é o dia de descanso em Agadir (Atalayar; Atleta Pro). Horário não publicado."
+    },
+    {
+      "id": "bundesliga-2027-r17-bvb-scf",
+      "esporte": "futebol",
+      "competicao": "Bundesliga · 17ª rodada",
+      "titulo": "Borussia Dortmund x Freiburg",
+      "times": [
+        "Borussia Dortmund",
+        "Freiburg"
+      ],
+      "monogramas": [
+        "BVB",
+        "SCF"
+      ],
+      "inicio": "2027-01-16T11:30:00-03:00",
       "horario_definido": true,
       "situacao": "agendado",
       "inicio_anterior": null,
-      "local": "Atlanta",
+      "local": "Signal Iduna Park, Dortmund",
+      "onde_assistir": [
+        {
+          "canal": "OneFootball (pay-per-view)",
+          "tipo": "ppv",
+          "gratis": false,
+          "servico": "onefootball"
+        }
+      ],
+      "status_canal": "previsto",
+      "origem_canal": "Pacote 2026/27 (Máquina do Esporte, 28/08/2026): OneFootball tem os 9 jogos da rodada (pay-per-view); grátis, Goat (4), SportyNet (3), CazéTV (2), Xsports (2, TV aberta), Romário TV (1) e Jovem Pan (1); Sportv tem 2. Canal grátis deste jogo ainda não divulgado",
+      "meu_time": false,
+      "pontos": 4,
+      "motivos": [
+        "1º x 4º (topo de tabela)",
+        "briga pelo título"
+      ],
+      "por_que_vale": [
+        "Dortmund lidera com 30 e Freiburg é 4º (27) (sportschau; ZDF, 18/12).",
+        "Sábado 16/1, 15h30 na Alemanha (anstosszeiten.de)."
+      ],
+      "interesses": [
+        "futebol"
+      ],
+      "observacao": null
+    },
+    {
+      "id": "pl-2027-r22-hul-ars",
+      "esporte": "futebol",
+      "competicao": "Premier League · 22ª rodada",
+      "titulo": "Hull City x Arsenal",
+      "times": [
+        "Hull City",
+        "Arsenal"
+      ],
+      "monogramas": [
+        "HUL",
+        "ARS"
+      ],
+      "inicio": "2027-01-16T12:00:00-03:00",
+      "horario_definido": true,
+      "situacao": "agendado",
+      "inicio_anterior": null,
+      "local": "MKM Stadium, Hull",
+      "onde_assistir": [
+        {
+          "canal": "Disney+",
+          "tipo": "streaming",
+          "gratis": false,
+          "servico": "espn_disney"
+        },
+        {
+          "canal": "ESPN",
+          "tipo": "tv_fechada",
+          "gratis": false,
+          "servico": "espn_disney"
+        }
+      ],
+      "status_canal": "previsto",
+      "origem_canal": "Pacote 2026/27: Disney+ tem os 380 jogos; ESPN exibe jogos escolhidos por rodada; CazéTV exibe 1 jogo por rodada grátis no YouTube, por sublicença da ESPN (Diário de Pernambuco, ago/2026), escolhido perto da data e ainda não divulgado para esta rodada.",
+      "meu_time": false,
+      "pontos": 4,
+      "motivos": [
+        "6º x 1º",
+        "briga pelo título e por vaga na Champions"
+      ],
+      "por_que_vale": [
+        "Arsenal lidera com 34; Hull é 6º (24), a 2 pontos do 4º (footballwebpages, 14/12)."
+      ],
+      "interesses": [
+        "futebol"
+      ],
+      "observacao": "Sábado 16/1, 15h no Reino Unido; jogo ainda sem escolha de TV inglesa, pode mudar de horário."
+    },
+    {
+      "esporte": "handebol",
+      "categoria": {
+        "chave": "handebol",
+        "sigla": "HAND",
+        "rotulo": "Handebol"
+      },
+      "competicao": "Mundial de Handebol masculino 2027 · grupo D",
+      "horario_definido": true,
+      "situacao": "agendado",
+      "inicio_anterior": null,
+      "local": "Porsche-Arena, Stuttgart, Alemanha",
+      "onde_assistir": [],
+      "status_canal": "desconhecido",
+      "origem_canal": "nenhuma emissora anunciou os direitos de 2027 até 17/12 (Atleta Pro); em 2025 a seleção passou na CazéTV (YouTube) e no SporTV, mas eram direitos daquela edição",
+      "meu_time": true,
+      "interesses": [
+        "brasil-grandes-eventos"
+      ],
+      "id": "handebol-2027-mundial-fra-bra",
+      "titulo": "França x Brasil",
+      "times": [
+        "França",
+        "Brasil"
+      ],
+      "monogramas": [
+        "FRA",
+        "BRA"
+      ],
+      "inicio": "2027-01-16T14:00:00-03:00",
+      "pontos": 6,
+      "motivos": [
+        "Mundial",
+        "seleção brasileira"
+      ],
+      "por_que_vale": [
+        "2º jogo do Brasil no grupo D, depois da Argentina (14/1) e antes do Kuwait (18/1) (Atleta Pro, 17/12).",
+        "Três dos quatro de cada grupo avançam à fase principal (Olimpíada Todo Dia)."
+      ],
+      "observacao": "18h de Stuttgart (14h de Brasília) na tabela do comitê organizador (handball2027.de) e na Atleta Pro (17/12); o IHF (18/6) avisa que os jogos do grupo D podem passar para 18h30 (14h30 de Brasília)."
+    },
+    {
+      "id": "bundesliga-2027-r17-sge-bay",
+      "esporte": "futebol",
+      "competicao": "Bundesliga · 17ª rodada",
+      "titulo": "Frankfurt x Bayern de Munique",
+      "times": [
+        "Frankfurt",
+        "Bayern de Munique"
+      ],
+      "monogramas": [
+        "SGE",
+        "BAY"
+      ],
+      "inicio": "2027-01-16T14:30:00-03:00",
+      "horario_definido": true,
+      "situacao": "agendado",
+      "inicio_anterior": null,
+      "local": "Deutsche Bank Park, Frankfurt",
+      "onde_assistir": [
+        {
+          "canal": "OneFootball (pay-per-view)",
+          "tipo": "ppv",
+          "gratis": false,
+          "servico": "onefootball"
+        }
+      ],
+      "status_canal": "previsto",
+      "origem_canal": "Pacote 2026/27 (Máquina do Esporte, 28/08/2026): OneFootball tem os 9 jogos da rodada (pay-per-view); grátis, Goat (4), SportyNet (3), CazéTV (2), Xsports (2, TV aberta), Romário TV (1) e Jovem Pan (1); Sportv tem 2. Canal grátis deste jogo ainda não divulgado",
+      "meu_time": false,
+      "pontos": 4,
+      "motivos": [
+        "os dois na metade de cima",
+        "briga pelo título"
+      ],
+      "por_que_vale": [
+        "Bayern 2º (29), a 1 ponto do líder Dortmund; Frankfurt 6º (20) (ZDF, 18/12; sportschau).",
+        "Sábado 16/1, 18h30 na Alemanha (anstosszeiten.de)."
+      ],
+      "interesses": [
+        "futebol"
+      ],
+      "observacao": null
+    },
+    {
+      "id": "nfl-2026-wc-0117",
+      "esporte": "nfl",
+      "competicao": "NFL · playoffs (wild card)",
+      "titulo": "Rodada de wild card da NFL",
+      "monogramas": [],
+      "inicio": "2027-01-17",
+      "horario_definido": false,
+      "situacao": "agendado",
+      "inicio_anterior": null,
+      "local": "a definir",
+      "onde_assistir": [
+        {
+          "canal": "sportv",
+          "tipo": "tv_fechada",
+          "gratis": false,
+          "servico": "globoplay"
+        },
+        {
+          "canal": "ESPN / Disney+",
+          "tipo": "tv_fechada",
+          "gratis": false,
+          "servico": "espn_disney"
+        },
+        {
+          "canal": "NFL Game Pass (DAZN)",
+          "tipo": "streaming",
+          "gratis": false,
+          "servico": "nfl_game_pass"
+        }
+      ],
+      "status_canal": "previsto",
+      "origem_canal": "pacote 2026/27: sportv e ESPN/Disney+ têm 6 jogos de playoff cada e o ge TV (YouTube, grátis) tem 3 (MKT Esportivo, 9/9); quais jogos ficam com cada canal não foi divulgado; Game Pass tem todos",
+      "meu_time": false,
+      "pontos": 4,
+      "motivos": [
+        "mata-mata",
+        "times classificados aos playoffs"
+      ],
+      "por_que_vale": [
+        "Wild Card Weekend da temporada 2026 é de 16 a 18/1/2027 (nfl.com, datas importantes)."
+      ],
+      "interesses": [
+        "nfl"
+      ],
+      "observacao": "Confrontos, horários e emissoras só saem depois da semana 18 (10/1). Domingo 17/1: três jogos, previstos para 13h, 16h30 e 20h15 ET (o último na NBC/Peacock) (fbschedules). Evento genérico, sem times, porque os confrontos ainda não existem. Se os Giants se classificarem, o jogo deles entra como evento próprio."
+    },
+    {
+      "id": "laliga-2027-r20-atm-rso",
+      "esporte": "futebol",
+      "competicao": "LaLiga · 20ª rodada",
+      "titulo": "Atlético de Madrid x Real Sociedad",
+      "times": [
+        "Atlético de Madrid",
+        "Real Sociedad"
+      ],
+      "monogramas": [
+        "ATM",
+        "RSO"
+      ],
+      "inicio": "2027-01-17",
+      "horario_definido": false,
+      "situacao": "agendado",
+      "inicio_anterior": null,
+      "local": "Riyadh Air Metropolitano, Madri",
+      "onde_assistir": [
+        {
+          "canal": "CazéTV (YouTube)",
+          "tipo": "youtube",
+          "gratis": true,
+          "servico": "cazetv"
+        }
+      ],
+      "status_canal": "previsto",
+      "origem_canal": "Pacote 2026/27: CazéTV exibe 8 jogos por rodada e a SportyNet 2, os dois grátis no YouTube (MKT Esportivo, 13/08/2026). Divisão deste jogo ainda não divulgada.",
+      "meu_time": false,
+      "pontos": 4,
+      "motivos": [
+        "dá pra ver (YouTube)",
+        "os dois na metade de cima"
+      ],
+      "por_que_vale": [
+        "Atlético 3º (35) e Real Sociedad 6ª (25) (FC Barcelona, classificação de 14/12).",
+        "LaLiga marcou para domingo 17/1, sem horário ainda (laliga.com)."
+      ],
+      "interesses": [
+        "futebol"
+      ],
+      "observacao": null
+    },
+    {
+      "id": "laliga-2027-r20-vil-ala",
+      "esporte": "futebol",
+      "competicao": "LaLiga · 20ª rodada",
+      "titulo": "Villarreal x Alavés",
+      "times": [
+        "Villarreal",
+        "Alavés"
+      ],
+      "monogramas": [
+        "VIL",
+        "ALA"
+      ],
+      "inicio": "2027-01-17",
+      "horario_definido": false,
+      "situacao": "agendado",
+      "inicio_anterior": null,
+      "local": "Estadio de la Cerámica, Vila-real",
+      "onde_assistir": [
+        {
+          "canal": "CazéTV (YouTube)",
+          "tipo": "youtube",
+          "gratis": true,
+          "servico": "cazetv"
+        }
+      ],
+      "status_canal": "previsto",
+      "origem_canal": "Pacote 2026/27: CazéTV exibe 8 jogos por rodada e a SportyNet 2, os dois grátis no YouTube (MKT Esportivo, 13/08/2026). Divisão deste jogo ainda não divulgada.",
+      "meu_time": false,
+      "pontos": 4,
+      "motivos": [
+        "dá pra ver (YouTube)",
+        "os dois na metade de cima"
+      ],
+      "por_que_vale": [
+        "Villarreal 8º (24) e Alavés 9º (21) (FC Barcelona, classificação de 14/12).",
+        "LaLiga marcou para domingo 17/1, sem horário ainda (laliga.com)."
+      ],
+      "interesses": [
+        "futebol"
+      ],
+      "observacao": null
+    },
+    {
+      "id": "laliga-2027-r20-bar-elc",
+      "esporte": "futebol",
+      "competicao": "LaLiga · 20ª rodada",
+      "titulo": "Barcelona x Elche",
+      "times": [
+        "Barcelona",
+        "Elche"
+      ],
+      "monogramas": [
+        "BAR",
+        "ELC"
+      ],
+      "inicio": "2027-01-17",
+      "horario_definido": false,
+      "situacao": "agendado",
+      "inicio_anterior": null,
+      "local": "Spotify Camp Nou, Barcelona",
+      "onde_assistir": [
+        {
+          "canal": "CazéTV (YouTube)",
+          "tipo": "youtube",
+          "gratis": true,
+          "servico": "cazetv"
+        }
+      ],
+      "status_canal": "previsto",
+      "origem_canal": "Pacote 2026/27: CazéTV exibe 8 jogos por rodada e a SportyNet 2, os dois grátis no YouTube (MKT Esportivo, 13/08/2026). Divisão deste jogo ainda não divulgada.",
+      "meu_time": false,
+      "pontos": 3,
+      "motivos": [
+        "dá pra ver (YouTube)",
+        "brasileiro em destaque (Raphinha)"
+      ],
+      "por_que_vale": [
+        "Barcelona lidera com 48, 8 à frente do Real Madrid; Elche é 19º (12) (FC Barcelona, classificação de 14/12).",
+        "LaLiga marcou para domingo 17/1, sem horário ainda (laliga.com)."
+      ],
+      "interesses": [
+        "futebol"
+      ],
+      "observacao": null
+    },
+    {
+      "id": "laliga-2027-r20-mal-rma",
+      "esporte": "futebol",
+      "competicao": "LaLiga · 20ª rodada",
+      "titulo": "Málaga x Real Madrid",
+      "times": [
+        "Málaga",
+        "Real Madrid"
+      ],
+      "monogramas": [
+        "MAL",
+        "RMA"
+      ],
+      "inicio": "2027-01-17",
+      "horario_definido": false,
+      "situacao": "agendado",
+      "inicio_anterior": null,
+      "local": "La Rosaleda, Málaga",
+      "onde_assistir": [
+        {
+          "canal": "CazéTV (YouTube)",
+          "tipo": "youtube",
+          "gratis": true,
+          "servico": "cazetv"
+        }
+      ],
+      "status_canal": "previsto",
+      "origem_canal": "Pacote 2026/27: CazéTV exibe 8 jogos por rodada e a SportyNet 2, os dois grátis no YouTube (MKT Esportivo, 13/08/2026). Divisão deste jogo ainda não divulgada.",
+      "meu_time": false,
+      "pontos": 3,
+      "motivos": [
+        "dá pra ver (YouTube)",
+        "brasileiro em destaque (Vini Jr.)"
+      ],
+      "por_que_vale": [
+        "Real Madrid 2º (40); Málaga é o lanterna com 5 (FC Barcelona, classificação de 14/12).",
+        "LaLiga marcou para domingo 17/1, sem horário ainda (laliga.com)."
+      ],
+      "interesses": [
+        "futebol"
+      ],
+      "observacao": null
+    },
+    {
+      "id": "paulista-2027-r03-primavera-palmeiras",
+      "esporte": "futebol",
+      "competicao": "Paulistão 2027 · 3ª rodada",
+      "titulo": "Primavera x Palmeiras",
+      "times": [
+        "Primavera",
+        "Palmeiras"
+      ],
+      "monogramas": [
+        "PRI",
+        "PAL"
+      ],
+      "inicio": "2027-01-17",
+      "horario_definido": false,
+      "situacao": "agendado",
+      "inicio_anterior": null,
+      "local": "Mando do Primavera (Indaiatuba, SP); estádio e horário a definir pela FPF",
+      "onde_assistir": [
+        {
+          "canal": "Record",
+          "tipo": "tv_aberta",
+          "gratis": true
+        },
+        {
+          "canal": "CazéTV",
+          "tipo": "youtube",
+          "gratis": true
+        },
+        {
+          "canal": "HBO Max",
+          "tipo": "streaming",
+          "gratis": false,
+          "servico": "hbo_max"
+        },
+        {
+          "canal": "TNT",
+          "tipo": "tv_fechada",
+          "gratis": false
+        }
+      ],
+      "status_canal": "previsto",
+      "origem_canal": "pacote do Paulistão 2027 (paulistao2027.com.br; Au Varo Maia, 25/11): HBO Max com todos os jogos, Record, CazéTV e TNT com jogos escolhidos; a escolha por jogo ainda não saiu",
+      "meu_time": true,
+      "pontos": 5,
+      "motivos": [
+        "meu time"
+      ],
+      "por_que_vale": [
+        "Terceiro jogo do Palmeiras em 2027, fora de casa, no domingo 17/1 (FPF, tabela de 25/11, via D'PontaNews 26/11; paulistao2027.com.br).",
+        "No mesmo dia da rodada, São Paulo x Corinthians faz o clássico da 3ª rodada (D'PontaNews, 26/11)."
+      ],
+      "interesses": [
+        "palmeiras",
+        "futebol"
+      ],
+      "observacao": "Data-base domingo 17/1; a FPF ainda não detalhou dia exato, horário e estádio. Só o HBO Max é garantido; Record/CazéTV dependem da escolha."
+    },
+    {
+      "id": "cs2-2027-pgl-bucareste",
+      "esporte": "esports",
+      "modalidade": "cs2",
+      "categoria": {
+        "chave": "cs2",
+        "sigla": "CS2",
+        "rotulo": "CS2"
+      },
+      "competicao": "PGL Bucareste 2027 · fase suíça",
+      "titulo": "FURIA estreia no PGL Bucareste",
+      "monogramas": [
+        "FUR"
+      ],
+      "inicio": "2027-01-17",
+      "horario_definido": false,
+      "situacao": "agendado",
+      "inicio_anterior": null,
+      "local": "Estúdio da PGL, Bucareste (Romênia)",
+      "onde_assistir": [
+        {
+          "canal": "PGL (Twitch/YouTube)",
+          "tipo": "youtube",
+          "gratis": true
+        },
+        {
+          "canal": "Gaules (Kick/YouTube)",
+          "tipo": "youtube",
+          "gratis": true
+        }
+      ],
+      "status_canal": "previsto",
+      "origem_canal": "PGL transmite grátis na Twitch e no YouTube (talkesport, página do evento); Gaules (Kick/YouTube) fez a transmissão em português do PGL Bucareste 2026 (Game Overdrive) e do PGL Major Singapura; ainda não anunciado para este evento",
+      "meu_time": true,
+      "pontos": 7,
+      "motivos": [
+        "meu time",
+        "primeiro torneio após o título do Major"
+      ],
+      "por_que_vale": [
+        "Primeiro torneio da FURIA depois de vencer o PGL Major Singapura 2026 (3x1 na NAVI, 13/12) (HLTV).",
+        "Evento de 16 times e US$ 1 milhão, de 17 a 24/1, com Spirit, Vitality, MOUZ, Falcons e os brasileiros Legacy e MIBR (talkesport; Strafe, 21/10)."
+      ],
+      "interesses": [
+        "furia-cs2"
+      ],
+      "observacao": "Fase suíça com todas as séries MD3 (3 vitórias classifica, 3 derrotas elimina), depois playoffs MD3 e final MD5 em 24/1. Confrontos da fase suíça são sorteados rodada a rodada e a PGL ainda não publicou os horários; em Bucareste (UTC+2) os dias costumam começar de manhã no horário de Brasília. Trocar por jogos com horário quando sair a tabela."
+    },
+    {
+      "esporte": "esqui",
+      "horario_definido": true,
+      "situacao": "agendado",
+      "inicio_anterior": null,
+      "onde_assistir": [
+        {
+          "canal": "ESPN / Disney+",
+          "tipo": "streaming",
+          "gratis": false,
+          "servico": "espn_disney"
+        }
+      ],
+      "status_canal": "previsto",
+      "origem_canal": "ESPN/Disney+ (plano premium) transmitiu a Copa do Mundo em 2025/26 (ESPN.com.br, Kranjska Gora, 8/3/2026); nenhuma confirmação para 2026/27 nas coberturas de Val d'Isère (Metrópoles 12/12, TV Sim 13/12); a XSports (TV aberta) só tem as etapas da Áustria (Portal Mídia Esporte, 24/10)",
+      "meu_time": true,
+      "interesses": [
+        "lucas-pinheiro-braathen"
+      ],
+      "monogramas": [
+        "LPB"
+      ],
+      "id": "esqui-2027-wengen-sl",
+      "competicao": "Copa do Mundo de esqui alpino · slalom",
+      "titulo": "Slalom de Wengen",
+      "inicio": "2027-01-17T06:00:00-03:00",
+      "local": "Wengen (Lauberhorn), Suíça",
+      "pontos": 6,
+      "motivos": [
+        "meu time"
+      ],
+      "por_que_vale": [
+        "Lucas fez a dobradinha em Val d'Isère: venceu o gigante em 12/12 e o slalom em 13/12, este com 0s80 sobre Antoine Azzolin (Sky Sport Italia).",
+        "Lidera a geral da Copa do Mundo com 580 pontos, 88 à frente de Marco Odermatt, e os rankings do gigante (380 x 232 de Odermatt) e do slalom (200 x 119 de Fabian Ax Swartz) (Virgilio Sport, 17/12)."
+      ],
+      "observacao": "Domingo 17/1: 1ª descida às 10h e 2ª às 13h locais no programa oficial (lauberhorn.ch), 06h e 09h de Brasília. Sorteio de números na véspera às 18h15."
+    },
+    {
+      "id": "bundesliga-2027-r17-svw-elv",
+      "esporte": "futebol",
+      "competicao": "Bundesliga · 17ª rodada",
+      "titulo": "Werder Bremen x Elversberg",
+      "times": [
+        "Werder Bremen",
+        "Elversberg"
+      ],
+      "monogramas": [
+        "SVW",
+        "ELV"
+      ],
+      "inicio": "2027-01-17T11:30:00-03:00",
+      "horario_definido": true,
+      "situacao": "agendado",
+      "inicio_anterior": null,
+      "local": "Weserstadion, Bremen",
+      "onde_assistir": [
+        {
+          "canal": "OneFootball (pay-per-view)",
+          "tipo": "ppv",
+          "gratis": false,
+          "servico": "onefootball"
+        }
+      ],
+      "status_canal": "previsto",
+      "origem_canal": "Pacote 2026/27 (Máquina do Esporte, 28/08/2026): OneFootball tem os 9 jogos da rodada (pay-per-view); grátis, Goat (4), SportyNet (3), CazéTV (2), Xsports (2, TV aberta), Romário TV (1) e Jovem Pan (1); Sportv tem 2. Canal grátis deste jogo ainda não divulgado",
+      "meu_time": false,
+      "pontos": 4,
+      "motivos": [
+        "os dois na metade de cima",
+        "briga direta por vaga europeia"
+      ],
+      "por_que_vale": [
+        "Werder 7º e Elversberg 8º, ambos com 19 pontos (sportschau, após 13 rodadas; Werder perdeu para o Bayern em 18/12, ZDF).",
+        "Domingo 17/1, 15h30 na Alemanha (anstosszeiten.de)."
+      ],
+      "interesses": [
+        "futebol"
+      ],
+      "observacao": null
+    },
+    {
+      "id": "nba-2027-01-17-sas-nop",
+      "esporte": "nba",
+      "competicao": "NBA · Manchester Game",
+      "titulo": "Pelicans x Spurs",
+      "times": [
+        "Pelicans",
+        "Spurs"
+      ],
+      "monogramas": [
+        "NOP",
+        "SAS"
+      ],
+      "inicio": "2027-01-17T12:30:00-03:00",
+      "horario_definido": true,
+      "situacao": "agendado",
+      "inicio_anterior": null,
+      "local": "Co-op Live, Manchester",
       "onde_assistir": [
         {
           "canal": "Prime Video",
@@ -4754,18 +5620,321 @@
         }
       ],
       "status_canal": "previsto",
-      "origem_canal": "calendário do Prime Video 2026/27 apurado pelo Hoops Brasil (01/10, reconferido em 16/12); o Prime ainda não publicou lista semanal",
+      "origem_canal": "calendário do Prime Video 2026/27 apurado pelo Hoops Brasil (01/10, reconferido em 19/12); o Prime ainda não publicou lista de janeiro",
       "meu_time": false,
-      "pontos": 2,
+      "pontos": 3,
       "motivos": [
         "no seu Prime",
-        "entra pelo piso semanal"
+        "primeiro jogo da temporada regular em Manchester"
       ],
       "por_que_vale": [
-        "Hawks são 4º do Leste (15-10) e Warriors 9º do Oeste (14-11) (StatMuse, 16/12)."
+        "Primeiro jogo de temporada regular da NBA em Manchester (NBA.com).",
+        "Spurs lideram o Oeste (23-6); Pelicans são 12º (8-21) (ESPN, 19/12)."
       ],
       "interesses": [
         "nba"
+      ],
+      "observacao": "15h30 GMT (Sports Mole), 12h30 de Brasília; a Co-op Live ainda diz 'tip-off a anunciar' (portões às 15h)."
+    },
+    {
+      "id": "ligue1-2027-r16-mon-bre",
+      "esporte": "futebol",
+      "competicao": "Ligue 1 · 16ª rodada",
+      "titulo": "Monaco x Brest",
+      "times": [
+        "Monaco",
+        "Brest"
+      ],
+      "monogramas": [
+        "MON",
+        "BRE"
+      ],
+      "inicio": "2027-01-17T13:15:00-03:00",
+      "horario_definido": true,
+      "situacao": "agendado",
+      "inicio_anterior": null,
+      "local": "Stade Louis II, Mônaco",
+      "onde_assistir": [
+        {
+          "canal": "CazéTV (YouTube)",
+          "tipo": "youtube",
+          "gratis": true,
+          "servico": "cazetv"
+        }
+      ],
+      "status_canal": "previsto",
+      "origem_canal": "Pacote 2026/27: CazéTV exibe a Ligue 1 no YouTube e o Xsports escolhe 3 jogos por rodada na TV aberta; em 22/11 um jogo (Olympique de Marseille x Le Mans) saiu no YouTube da CNN Esportes, então o canal de cada jogo só é certo perto da data",
+      "meu_time": false,
+      "pontos": 4,
+      "motivos": [
+        "dá pra ver (YouTube)",
+        "os dois na metade de cima"
+      ],
+      "por_que_vale": [
+        "Monaco 5º (23) e Brest 9º (21) (Foot Mercato, 18/12).",
+        "Domingo 17/1, 17h15 na França (ligue1.com, programação J13–J18)."
+      ],
+      "interesses": [
+        "futebol"
+      ],
+      "observacao": null
+    },
+    {
+      "id": "ligue1-2027-r16-lyo-lor",
+      "esporte": "futebol",
+      "competicao": "Ligue 1 · 16ª rodada",
+      "titulo": "Lyon x Lorient",
+      "times": [
+        "Lyon",
+        "Lorient"
+      ],
+      "monogramas": [
+        "LYO",
+        "LOR"
+      ],
+      "inicio": "2027-01-17T16:45:00-03:00",
+      "horario_definido": true,
+      "situacao": "agendado",
+      "inicio_anterior": null,
+      "local": "Groupama Stadium, Décines-Charpieu",
+      "onde_assistir": [
+        {
+          "canal": "CazéTV (YouTube)",
+          "tipo": "youtube",
+          "gratis": true,
+          "servico": "cazetv"
+        }
+      ],
+      "status_canal": "previsto",
+      "origem_canal": "Pacote 2026/27: CazéTV exibe a Ligue 1 no YouTube e o Xsports escolhe 3 jogos por rodada na TV aberta; em 22/11 um jogo (Olympique de Marseille x Le Mans) saiu no YouTube da CNN Esportes, então o canal de cada jogo só é certo perto da data",
+      "meu_time": false,
+      "pontos": 6,
+      "motivos": [
+        "dá pra ver (YouTube)",
+        "os dois na metade de cima",
+        "briga direta por vaga na Champions"
+      ],
+      "por_que_vale": [
+        "Lyon 4º (23) e Lorient 8º (22), separados por 1 ponto (Foot Mercato, 18/12).",
+        "Domingo 17/1, 20h45 na França (ligue1.com, programação J13–J18)."
+      ],
+      "interesses": [
+        "futebol"
+      ],
+      "observacao": null
+    },
+    {
+      "id": "nba-2027-01-17-tor-chi",
+      "esporte": "nba",
+      "competicao": "NBA · temporada regular",
+      "titulo": "Bulls x Raptors",
+      "times": [
+        "Bulls",
+        "Raptors"
+      ],
+      "monogramas": [
+        "CHI",
+        "TOR"
+      ],
+      "inicio": "2027-01-17T17:30:00-03:00",
+      "horario_definido": true,
+      "situacao": "agendado",
+      "inicio_anterior": null,
+      "local": "Chicago",
+      "onde_assistir": [
+        {
+          "canal": "NBA League Pass",
+          "tipo": "streaming",
+          "gratis": false,
+          "servico": "league_pass"
+        }
+      ],
+      "status_canal": "previsto",
+      "origem_canal": "regra de pacote: League Pass tem todos; fora do calendário do Prime Video e da ESPN 2/Disney+ apurados pelo Hoops Brasil (01-02/10, reconferidos em 19/12)",
+      "meu_time": true,
+      "pontos": 6,
+      "motivos": [
+        "meu time"
+      ],
+      "por_que_vale": [
+        "Raptors são 9º do Leste (11-16), um jogo atrás do Bulls (8º, 12-15) (ESPN, 19/12).",
+        "Os dois voltam a se enfrentar em Toronto em 19/1 (NBA.com)."
+      ],
+      "interesses": [
+        "chicago-bulls",
+        "nba"
+      ],
+      "observacao": "Jogo à tarde: 3:30pm ET (NBA.com)."
+    },
+    {
+      "id": "nfl-2026-wc-0118",
+      "esporte": "nfl",
+      "competicao": "NFL · playoffs (wild card)",
+      "titulo": "Rodada de wild card da NFL",
+      "monogramas": [],
+      "inicio": "2027-01-18",
+      "horario_definido": false,
+      "situacao": "agendado",
+      "inicio_anterior": null,
+      "local": "a definir",
+      "onde_assistir": [
+        {
+          "canal": "sportv",
+          "tipo": "tv_fechada",
+          "gratis": false,
+          "servico": "globoplay"
+        },
+        {
+          "canal": "ESPN / Disney+",
+          "tipo": "tv_fechada",
+          "gratis": false,
+          "servico": "espn_disney"
+        },
+        {
+          "canal": "NFL Game Pass (DAZN)",
+          "tipo": "streaming",
+          "gratis": false,
+          "servico": "nfl_game_pass"
+        }
+      ],
+      "status_canal": "previsto",
+      "origem_canal": "pacote 2026/27: sportv e ESPN/Disney+ têm 6 jogos de playoff cada e o ge TV (YouTube, grátis) tem 3 (MKT Esportivo, 9/9); quais jogos ficam com cada canal não foi divulgado; Game Pass tem todos",
+      "meu_time": false,
+      "pontos": 4,
+      "motivos": [
+        "mata-mata",
+        "times classificados aos playoffs"
+      ],
+      "por_que_vale": [
+        "Wild Card Weekend da temporada 2026 é de 16 a 18/1/2027 (nfl.com, datas importantes)."
+      ],
+      "interesses": [
+        "nfl"
+      ],
+      "observacao": "Confrontos, horários e emissoras só saem depois da semana 18 (10/1). Segunda 18/1: um jogo, previsto para 20h15 ET na ESPN/ABC nos EUA (fbschedules). Evento genérico, sem times, porque os confrontos ainda não existem. Se os Giants se classificarem, o jogo deles entra como evento próprio."
+    },
+    {
+      "esporte": "rally",
+      "categoria": {
+        "chave": "rally",
+        "sigla": "RAL",
+        "rotulo": "Rali"
+      },
+      "competicao": "Rally Dakar 2027 · Mundial de Rally-Raid",
+      "horario_definido": false,
+      "situacao": "agendado",
+      "inicio_anterior": null,
+      "onde_assistir": [],
+      "status_canal": "desconhecido",
+      "origem_canal": "nenhuma emissora brasileira anunciou a transmissão; a grade da ESPN para o Dakar 2027 ainda não saiu (Atleta Pro, 17/12); em edições recentes ESPN e Red Bull TV cobriram a prova. Ao vivo: rastreamento no site e app oficiais do Dakar",
+      "meu_time": true,
+      "interesses": [
+        "brasil-grandes-eventos"
+      ],
+      "monogramas": [
+        "DKR"
+      ],
+      "id": "rally-2027-dakar-etapa7",
+      "titulo": "Dakar: 7ª etapa com Lucas Moraes",
+      "inicio": "2027-01-18",
+      "local": "Agadir > Smara, Marrocos",
+      "pontos": 5,
+      "motivos": [
+        "brasileiro protagonista",
+        "volta do descanso"
+      ],
+      "por_que_vale": [
+        "7ª etapa: Agadir > Smara, com 500 km cronometrados, a especial mais longa da prova (road2rally, 31/10; Atalayar, 30/10)."
+      ],
+      "observacao": "Segunda 18/1, primeira etapa depois do descanso; a 2ª semana segue até a chegada em Marrakech em 23/1. Horário não publicado."
+    },
+    {
+      "esporte": "handebol",
+      "categoria": {
+        "chave": "handebol",
+        "sigla": "HAND",
+        "rotulo": "Handebol"
+      },
+      "competicao": "Mundial de Handebol masculino 2027 · grupo D",
+      "horario_definido": true,
+      "situacao": "agendado",
+      "inicio_anterior": null,
+      "local": "Porsche-Arena, Stuttgart, Alemanha",
+      "onde_assistir": [],
+      "status_canal": "desconhecido",
+      "origem_canal": "nenhuma emissora anunciou os direitos de 2027 até 17/12 (Atleta Pro); em 2025 a seleção passou na CazéTV (YouTube) e no SporTV, mas eram direitos daquela edição",
+      "meu_time": true,
+      "interesses": [
+        "brasil-grandes-eventos"
+      ],
+      "id": "handebol-2027-mundial-bra-kuw",
+      "titulo": "Brasil x Kuwait",
+      "times": [
+        "Brasil",
+        "Kuwait"
+      ],
+      "monogramas": [
+        "BRA",
+        "KUW"
+      ],
+      "inicio": "2027-01-18T14:00:00-03:00",
+      "pontos": 5,
+      "motivos": [
+        "Mundial",
+        "seleção brasileira"
+      ],
+      "por_que_vale": [
+        "Último jogo do Brasil no grupo D, em Stuttgart (Atleta Pro, 17/12).",
+        "Três dos quatro de cada grupo avançam à fase principal (Olimpíada Todo Dia)."
+      ],
+      "observacao": "18h de Stuttgart (14h de Brasília) na tabela do comitê organizador (handball2027.de) e na Atleta Pro (17/12); o IHF (18/6) avisa que os jogos do grupo D podem passar para 18h30 (14h30 de Brasília)."
+    },
+    {
+      "id": "pl-2027-r22-bre-bha",
+      "esporte": "futebol",
+      "competicao": "Premier League · 22ª rodada",
+      "titulo": "Brentford x Brighton",
+      "times": [
+        "Brentford",
+        "Brighton"
+      ],
+      "monogramas": [
+        "BRE",
+        "BHA"
+      ],
+      "inicio": "2027-01-18T17:00:00-03:00",
+      "horario_definido": true,
+      "situacao": "agendado",
+      "inicio_anterior": null,
+      "local": "Gtech Community Stadium, Londres",
+      "onde_assistir": [
+        {
+          "canal": "Disney+",
+          "tipo": "streaming",
+          "gratis": false,
+          "servico": "espn_disney"
+        },
+        {
+          "canal": "ESPN",
+          "tipo": "tv_fechada",
+          "gratis": false,
+          "servico": "espn_disney"
+        }
+      ],
+      "status_canal": "previsto",
+      "origem_canal": "Pacote 2026/27: Disney+ tem os 380 jogos; ESPN exibe jogos escolhidos por rodada; CazéTV exibe 1 jogo por rodada grátis no YouTube, por sublicença da ESPN (Diário de Pernambuco, ago/2026), escolhido perto da data e ainda não divulgado para esta rodada.",
+      "meu_time": false,
+      "pontos": 4,
+      "motivos": [
+        "5º x 3º",
+        "briga direta por vaga na Champions"
+      ],
+      "por_que_vale": [
+        "Brighton 3º (27) e Brentford 5º (25), separados por 2 pontos (footballwebpages, 14/12).",
+        "Segunda 18/1, 20h no Reino Unido (footballwebpages)."
+      ],
+      "interesses": [
+        "futebol"
       ],
       "observacao": null
     }

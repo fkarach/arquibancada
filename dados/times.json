@@ -849,6 +849,26 @@
       "busca": "Argentina",
       "esporte": "handebol",
       "buscar": false
+    },
+    "Lorient": {
+      "busca": "Lorient",
+      "esporte": "futebol",
+      "pais": "France"
+    },
+    "França": {
+      "busca": "France",
+      "esporte": "handebol",
+      "buscar": false
+    },
+    "Kuwait": {
+      "busca": "Kuwait",
+      "esporte": "handebol",
+      "buscar": false
+    },
+    "Primavera": {
+      "busca": "EC Primavera",
+      "esporte": "futebol",
+      "pais": "Brazil"
     }
   }
 }
