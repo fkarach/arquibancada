@@ -869,6 +869,30 @@
       "busca": "EC Primavera",
       "esporte": "futebol",
       "pais": "Brazil"
+    },
+    "Panthers": {
+      "busca": "Carolina Panthers",
+      "esporte": "nfl"
+    },
+    "Rayo Vallecano": {
+      "busca": "Rayo Vallecano",
+      "esporte": "futebol",
+      "pais": "Spain"
+    },
+    "Fenerbahçe": {
+      "busca": "Fenerbahce",
+      "esporte": "futebol",
+      "pais": "Turkey"
+    },
+    "Sporting CP": {
+      "busca": "Sporting CP",
+      "esporte": "futebol",
+      "pais": "Portugal"
+    },
+    "Guarani": {
+      "busca": "Guarani",
+      "esporte": "futebol",
+      "pais": "Brazil"
     }
   }
 }
