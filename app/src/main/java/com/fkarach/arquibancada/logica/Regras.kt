@@ -8,6 +8,7 @@ import java.time.OffsetDateTime
 import java.time.ZoneId
 import java.time.ZonedDateTime
 import java.time.format.DateTimeFormatter
+import java.time.temporal.ChronoUnit
 import java.util.Locale
 
 val BRASILIA: ZoneId = ZoneId.of("America/Sao_Paulo")
@@ -133,6 +134,18 @@ fun rotuloDiaCurto(e: Evento, hoje: LocalDate): String {
         hoje -> "Hoje"
         hoje.plusDays(1) -> "Amanhã"
         else -> "${dia.format(fmtSemana).semPonto().replaceFirstChar { it.uppercase() }} ${dia.dayOfMonth}"
+    }
+}
+
+/** Quanto falta, em Brasília: "em 5 dias", "em 7 h", "em até 1 h". Dias contam pelo calendário, como em "Amanhã". */
+fun Evento.contagem(agora: ZonedDateTime): String {
+    val inicio = inicioZoned()
+    val dias = ChronoUnit.DAYS.between(agora.toLocalDate(), inicio.toLocalDate())
+    val horas = Duration.between(agora, inicio).toHours()
+    return when {
+        dias >= 2 -> "em $dias dias"
+        horas >= 1 -> "em $horas h"
+        else -> "em até 1 h"
     }
 }
 

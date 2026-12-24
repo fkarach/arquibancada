@@ -50,6 +50,7 @@ import com.fkarach.arquibancada.logica.aConfirmar
 import com.fkarach.arquibancada.logica.aoVivo
 import com.fkarach.arquibancada.logica.canalPrincipal
 import com.fkarach.arquibancada.logica.categoria
+import com.fkarach.arquibancada.logica.contagem
 import com.fkarach.arquibancada.logica.daPraVer
 import com.fkarach.arquibancada.logica.gratis
 import com.fkarach.arquibancada.logica.hora
@@ -219,6 +220,18 @@ class AgendaWidgetReceiver : GlanceAppWidgetReceiver() {
 
 private val ALTURA_LINHA = 44.dp
 
+/** A partir desta altura, a contagem regressiva ocupa o meio do bloco da esquerda; abaixo, vai no topo. */
+private val ALTURA_CONTAGEM_GRANDE = 190.dp
+
+/** Abaixo desta altura não cabem duas linhas de competição e duas de título. */
+private val ALTURA_COMPETICAO_INTEIRA = 160.dp
+
+/** No bloco estreito, canal não confirmado perde o "(YouTube)" para o aviso caber. */
+private fun Evento.canalComAviso(servicos: Set<String>): String {
+    val canal = canalPrincipal(servicos)
+    return if (aConfirmar()) "${canal.substringBefore(" (")} · a confirmar" else canal
+}
+
 @Composable
 private fun LinhaW(ctx: Context, d: DadosWidget, e: Evento, vivo: Boolean) {
     Row(GlanceModifier.fillMaxWidth().height(ALTURA_LINHA).clickable(abrirApp(ctx, e)), verticalAlignment = Alignment.CenterVertically) {
@@ -246,6 +259,7 @@ private fun Cabecalho(texto: String, corTexto: Color) {
 @Composable
 private fun Medio(ctx: Context, d: DadosWidget) {
     val altura = LocalSize.current.height
+    val contagemGrande = altura >= ALTURA_CONTAGEM_GRANDE
     // Linhas que cabem: altura menos padding (32) e um cabeçalho (16) por seção.
     val vagas = (((altura - 32.dp - 16.dp) / ALTURA_LINHA).toInt()).coerceAtLeast(2)
 
@@ -276,15 +290,24 @@ private fun Medio(ctx: Context, d: DadosWidget) {
                     Row(GlanceModifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically) {
                         MarcaW(d, e, 28.dp)
                         Spacer(GlanceModifier.defaultWeight())
-                        Text(when { vivo -> "● AO VIVO"; e.gratis() -> "GRÁTIS"; else -> "" },
-                            style = TextStyle(color = cor(ACCENT), fontSize = 9.sp, fontWeight = FontWeight.Bold))
+                        Column(horizontalAlignment = Alignment.End) {
+                            val selo = when { vivo -> "● AO VIVO"; e.gratis() -> "GRÁTIS"; else -> "" }
+                            if (selo.isNotEmpty()) Text(selo, style = TextStyle(color = cor(ACCENT), fontSize = 9.sp, fontWeight = FontWeight.Bold))
+                            if (!vivo && !contagemGrande) Text(e.contagem(d.agora), maxLines = 1,
+                                style = TextStyle(color = cor(INK), fontSize = 12.sp, fontWeight = FontWeight.Bold))
+                        }
                     }
                     Spacer(GlanceModifier.defaultWeight())
-                    Text(e.competicaoCurta(), maxLines = 1, style = TextStyle(color = cor(MUTED), fontSize = 11.sp))
+                    if (!vivo && contagemGrande) {
+                        Text(e.contagem(d.agora), maxLines = 1,
+                            style = TextStyle(color = cor(ACCENT), fontSize = 28.sp, fontWeight = FontWeight.Bold, fontFamily = CONDENSADA))
+                        Spacer(GlanceModifier.defaultWeight())
+                    }
+                    Text(e.competicaoCurta(), maxLines = if (altura >= ALTURA_COMPETICAO_INTEIRA) 2 else 1, style = TextStyle(color = cor(MUTED), fontSize = 11.sp))
                     if (!vivo) Text("${rotuloDiaCurto(e, d.agora.toLocalDate())} · ${e.hora()}",
                         style = TextStyle(color = cor(INK), fontSize = 20.sp, fontWeight = FontWeight.Bold, fontFamily = CONDENSADA))
                     Text(e.titulo.uppercase(), maxLines = 2, style = TextStyle(color = cor(INK), fontSize = 15.sp, fontWeight = FontWeight.Bold, fontFamily = CONDENSADA))
-                    Text(e.canalPrincipal(d.servicos), maxLines = 1, style = TextStyle(color = cor(MUTED), fontSize = 11.sp))
+                    Text(e.canalComAviso(d.servicos), maxLines = 1, style = TextStyle(color = cor(MUTED), fontSize = 11.sp))
                 } else {
                     Text("Nada pra ver nas próximas horas", style = TextStyle(color = cor(MUTED), fontSize = 12.sp))
                 }
