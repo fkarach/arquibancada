@@ -66,3 +66,15 @@ Lista única e livre. Nada é fixo: o Felipe adiciona, muda o nível ou remove p
 - Horário mudou: preencha `inicio_anterior` e `situacao: "alterado"`.
 - `por_que_vale`: 1 a 2 fatos verificáveis, nunca opinião.
 - Registre as fontes em `fontes` (URLs) no topo do arquivo.
+
+## Conferência antes de publicar (obrigatória)
+
+O app lê `agenda.json` direto do `main`: um campo vazio derruba a agenda inteira e o celular fica parado na versão antiga, sem avisar.
+
+1. **Segunda checagem, separada da pesquisa.** Depois de escrever a agenda, releia os eventos dos próximos 7 dias como se fossem de outra pessoa. Para cada um, abra uma fonte que você ainda não usou para ele e confira data, horário de Brasília e canal. Se houver agentes disponíveis, delegue essa parte a um que não participou da pesquisa.
+2. **O que muda com a segunda checagem:**
+   - Só vira `confirmado` com fonte que cite **este jogo e este canal** no Brasil. Regra de pacote é sempre `previsto`.
+   - Fontes que discordam: vale a da liga ou da emissora. Sem desempate, `previsto`, com a dúvida em `observacao`.
+   - Ao confirmar um canal, atualize também `origem_canal` e o texto de `motivos`.
+3. **Validador.** Rode `python3 scripts/validar.py`. Com qualquer ERRO, não faça commit: corrija e rode de novo. AVISO pode publicar, mas entra no resumo final.
+4. **Resumo final:** diga quantos eventos dos próximos 7 dias estão com canal confirmado e o que a segunda checagem corrigiu.

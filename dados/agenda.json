@@ -1,6 +1,6 @@
 {
   "versao": 2,
-  "atualizado_em": "2026-12-22T06:08:19-03:00",
+  "atualizado_em": "2026-12-24T10:03:00-03:00",
   "proxima_atualizacao": "2026-12-25T06:00:00-03:00",
   "janela": {
     "de": "2026-12-22",
@@ -78,7 +78,8 @@
     "Dakar, brasileiros: além da lista FIA de 15/12 (Moraes, R. Varela/Bozzano, B. Varela, Mac Dowell/Spolidorio, Gugelmin), apareceram Maykel Justo, navegador do nº 403 (Atleta Pro), e Bruno Crivilin nas motos (Rally2, Monster Energy Honda HRC; O Paraná, 19/12). A lista de motos do motociclismo.pt (19/12) não mostra brasileiros em destaque; nenhum brasileiro achado nos caminhões ou quads.",
     "Handebol: jogos do Brasil mantidos às 14h de Brasília (Atleta Pro, 17/12; a Wikipedia mostra o horário '18:00/30' local, ou seja, pode virar 14h30). Entrou a 1ª rodada da fase principal (21/1, Colônia, grupo II com os do grupo C), sem horário e condicionada à classificação. Canal no Brasil segue desconhecido (em 2025 foram CazéTV e SporTV).",
     "Varredura: sem outros Mundiais com seleção brasileira na janela (a seleção feminina de futebol e a masculina não jogam até fevereiro/março). Copas do Mundo de snowboard com brasileiros no calendário provisório (Brasil Zero Grau, maio): big air em Kreischberg 7–9/1 (Luca Merimée Mantovani), halfpipe/slopestyle em Laax 13–16/1 (Augustinho Teixeira, Pat Burgener, Mantovani) e big air em Tignes 20–22/1. Não entraram: a rodada anterior não incluía circuitos de Copa do Mundo de outros esportes de inverno; vale decisão da curadoria.",
-    "Contagem seg–dom (sem piso para este grupo): 21–27/12: 1; 28/12–3/1: 3; 4–10/1: 4; 11–17/1: 9; 18–21/1: 6."
+    "Contagem seg–dom (sem piso para este grupo): 21–27/12: 1; 28/12–3/1: 3; 4–10/1: 4; 11–17/1: 9; 18–21/1: 6.",
+    "Segunda checagem de 24/12 (três agentes que não participaram da pesquisa): 118 eventos conferidos; 35 corrigidos ou com canal atualizado."
   ],
   "fontes": [
     "https://www.yourvalley.net/stories/abdul-carter-and-malik-nabers-take-over-as-the-giants-rally-to-beat-the-browns-21-13,751313",
@@ -210,53 +211,12 @@
     "https://www.ihf.info/media-center/news/group-d-decoded-south-american-rivals-chase-france-stuttgart",
     "https://www.atletapro.com.br/mundial-handebol-2027-jogos-do-brasil-onde-assistir/",
     "https://www.olimpiadatododia.com.br/handebol/657585-cazetv-transmitira-mundial-de-handebol-masculino-no-youtube/",
-    "https://www.brasilzerograu.com.br/2026/05/pat-burgener-augustinho-teixeira-luca-merimee-programacao-copa-mundo-snowboard-2027.html"
+    "https://www.brasilzerograu.com.br/2026/05/pat-burgener-augustinho-teixeira-luca-merimee-programacao-copa-mundo-snowboard-2027.html",
+    "https://tribunadejundiai.com.br/mais/esportes/paulistao-2027-fpf-detalha-datas-horarios-e-transmissoes/",
+    "https://www.cnnbrasil.com.br/esportes/futebol/campeonato-paulista/paulistao-2027-federacao-divulga-datas-e-horarios-dos-jogos-da-primeira-fase/",
+    "https://www.nfl.com/news/nfl-finalizes-week-17-schedule-broncos-patriots-flexed-to-sunday-night-football"
   ],
   "eventos": [
-    {
-      "id": "supercoppa-2026-int-laz",
-      "esporte": "futebol",
-      "competicao": "Supercoppa Italiana · final",
-      "titulo": "Inter x Lazio",
-      "times": [
-        "Inter",
-        "Lazio"
-      ],
-      "inicio": "2026-12-22T17:00:00-03:00",
-      "horario_definido": true,
-      "situacao": "agendado",
-      "inicio_anterior": null,
-      "local": "San Siro, Milão",
-      "onde_assistir": [
-        {
-          "canal": "SportyNet (YouTube)",
-          "tipo": "youtube",
-          "gratis": true,
-          "servico": "youtube"
-        }
-      ],
-      "status_canal": "confirmado",
-      "origem_canal": "Olhar Digital (22/12), Antenados (21/12) e Terra (21/12): transmissão da SportyNet, na TV e grátis no YouTube.",
-      "meu_time": false,
-      "pontos": 6,
-      "motivos": [
-        "dá pra ver (YouTube, previsto)",
-        "os dois na metade de cima",
-        "decisão (jogo único valendo taça)"
-      ],
-      "por_que_vale": [
-        "Final em jogo único, terça 22/12, 21h na Itália, em San Siro; empate vai à prorrogação e pênaltis (Inter.it).",
-        "Lazio lidera a Serie A com 42 e a Inter é 2ª com 37 após 16 rodadas (Corriere dello Sport, 21/12)."
-      ],
-      "interesses": [
-        "futebol"
-      ],
-      "observacao": "Formato de jogo único em 2026/27 (só a final, sem semifinais): é o único jogo da Supercoppa na janela. A SportyNet também passa na TV.",
-      "monogramas": [
-        "INT",
-        "LAZ"
-      ]
-    },
     {
       "horario_definido": true,
       "situacao": "agendado",
@@ -290,7 +250,7 @@
       ],
       "por_que_vale": [
         "Venceu o gigante de Alta Badia em 20/12 com 0s17 sobre Meillard, 4ª vitória em 5 gigantes da temporada (Agência Brasil); no slalom de 21/12 liderava perto do fim e terminou em 7º após erro (Gazeta Esportiva).",
-        "Lidera a geral da Copa do Mundo com 716 pontos, 192 à frente de Marco Odermatt (TV Sim, 21/12); no gigante tem 480 contra 309 de Loic Meillard (Atleta Pro, 20/12) e no slalom 236 contra 184 de Clément Noël (Sopa Cultural, 21/12)."
+        "Lidera a geral da Copa do Mundo com 796 pontos, 272 à frente de Marco Odermatt, depois da prata no slalom de Madonna di Campiglio em 23/12 (CNN Brasil, 23/12)."
       ],
       "interesses": [
         "lucas-pinheiro-braathen"
@@ -430,7 +390,7 @@
         }
       ],
       "status_canal": "confirmado",
-      "origem_canal": "Netflix tem Packers x Bears e Bills x Broncos no Natal no Brasil (Atleta Pro, 9/10; Máquina do Esporte, 9/9); Netflix nos EUA (nfl.com)",
+      "origem_canal": "Netflix Brasil: Packers x Bears 15h e Bills x Broncos 18h30, horário de Brasília (Ulti, com base na página da Netflix, 22/12; Guaíra News, 23/12)",
       "interesses": [
         "nfl"
       ],
@@ -461,7 +421,7 @@
       "local": "Boston (TD Garden)",
       "onde_assistir": [
         {
-          "canal": "ESPN",
+          "canal": "ESPN 2",
           "tipo": "tv_fechada",
           "gratis": false,
           "servico": "espn_disney"
@@ -480,7 +440,7 @@
         }
       ],
       "status_canal": "confirmado",
-      "origem_canal": "rodada de Natal anunciada pela ESPN Brasil (13/08, via Portal Mídia Esporte; Hoop78 atualizado 16/12 e Atleta Pro 17/12): os 5 jogos na ESPN e Disney+ (plano Premium); League Pass tem todos",
+      "origem_canal": "Grade de Natal da ESPN: Heat x Celtics, 16h30, ESPN 2 e Disney+ Premium (Lance, 23/12); League Pass tem todos",
       "meu_time": false,
       "pontos": 4,
       "motivos": [
@@ -488,7 +448,7 @@
         "briga direta pela liderança do Leste"
       ],
       "por_que_vale": [
-        "Celtics lideram o Leste (21-8) e Heat é 2º (20-9), a 1 jogo (ESPN, 22/12).",
+        "Celtics lideram o Leste (22-8) e Heat é 2º (20-10), a 2 jogos (SportRadar, 24/12).",
         "Jogo da rodada de Natal, 2:30pm ET na ABC/ESPN (ESPN, calendário 2026/27)."
       ],
       "interesses": [
@@ -534,7 +494,7 @@
         }
       ],
       "status_canal": "confirmado",
-      "origem_canal": "Netflix tem Packers x Bears e Bills x Broncos no Natal no Brasil (Atleta Pro, 9/10; Máquina do Esporte, 9/9); Netflix nos EUA (nfl.com)",
+      "origem_canal": "Netflix Brasil: Packers x Bears 15h e Bills x Broncos 18h30, horário de Brasília (Ulti, com base na página da Netflix, 22/12; Guaíra News, 23/12)",
       "interesses": [
         "nfl"
       ],
@@ -583,7 +543,7 @@
         }
       ],
       "status_canal": "confirmado",
-      "origem_canal": "sportv divulgou a grade da semana 16: Rams x Seahawks sexta 25/12, 22h15, no sportv (Auvaro Maia, 21/12); Game Pass tem todos; FOX nos EUA (NFL Football Operations, 14/12)",
+      "origem_canal": "Grade do sportv/ge TV da semana 16: Rams x Seahawks, sexta 25/12, 22h15, sportv (Mídia Esportiva, 21/12; Lance, 22/12)",
       "interesses": [
         "nfl"
       ],
@@ -622,8 +582,8 @@
           "servico": "espn_disney"
         }
       ],
-      "status_canal": "previsto",
-      "origem_canal": "Pacote 2026/27: Disney+ tem os 380 jogos; ESPN exibe jogos escolhidos por rodada; CazéTV exibe 1 jogo por rodada grátis no YouTube (sublicença da ESPN; padrão confirmado na rodada de 19–21/12, com Man City x Hull na CazéTV — Bolavip, 19/12). Escolha grátis desta rodada ainda não divulgada em 22/12.",
+      "status_canal": "confirmado",
+      "origem_canal": "Grade de 26/12: Aston Villa x Leeds, 9h30, ESPN e Disney+ (Goal, 23/12)",
       "meu_time": false,
       "pontos": 4,
       "motivos": [
@@ -671,8 +631,8 @@
           "servico": "espn_disney"
         }
       ],
-      "status_canal": "previsto",
-      "origem_canal": "Pacote 2026/27: Disney+ tem os 380 jogos; ESPN exibe jogos escolhidos por rodada; CazéTV exibe 1 jogo por rodada grátis no YouTube (sublicença da ESPN; padrão confirmado na rodada de 19–21/12, com Man City x Hull na CazéTV — Bolavip, 19/12). Escolha grátis desta rodada ainda não divulgada em 22/12.",
+      "status_canal": "confirmado",
+      "origem_canal": "ESPN anuncia Hull x Liverpool, 26/12, 14h30, na ESPN e no Disney+ Premium (ESPN Brasil, 23/12; grade do Goal, 23/12)",
       "meu_time": false,
       "pontos": 4,
       "motivos": [
@@ -724,8 +684,8 @@
           "servico": "espn_disney"
         }
       ],
-      "status_canal": "previsto",
-      "origem_canal": "Pacote 2026/27: Disney+ tem os 380 jogos; ESPN exibe jogos escolhidos por rodada; CazéTV exibe 1 jogo por rodada grátis no YouTube (sublicença da ESPN; padrão confirmado na rodada de 19–21/12, com Man City x Hull na CazéTV — Bolavip, 19/12). Escolha grátis desta rodada ainda não divulgada em 22/12.",
+      "status_canal": "confirmado",
+      "origem_canal": "Newcastle x Manchester City, 26/12, 17h, ESPN e Disney+ (Goal e Gazeta Esportiva, 23/12)",
       "meu_time": false,
       "pontos": 4,
       "motivos": [
@@ -855,7 +815,7 @@
         "dois times da metade de cima da NFC"
       ],
       "por_que_vale": [
-        "Giants (8-5-1) lideram a NFC East com 2,5 jogos de vantagem sobre os Commanders (6-7-1) e são 3º da NFC; Lions (11-3) estão empatados com os Bears na liderança da NFC North (ESPN, classificação após a semana 15).",
+        "Giants (8-5-1) lideram a NFC East com 2 jogos de vantagem sobre os Commanders (6-7-1) e são 3º da NFC; Lions (11-3) estão empatados com os Bears na liderança da NFC North (ESPN, classificação após a semana 15).",
         "Giants vêm de virada por 21 a 13 sobre os Browns em 20/12, depois de perder o 1º tempo por 10 pontos (AP/nfl.com)."
       ],
       "esporte": "nfl",
@@ -921,7 +881,7 @@
       ],
       "por_que_vale": [
         "O super-G de Val Gardena (18/12) foi cancelado por neve e neblina, sem data de reposição (Ski Racing, 18/12); no único super-G disputado, em Beaver Creek, Lucas não completou a descida (olympics.com/pt).",
-        "Lidera a geral da Copa do Mundo com 716 pontos, 192 à frente de Marco Odermatt (TV Sim, 21/12); no gigante tem 480 contra 309 de Loic Meillard (Atleta Pro, 20/12) e no slalom 236 contra 184 de Clément Noël (Sopa Cultural, 21/12)."
+        "Lidera a geral da Copa do Mundo com 796 pontos, 272 à frente de Marco Odermatt, depois da prata no slalom de Madonna di Campiglio em 23/12 (CNN Brasil, 23/12)."
       ],
       "interesses": [
         "lucas-pinheiro-braathen"
@@ -1243,7 +1203,7 @@
       ],
       "por_que_vale": [
         "Venceu o gigante de Alta Badia em 20/12 com 0s17 sobre Meillard, 4ª vitória em 5 gigantes da temporada (Agência Brasil); no slalom de 21/12 liderava perto do fim e terminou em 7º após erro (Gazeta Esportiva).",
-        "Lidera a geral da Copa do Mundo com 716 pontos, 192 à frente de Marco Odermatt (TV Sim, 21/12); no gigante tem 480 contra 309 de Loic Meillard (Atleta Pro, 20/12) e no slalom 236 contra 184 de Clément Noël (Sopa Cultural, 21/12)."
+        "Lidera a geral da Copa do Mundo com 796 pontos, 272 à frente de Marco Odermatt, depois da prata no slalom de Madonna di Campiglio em 23/12 (CNN Brasil, 23/12)."
       ],
       "interesses": [
         "lucas-pinheiro-braathen"
@@ -1284,8 +1244,8 @@
           "servico": "cazetv"
         }
       ],
-      "status_canal": "previsto",
-      "origem_canal": "Pacote 2026/27: CazéTV exibe 8 jogos por rodada e a SportyNet 2, os dois grátis no YouTube (MKT Esportivo, 13/08/2026). Divisão deste jogo ainda não divulgada.",
+      "status_canal": "confirmado",
+      "origem_canal": "CazéTV lista Rayo x Atlético, 2/1 na própria grade no Prime Video Brasil (lida pela busca em 24/12); LiveSoccerTV também lista",
       "pontos": 4,
       "motivos": [
         "dá pra ver (YouTube)",
@@ -1318,8 +1278,8 @@
           "servico": "cazetv"
         }
       ],
-      "status_canal": "previsto",
-      "origem_canal": "Pacote 2026/27: CazéTV exibe 8 jogos por rodada e a SportyNet 2, os dois grátis no YouTube (MKT Esportivo, 13/08/2026). Divisão deste jogo ainda não divulgada.",
+      "status_canal": "confirmado",
+      "origem_canal": "CazéTV lista Levante x Valencia, 2/1 na própria grade no Prime Video Brasil (lida pela busca em 24/12); LiveSoccerTV também lista",
       "meu_time": false,
       "pontos": 4,
       "motivos": [
@@ -1406,8 +1366,8 @@
           "servico": "cazetv"
         }
       ],
-      "status_canal": "previsto",
-      "origem_canal": "Pacote 2026/27: CazéTV exibe 8 jogos por rodada e a SportyNet 2, os dois grátis no YouTube (MKT Esportivo, 13/08/2026). Divisão deste jogo ainda não divulgada.",
+      "status_canal": "confirmado",
+      "origem_canal": "CazéTV lista Espanyol x Barcelona, 2/1 na própria grade no Prime Video Brasil (lida pela busca em 24/12); LiveSoccerTV também lista",
       "meu_time": false,
       "pontos": 7,
       "motivos": [
@@ -1451,8 +1411,8 @@
           "servico": "cazetv"
         }
       ],
-      "status_canal": "previsto",
-      "origem_canal": "LiveSoccerTV (16/12) já lista o jogo na CazéTV; Pacote 2026/27: CazéTV exibe a Ligue 1 no YouTube e o Xsports escolhe 3 jogos por rodada na TV aberta; em 22/11 um jogo (Olympique de Marseille x Le Mans) saiu no YouTube da CNN Esportes, então o canal de cada jogo só é certo perto da data",
+      "status_canal": "confirmado",
+      "origem_canal": "CazéTV lista Monaco x Nice, 2/1 na própria grade no Prime Video Brasil (lida pela busca em 24/12); LiveSoccerTV também lista",
       "meu_time": false,
       "pontos": 4,
       "motivos": [
@@ -1527,48 +1487,6 @@
       "observacao": null
     },
     {
-      "id": "nfl-2026-w17-den-ne",
-      "competicao": "NFL · temporada regular",
-      "titulo": "Broncos @ Patriots",
-      "times": [
-        "Broncos",
-        "Patriots"
-      ],
-      "inicio": "2027-01-03",
-      "horario_definido": false,
-      "local": "Foxborough (Gillette Stadium)",
-      "pontos": 4,
-      "motivos": [
-        "dois times da metade de cima da AFC",
-        "briga por vaga nos playoffs"
-      ],
-      "por_que_vale": [
-        "Broncos (11-3) são 2º da AFC; Patriots (8-6) voltaram à zona de playoff como 7º da AFC ao vencer os Chiefs por 23 a 20 em 21/12 (ESPN; nfl.com)."
-      ],
-      "esporte": "nfl",
-      "situacao": "agendado",
-      "inicio_anterior": null,
-      "onde_assistir": [
-        {
-          "canal": "NFL Game Pass (DAZN)",
-          "tipo": "streaming",
-          "gratis": false,
-          "servico": "nfl_game_pass"
-        }
-      ],
-      "status_canal": "previsto",
-      "origem_canal": "Game Pass tem todos (Máquina do Esporte, 9/9); data, horário e emissora a definir pela NFL",
-      "interesses": [
-        "nfl"
-      ],
-      "meu_time": false,
-      "observacao": "Jogo flex da semana 17 sem data: é um dos quatro candidatos (com Commanders @ Jaguars, Chiefs @ Chargers e Rams @ Buccaneers) a dois horários de sábado 2/1 (16h30 ET NBC/Peacock e 20h ET só no Peacock). A NFL ainda não tinha anunciado até a manhã de 22/12 (nfl.com e nflschedules, data e emissora 'TBD'). A data 3/1 é provisória; se ficar no domingo, deve ser 13h, 16h05 ou 16h25 ET.",
-      "monogramas": [
-        "DEN",
-        "NE"
-      ]
-    },
-    {
       "id": "esqui-2027-kranjska-sl",
       "esporte": "esqui",
       "competicao": "Copa do Mundo de esqui alpino · slalom",
@@ -1601,7 +1519,7 @@
       ],
       "por_que_vale": [
         "Venceu o gigante de Alta Badia em 20/12 com 0s17 sobre Meillard, 4ª vitória em 5 gigantes da temporada (Agência Brasil); no slalom de 21/12 liderava perto do fim e terminou em 7º após erro (Gazeta Esportiva).",
-        "Lidera a geral da Copa do Mundo com 716 pontos, 192 à frente de Marco Odermatt (TV Sim, 21/12); no gigante tem 480 contra 309 de Loic Meillard (Atleta Pro, 20/12) e no slalom 236 contra 184 de Clément Noël (Sopa Cultural, 21/12)."
+        "Lidera a geral da Copa do Mundo com 796 pontos, 272 à frente de Marco Odermatt, depois da prata no slalom de Madonna di Campiglio em 23/12 (CNN Brasil, 23/12)."
       ],
       "interesses": [
         "lucas-pinheiro-braathen"
@@ -1633,8 +1551,8 @@
           "servico": "cazetv"
         }
       ],
-      "status_canal": "previsto",
-      "origem_canal": "Pacote 2026/27: CazéTV exibe 8 jogos por rodada e a SportyNet 2, os dois grátis no YouTube (MKT Esportivo, 13/08/2026). Divisão deste jogo ainda não divulgada.",
+      "status_canal": "confirmado",
+      "origem_canal": "CazéTV lista Villarreal x Sevilla, 3/1 na própria grade no Prime Video Brasil (lida pela busca em 24/12); LiveSoccerTV também lista",
       "meu_time": false,
       "pontos": 6,
       "motivos": [
@@ -1643,7 +1561,7 @@
         "briga direta por vaga europeia"
       ],
       "por_que_vale": [
-        "Sevilla 5º (29) e Villarreal 6º (27), separados por 2 pontos (classificação após a 17ª rodada, laliga.com/FC Barcelona 20/12 + Athletic 2x1 Betis 21/12).",
+        "Sevilla 5º (29) e Villarreal 7º (27), separados por 2 pontos (classificação após a 17ª rodada, laliga.com/FC Barcelona 20/12 + Athletic 2x1 Betis 21/12).",
         "Domingo 3/1, 14h na Espanha (laliga.com)."
       ],
       "interesses": [
@@ -2010,6 +1928,54 @@
       ]
     },
     {
+      "id": "nfl-2026-w17-den-ne",
+      "competicao": "NFL · temporada regular",
+      "titulo": "Broncos @ Patriots",
+      "times": [
+        "Broncos",
+        "Patriots"
+      ],
+      "inicio": "2027-01-03T22:20:00-03:00",
+      "horario_definido": true,
+      "local": "Foxborough (Gillette Stadium)",
+      "pontos": 4,
+      "motivos": [
+        "dois times da metade de cima da AFC",
+        "briga por vaga nos playoffs"
+      ],
+      "por_que_vale": [
+        "Broncos (11-3) são 2º da AFC; Patriots (8-6) voltaram à zona de playoff como 7º da AFC ao vencer os Chiefs por 23 a 20 em 21/12 (ESPN; nfl.com)."
+      ],
+      "esporte": "nfl",
+      "situacao": "alterado",
+      "inicio_anterior": "2027-01-03",
+      "onde_assistir": [
+        {
+          "canal": "sportv",
+          "tipo": "tv_fechada",
+          "gratis": false,
+          "servico": "globoplay"
+        },
+        {
+          "canal": "NFL Game Pass (DAZN)",
+          "tipo": "streaming",
+          "gratis": false,
+          "servico": "nfl_game_pass"
+        }
+      ],
+      "status_canal": "previsto",
+      "origem_canal": "regra de pacote: sportv tem as noites de domingo (Atleta Pro, 9/10) e a NFL pôs o jogo no Sunday Night Football (nfl.com, 22/12); Game Pass tem todos",
+      "interesses": [
+        "nfl"
+      ],
+      "meu_time": false,
+      "observacao": "A NFL fechou a semana 17 em 22/12: domingo 3/1, 20h20 ET (nfl.com). Falta a grade do sportv para confirmar o canal.",
+      "monogramas": [
+        "DEN",
+        "NE"
+      ]
+    },
+    {
       "id": "laliga-2027-r18-bet-ala",
       "esporte": "futebol",
       "competicao": "LaLiga · 18ª rodada",
@@ -2090,7 +2056,7 @@
         }
       ],
       "status_canal": "previsto",
-      "origem_canal": "calendário de TV do Brasil 2026/27 apurado pelo Hoops Brasil (02/10) põe este jogo do Bulls na ESPN 2/Disney+; ESPN Brasil ainda não confirmou a grade de janeiro. League Pass tem todos",
+      "origem_canal": "Hoops Brasil, 02/10/2026, com base nas grades divulgadas por ESPN 2 e Prime Video: Bulls x Pacers, 04/01, 21h, ESPN 2/Disney+; falta a grade da emissora",
       "meu_time": true,
       "pontos": 6,
       "motivos": [
@@ -2230,7 +2196,7 @@
         }
       ],
       "status_canal": "previsto",
-      "origem_canal": "calendário do Prime Video 2026/27 apurado pelo Hoops Brasil (01/10, reconferido em 22/12); o Prime ainda não publicou lista semanal",
+      "origem_canal": "Hoops Brasil, 02/10/2026, com base nas grades divulgadas por ESPN 2 e Prime Video: Timberwolves x Rockets, 05/01, 22h, Prime Video; falta a grade da emissora",
       "meu_time": false,
       "pontos": 4,
       "motivos": [
@@ -2425,7 +2391,7 @@
         }
       ],
       "status_canal": "previsto",
-      "origem_canal": "calendário do Prime Video 2026/27 apurado pelo Hoops Brasil (01/10, reconferido em 22/12); o Prime ainda não publicou lista semanal",
+      "origem_canal": "Hoops Brasil, 02/10/2026, com base nas grades divulgadas por ESPN 2 e Prime Video: Celtics x Lakers, noite de 07/01, 0h, Prime Video; falta a grade da emissora",
       "meu_time": false,
       "pontos": 4,
       "motivos": [
@@ -2543,7 +2509,7 @@
       "horario_definido": false,
       "situacao": "agendado",
       "inicio_anterior": null,
-      "local": "Algarve (Loulé ou Portimão), Portugal",
+      "local": "Portimão, Portugal",
       "onde_assistir": [],
       "status_canal": "desconhecido",
       "origem_canal": "nenhuma emissora brasileira anunciou a transmissão; a grade da ESPN para o Dakar 2027 não saiu (Atleta Pro, 17/12); em edições recentes ESPN e Red Bull TV cobriram a prova. Ao vivo: rastreamento no site e app oficiais do Dakar",
@@ -2555,7 +2521,7 @@
       ],
       "por_que_vale": [
         "Lucas Moraes, campeão mundial de Rally-Raid em 2025, corre o Dakar 2027 pela Aston Martin, estreante na prova, ao lado de Fernando Alonso e Sébastien Loeb (Brazil Journal, 17/11).",
-        "Prólogo de 29 km cronometrados em Loulé; o Dakar 2027 vai de 9 a 23/1, de Portugal a Marrakech, com 4.341 km cronometrados (Atalayar, 30/10; road2rally, 31/10)."
+        "Prólogo de 22 km cronometrados em Portimão, que substituiu Loulé como base (Quotidiano Motori, 22/12); o Dakar 2027 vai de 9 a 23/1, de Portugal a Marrakech."
       ],
       "interesses": [
         "brasil-grandes-eventos"
@@ -2595,7 +2561,7 @@
       ],
       "por_que_vale": [
         "Venceu o gigante de Alta Badia em 20/12 com 0s17 sobre Meillard, 4ª vitória em 5 gigantes da temporada (Agência Brasil); no slalom de 21/12 liderava perto do fim e terminou em 7º após erro (Gazeta Esportiva).",
-        "Lidera a geral da Copa do Mundo com 716 pontos, 192 à frente de Marco Odermatt (TV Sim, 21/12); no gigante tem 480 contra 309 de Loic Meillard (Atleta Pro, 20/12) e no slalom 236 contra 184 de Clément Noël (Sopa Cultural, 21/12)."
+        "Lidera a geral da Copa do Mundo com 796 pontos, 272 à frente de Marco Odermatt, depois da prata no slalom de Madonna di Campiglio em 23/12 (CNN Brasil, 23/12)."
       ],
       "interesses": [
         "lucas-pinheiro-braathen"
@@ -2647,55 +2613,6 @@
         "Elversberg 7º (20) e Hoffenheim 9º (19), separados por 1 ponto (hessenschau/sportschau, tabela após a 14ª rodada, 21/12).",
         "Sábado 9/1, 15h30 na Alemanha (hessenschau, 15ª rodada)."
       ]
-    },
-    {
-      "id": "facup-2027-r3-bre-hul",
-      "esporte": "futebol",
-      "competicao": "FA Cup · 3ª fase",
-      "titulo": "Brentford x Hull City",
-      "times": [
-        "Brentford",
-        "Hull City"
-      ],
-      "monogramas": [
-        "BRE",
-        "HUL"
-      ],
-      "inicio": "2027-01-09T12:00:00-03:00",
-      "horario_definido": true,
-      "situacao": "agendado",
-      "inicio_anterior": null,
-      "local": "Gtech Community Stadium, Londres",
-      "onde_assistir": [
-        {
-          "canal": "Disney+",
-          "tipo": "streaming",
-          "gratis": false,
-          "servico": "espn_disney"
-        },
-        {
-          "canal": "ESPN",
-          "tipo": "tv_fechada",
-          "gratis": false,
-          "servico": "espn_disney"
-        }
-      ],
-      "status_canal": "previsto",
-      "origem_canal": "Edição anterior: a FA Cup 2025/26 passou na ESPN e no Disney+ no Brasil (Goal, 09/01/2026). Transmissora da FA Cup 2026/27 no Brasil não encontrada; o jogo não foi escolhido pela TV inglesa (fica às 15h de sábado, sem transmissão no Reino Unido).",
-      "meu_time": false,
-      "pontos": 4,
-      "motivos": [
-        "os dois na metade de cima",
-        "mata-mata (jogo único)"
-      ],
-      "por_que_vale": [
-        "Duelo de times da Premier: Brentford 6º (25) e Hull 9º (24) (footballwebpages, tabela após a 16ª rodada, 21/12).",
-        "Sábado 9/1, 15h no Reino Unido, jogo único da 3ª fase (sorteio de 7/12, SI; programação da 3ª fase, The Independent via LiveScore)."
-      ],
-      "interesses": [
-        "futebol"
-      ],
-      "observacao": "Canal no Brasil ainda sem confirmação."
     },
     {
       "id": "seriea-2027-r19-rom-mil",
@@ -2790,6 +2707,60 @@
       "observacao": "LaLiga marcou para sábado 9/1, 21h na Espanha (antes previsto para domingo 10/1, sem hora)."
     },
     {
+      "id": "paulista-2027-r01-capivariano-palmeiras",
+      "esporte": "futebol",
+      "competicao": "Paulistão 2027 · 1ª rodada",
+      "titulo": "Capivariano x Palmeiras",
+      "times": [
+        "Capivariano",
+        "Palmeiras"
+      ],
+      "monogramas": [
+        "CAP",
+        "PAL"
+      ],
+      "inicio": "2027-01-09T20:30:00-03:00",
+      "horario_definido": true,
+      "situacao": "alterado",
+      "inicio_anterior": "2027-01-10",
+      "local": "Capivari (SP), mando do Capivariano",
+      "pontos": 5,
+      "motivos": [
+        "meu time",
+        "estreia na temporada 2027"
+      ],
+      "por_que_vale": [
+        "Estreia do Palmeiras na temporada 2027; quatro dias depois recebe o Santos (13/1) (tabela da FPF, Tribuna de Jundiaí e CNN Brasil, 22/12).",
+        "A 1ª rodada do Paulistão se divide entre sábado 9/1 e domingo 10/1 (tabela da FPF, 22/12)."
+      ],
+      "onde_assistir": [
+        {
+          "canal": "Record",
+          "tipo": "tv_aberta",
+          "gratis": true
+        },
+        {
+          "canal": "CazéTV",
+          "tipo": "youtube",
+          "gratis": true
+        },
+        {
+          "canal": "HBO Max",
+          "tipo": "streaming",
+          "gratis": false,
+          "servico": "hbo_max"
+        }
+      ],
+      "status_canal": "confirmado",
+      "origem_canal": "tabela detalhada da FPF, 22/12 (Tribuna de Jundiaí, com emissoras por jogo): Record, CazéTV e HBO Max",
+      "meu_time": true,
+      "interesses": [
+        "palmeiras",
+        "futebol"
+      ],
+      "observacao": "A FPF publicou a tabela detalhada na tarde de 22/12, depois da última atualização da agenda. Segunda checagem em 24/12."
+    },
+    {
       "id": "nba-2027-01-09-chi-gsw",
       "esporte": "nba",
       "competicao": "NBA · temporada regular",
@@ -2828,7 +2799,7 @@
         }
       ],
       "status_canal": "previsto",
-      "origem_canal": "calendário de TV do Brasil 2026/27 apurado pelo Hoops Brasil (02/10) põe este jogo do Bulls na ESPN 2/Disney+; ESPN Brasil ainda não confirmou a grade de janeiro. League Pass tem todos",
+      "origem_canal": "Hoops Brasil, 02/10/2026, com base nas grades divulgadas por ESPN 2 e Prime Video: Bulls x Warriors, 09/01, 22h30, ESPN 2/Disney+; falta a grade da emissora",
       "meu_time": true,
       "pontos": 6,
       "motivos": [
@@ -3058,65 +3029,6 @@
       ]
     },
     {
-      "id": "paulista-2027-r01-capivariano-palmeiras",
-      "esporte": "futebol",
-      "competicao": "Paulistão 2027 · 1ª rodada",
-      "titulo": "Capivariano x Palmeiras",
-      "times": [
-        "Capivariano",
-        "Palmeiras"
-      ],
-      "monogramas": [
-        "CAP",
-        "PAL"
-      ],
-      "inicio": "2027-01-10",
-      "horario_definido": false,
-      "situacao": "agendado",
-      "inicio_anterior": null,
-      "local": "Capivari (SP), mando do Capivariano; estádio e horário a definir pela FPF",
-      "pontos": 5,
-      "motivos": [
-        "meu time",
-        "estreia na temporada 2027"
-      ],
-      "por_que_vale": [
-        "Estreia do Palmeiras na temporada 2027; três dias depois recebe o Santos (13/1) (Placar, 25/11; paulistao2027.com.br).",
-        "Paulistão 2027 com todos os jogos da 1ª rodada no domingo 10/1 (Placar, 25/11)."
-      ],
-      "onde_assistir": [
-        {
-          "canal": "Record",
-          "tipo": "tv_aberta",
-          "gratis": true
-        },
-        {
-          "canal": "CazéTV",
-          "tipo": "youtube",
-          "gratis": true
-        },
-        {
-          "canal": "HBO Max",
-          "tipo": "streaming",
-          "gratis": false,
-          "servico": "hbo_max"
-        },
-        {
-          "canal": "TNT",
-          "tipo": "tv_fechada",
-          "gratis": false
-        }
-      ],
-      "status_canal": "previsto",
-      "origem_canal": "pacote do Paulistão (Rápido no Ar, 27/11): Record e CazéTV com jogos escolhidos, HBO Max com todos, TNT com alguns; a escolha por jogo ainda não saiu",
-      "meu_time": true,
-      "interesses": [
-        "palmeiras",
-        "futebol"
-      ],
-      "observacao": "Data-base domingo 10/1. Conferido em 22/12: a FPF ainda não publicou a tabela detalhada (horário, estádio e emissora por jogo); paulistao2027.com.br (conferido em 3/12) e Portal do Palestra (atualizado em 19/12) seguem com 'horário a definir'. Só o HBO Max é garantido; Record/CazéTV/TNT dependem da escolha."
-    },
-    {
       "esporte": "rally",
       "categoria": {
         "chave": "rally",
@@ -3140,14 +3052,14 @@
       "id": "rally-2027-dakar-etapa1",
       "titulo": "Dakar: 1ª etapa com Lucas Moraes",
       "inicio": "2027-01-10",
-      "local": "Algarve (Loulé ou Portimão), Portugal",
+      "local": "Portimão, Portugal",
       "pontos": 5,
       "motivos": [
         "brasileiro protagonista",
         "1ª etapa"
       ],
       "por_que_vale": [
-        "1ª etapa do Dakar 2027: Loulé > Loulé com 100 km cronometrados, última em Portugal antes da travessia para o Marrocos (road2rally, 31/10; Atalayar, 30/10).",
+        "1ª etapa do Dakar 2027: Portimão > Portimão com 115 km cronometrados, última em Portugal antes da travessia para o Marrocos (Quotidiano Motori, 22/12).",
         "Lucas Moraes estreia pela Aston Martin (Brazil Journal, 17/11)."
       ],
       "observacao": "Domingo 10/1. Segunda 11/1 é só deslocamento de Loulé a Bouarfa (590 km), sem especial (road2rally). Motonline/Rio Times davam Portimão e 115 km cronometrados."
@@ -3185,7 +3097,7 @@
       ],
       "por_que_vale": [
         "Venceu o gigante de Alta Badia em 20/12 com 0s17 sobre Meillard, 4ª vitória em 5 gigantes da temporada (Agência Brasil); no slalom de 21/12 liderava perto do fim e terminou em 7º após erro (Gazeta Esportiva).",
-        "Lidera a geral da Copa do Mundo com 716 pontos, 192 à frente de Marco Odermatt (TV Sim, 21/12); no gigante tem 480 contra 309 de Loic Meillard (Atleta Pro, 20/12) e no slalom 236 contra 184 de Clément Noël (Sopa Cultural, 21/12)."
+        "Lidera a geral da Copa do Mundo com 796 pontos, 272 à frente de Marco Odermatt, depois da prata no slalom de Madonna di Campiglio em 23/12 (CNN Brasil, 23/12)."
       ],
       "interesses": [
         "lucas-pinheiro-braathen"
@@ -3287,6 +3199,55 @@
         "RSO"
       ],
       "observacao": "LaLiga marcou a 19ª rodada: domingo 10/1, 14h na Espanha."
+    },
+    {
+      "id": "facup-2027-r3-bre-hul",
+      "esporte": "futebol",
+      "competicao": "FA Cup · 3ª fase",
+      "titulo": "Brentford x Hull City",
+      "times": [
+        "Brentford",
+        "Hull City"
+      ],
+      "monogramas": [
+        "BRE",
+        "HUL"
+      ],
+      "inicio": "2027-01-10T11:30:00-03:00",
+      "horario_definido": true,
+      "situacao": "alterado",
+      "inicio_anterior": "2027-01-09T12:00:00-03:00",
+      "local": "Gtech Community Stadium, Londres",
+      "onde_assistir": [
+        {
+          "canal": "Disney+",
+          "tipo": "streaming",
+          "gratis": false,
+          "servico": "espn_disney"
+        },
+        {
+          "canal": "ESPN",
+          "tipo": "tv_fechada",
+          "gratis": false,
+          "servico": "espn_disney"
+        }
+      ],
+      "status_canal": "previsto",
+      "origem_canal": "Edição anterior: a FA Cup 2025/26 passou na ESPN e no Disney+ no Brasil (Goal, 09/01/2026). Transmissora da FA Cup 2026/27 no Brasil não encontrada.",
+      "meu_time": false,
+      "pontos": 4,
+      "motivos": [
+        "os dois na metade de cima",
+        "mata-mata (jogo único)"
+      ],
+      "por_que_vale": [
+        "Duelo de times da Premier: Brentford 6º (25) e Hull 9º (24) (footballwebpages, tabela após a 16ª rodada, 21/12).",
+        "Domingo 10/1, 14h30 no Reino Unido, jogo único da 3ª fase (101 Great Goals, 14/12; Sportschau)."
+      ],
+      "interesses": [
+        "futebol"
+      ],
+      "observacao": "Canal no Brasil ainda sem confirmação."
     },
     {
       "esporte": "futebol",
@@ -3589,64 +3550,6 @@
       "observacao": null
     },
     {
-      "id": "paulista-2027-r02-palmeiras-santos",
-      "esporte": "futebol",
-      "competicao": "Paulistão 2027 · 2ª rodada",
-      "titulo": "Palmeiras x Santos",
-      "times": [
-        "Palmeiras",
-        "Santos"
-      ],
-      "monogramas": [
-        "PAL",
-        "SAN"
-      ],
-      "inicio": "2027-01-13",
-      "horario_definido": false,
-      "situacao": "agendado",
-      "inicio_anterior": null,
-      "local": null,
-      "pontos": 8,
-      "motivos": [
-        "meu time",
-        "clássico"
-      ],
-      "por_que_vale": [
-        "Primeiro clássico do Palmeiras em 2027, com mando palmeirense, três dias depois da estreia (365Scores, tabela da FPF de 25/11)."
-      ],
-      "onde_assistir": [
-        {
-          "canal": "Record",
-          "tipo": "tv_aberta",
-          "gratis": true
-        },
-        {
-          "canal": "CazéTV",
-          "tipo": "youtube",
-          "gratis": true
-        },
-        {
-          "canal": "HBO Max",
-          "tipo": "streaming",
-          "gratis": false,
-          "servico": "hbo_max"
-        },
-        {
-          "canal": "TNT",
-          "tipo": "tv_fechada",
-          "gratis": false
-        }
-      ],
-      "status_canal": "previsto",
-      "origem_canal": "pacote do Paulistão (Rápido no Ar, 27/11): Record e CazéTV com jogos escolhidos, HBO Max com todos, TNT com alguns; a escolha por jogo ainda não saiu",
-      "meu_time": true,
-      "interesses": [
-        "palmeiras",
-        "futebol"
-      ],
-      "observacao": "Data-base quarta 13/1. Conferido em 22/12: a FPF ainda não publicou a tabela detalhada (horário, estádio e emissora por jogo); paulistao2027.com.br (conferido em 3/12) e Portal do Palestra (atualizado em 19/12) seguem com 'horário a definir'. Só o HBO Max é garantido; Record/CazéTV/TNT dependem da escolha."
-    },
-    {
       "esporte": "rally",
       "categoria": {
         "chave": "rally",
@@ -3765,6 +3668,59 @@
         "LEV"
       ],
       "observacao": null
+    },
+    {
+      "id": "paulista-2027-r02-palmeiras-santos",
+      "esporte": "futebol",
+      "competicao": "Paulistão 2027 · 2ª rodada",
+      "titulo": "Palmeiras x Santos",
+      "times": [
+        "Palmeiras",
+        "Santos"
+      ],
+      "monogramas": [
+        "PAL",
+        "SAN"
+      ],
+      "inicio": "2027-01-13T19:30:00-03:00",
+      "horario_definido": true,
+      "situacao": "alterado",
+      "inicio_anterior": "2027-01-13",
+      "local": null,
+      "pontos": 8,
+      "motivos": [
+        "meu time",
+        "clássico"
+      ],
+      "por_que_vale": [
+        "Primeiro clássico do Palmeiras em 2027, com mando palmeirense, quatro dias depois da estreia (tabela da FPF, Tribuna de Jundiaí e CNN Brasil, 22/12)."
+      ],
+      "onde_assistir": [
+        {
+          "canal": "Record",
+          "tipo": "tv_aberta",
+          "gratis": true
+        },
+        {
+          "canal": "CazéTV",
+          "tipo": "youtube",
+          "gratis": true
+        },
+        {
+          "canal": "HBO Max",
+          "tipo": "streaming",
+          "gratis": false,
+          "servico": "hbo_max"
+        }
+      ],
+      "status_canal": "confirmado",
+      "origem_canal": "tabela detalhada da FPF, 22/12 (Tribuna de Jundiaí, com emissoras por jogo): Record, CazéTV e HBO Max",
+      "meu_time": true,
+      "interesses": [
+        "palmeiras",
+        "futebol"
+      ],
+      "observacao": "A FPF publicou a tabela detalhada na tarde de 22/12, depois da última atualização da agenda. Segunda checagem em 24/12."
     },
     {
       "esporte": "rally",
@@ -3999,7 +3955,7 @@
       ],
       "por_que_vale": [
         "O super-G de Val Gardena (18/12) foi cancelado por neve e neblina, sem data de reposição (Ski Racing, 18/12); no único super-G disputado, em Beaver Creek, Lucas não completou a descida (olympics.com/pt).",
-        "Lidera a geral da Copa do Mundo com 716 pontos, 192 à frente de Marco Odermatt (TV Sim, 21/12); no gigante tem 480 contra 309 de Loic Meillard (Atleta Pro, 20/12) e no slalom 236 contra 184 de Clément Noël (Sopa Cultural, 21/12)."
+        "Lidera a geral da Copa do Mundo com 796 pontos, 272 à frente de Marco Odermatt, depois da prata no slalom de Madonna di Campiglio em 23/12 (CNN Brasil, 23/12)."
       ],
       "interesses": [
         "lucas-pinheiro-braathen"
@@ -4313,6 +4269,59 @@
       "observacao": null
     },
     {
+      "id": "paulista-2027-r03-primavera-palmeiras",
+      "esporte": "futebol",
+      "competicao": "Paulistão 2027 · 3ª rodada",
+      "titulo": "Primavera x Palmeiras",
+      "times": [
+        "Primavera",
+        "Palmeiras"
+      ],
+      "monogramas": [
+        "PRI",
+        "PAL"
+      ],
+      "inicio": "2027-01-16T20:30:00-03:00",
+      "horario_definido": true,
+      "situacao": "alterado",
+      "inicio_anterior": "2027-01-17",
+      "local": "Mando do Primavera (Indaiatuba, SP)",
+      "onde_assistir": [
+        {
+          "canal": "Record",
+          "tipo": "tv_aberta",
+          "gratis": true
+        },
+        {
+          "canal": "CazéTV",
+          "tipo": "youtube",
+          "gratis": true
+        },
+        {
+          "canal": "HBO Max",
+          "tipo": "streaming",
+          "gratis": false,
+          "servico": "hbo_max"
+        }
+      ],
+      "status_canal": "confirmado",
+      "origem_canal": "tabela detalhada da FPF, 22/12 (Tribuna de Jundiaí, com emissoras por jogo): Record, CazéTV e HBO Max",
+      "meu_time": true,
+      "pontos": 5,
+      "motivos": [
+        "meu time"
+      ],
+      "por_que_vale": [
+        "Terceiro jogo do Palmeiras em 2027, fora de casa, no sábado 16/1 (tabela da FPF, Tribuna de Jundiaí e CNN Brasil, 22/12).",
+        "No dia seguinte, São Paulo x Corinthians faz o clássico da 3ª rodada (tabela da FPF, 22/12)."
+      ],
+      "interesses": [
+        "palmeiras",
+        "futebol"
+      ],
+      "observacao": "A FPF publicou a tabela detalhada na tarde de 22/12, depois da última atualização da agenda. Segunda checagem em 24/12."
+    },
+    {
       "id": "nfl-2026-wc-0117",
       "esporte": "nfl",
       "competicao": "NFL · playoffs (wild card)",
@@ -4437,7 +4446,7 @@
         "os dois na metade de cima"
       ],
       "por_que_vale": [
-        "Villarreal 6º (27) e Alavés 9º (24) (classificação após a 17ª rodada, laliga.com/FC Barcelona 20/12 + Athletic 2x1 Betis 21/12).",
+        "Villarreal 7º (27) e Alavés 9º (24) (classificação após a 17ª rodada, laliga.com/FC Barcelona 20/12 + Athletic 2x1 Betis 21/12).",
         "LaLiga mantém a rodada no domingo 17/1, sem horário (laliga.com, 21–22/12)."
       ],
       "interesses": [
@@ -4532,64 +4541,6 @@
       "observacao": null
     },
     {
-      "id": "paulista-2027-r03-primavera-palmeiras",
-      "esporte": "futebol",
-      "competicao": "Paulistão 2027 · 3ª rodada",
-      "titulo": "Primavera x Palmeiras",
-      "times": [
-        "Primavera",
-        "Palmeiras"
-      ],
-      "monogramas": [
-        "PRI",
-        "PAL"
-      ],
-      "inicio": "2027-01-17",
-      "horario_definido": false,
-      "situacao": "agendado",
-      "inicio_anterior": null,
-      "local": "Mando do Primavera (Indaiatuba, SP); estádio e horário a definir pela FPF",
-      "onde_assistir": [
-        {
-          "canal": "Record",
-          "tipo": "tv_aberta",
-          "gratis": true
-        },
-        {
-          "canal": "CazéTV",
-          "tipo": "youtube",
-          "gratis": true
-        },
-        {
-          "canal": "HBO Max",
-          "tipo": "streaming",
-          "gratis": false,
-          "servico": "hbo_max"
-        },
-        {
-          "canal": "TNT",
-          "tipo": "tv_fechada",
-          "gratis": false
-        }
-      ],
-      "status_canal": "previsto",
-      "origem_canal": "pacote do Paulistão 2027 (paulistao2027.com.br; Au Varo Maia, 25/11): HBO Max com todos os jogos, Record, CazéTV e TNT com jogos escolhidos; a escolha por jogo ainda não saiu",
-      "meu_time": true,
-      "pontos": 5,
-      "motivos": [
-        "meu time"
-      ],
-      "por_que_vale": [
-        "Terceiro jogo do Palmeiras em 2027, fora de casa, no domingo 17/1 (FPF, tabela de 25/11, via Placar; paulistao2027.com.br).",
-        "No mesmo dia da rodada, São Paulo x Corinthians faz o clássico da 3ª rodada (paulistao2027.com.br)."
-      ],
-      "interesses": [
-        "palmeiras",
-        "futebol"
-      ],
-      "observacao": "Data-base domingo 17/1. Conferido em 22/12: a FPF ainda não publicou a tabela detalhada (horário, estádio e emissora por jogo); paulistao2027.com.br (conferido em 3/12) e Portal do Palestra (atualizado em 19/12) seguem com 'horário a definir'. Só o HBO Max é garantido; Record/CazéTV/TNT dependem da escolha."
-    },
-    {
       "id": "cs2-2027-pgl-bucareste",
       "esporte": "esports",
       "modalidade": "cs2",
@@ -4676,7 +4627,7 @@
       ],
       "por_que_vale": [
         "Venceu o gigante de Alta Badia em 20/12 com 0s17 sobre Meillard, 4ª vitória em 5 gigantes da temporada (Agência Brasil); no slalom de 21/12 liderava perto do fim e terminou em 7º após erro (Gazeta Esportiva).",
-        "Lidera a geral da Copa do Mundo com 716 pontos, 192 à frente de Marco Odermatt (TV Sim, 21/12); no gigante tem 480 contra 309 de Loic Meillard (Atleta Pro, 20/12) e no slalom 236 contra 184 de Clément Noël (Sopa Cultural, 21/12)."
+        "Lidera a geral da Copa do Mundo com 796 pontos, 272 à frente de Marco Odermatt, depois da prata no slalom de Madonna di Campiglio em 23/12 (CNN Brasil, 23/12)."
       ],
       "observacao": "Domingo 17/1: 1ª descida às 10h e 2ª às 13h locais no programa oficial (lauberhorn.ch), 06h e 09h de Brasília. Sorteio de números na véspera às 18h15."
     },
@@ -5251,64 +5202,6 @@
       "observacao": "7pm ET (NBA.com)."
     },
     {
-      "id": "paulista-2027-r04-guarani-palmeiras",
-      "esporte": "futebol",
-      "competicao": "Paulistão 2027 · 4ª rodada",
-      "titulo": "Guarani x Palmeiras",
-      "times": [
-        "Guarani",
-        "Palmeiras"
-      ],
-      "monogramas": [
-        "GUA",
-        "PAL"
-      ],
-      "inicio": "2027-01-20",
-      "horario_definido": false,
-      "situacao": "agendado",
-      "inicio_anterior": null,
-      "local": "Campinas (SP), mando do Guarani; estádio e horário a definir pela FPF",
-      "pontos": 5,
-      "motivos": [
-        "meu time"
-      ],
-      "por_que_vale": [
-        "Quarto jogo do Palmeiras em 2027 e terceiro fora de casa nas quatro primeiras rodadas, na quarta 20/1 (FPF, tabela de 25/11, via Placar; paulistao2027.com.br).",
-        "Na mesma rodada, Santos x São Paulo faz o clássico da 4ª rodada (paulistao2027.com.br)."
-      ],
-      "onde_assistir": [
-        {
-          "canal": "Record",
-          "tipo": "tv_aberta",
-          "gratis": true
-        },
-        {
-          "canal": "CazéTV",
-          "tipo": "youtube",
-          "gratis": true
-        },
-        {
-          "canal": "HBO Max",
-          "tipo": "streaming",
-          "gratis": false,
-          "servico": "hbo_max"
-        },
-        {
-          "canal": "TNT",
-          "tipo": "tv_fechada",
-          "gratis": false
-        }
-      ],
-      "status_canal": "previsto",
-      "origem_canal": "pacote do Paulistão 2027 (paulistao2027.com.br): HBO Max com todos os jogos, Record, CazéTV e TNT com jogos escolhidos; a escolha por jogo ainda não saiu",
-      "meu_time": true,
-      "interesses": [
-        "palmeiras",
-        "futebol"
-      ],
-      "observacao": "Data-base quarta 20/1 (não há data alternativa em 21/1). Conferido em 22/12: a FPF ainda não publicou a tabela detalhada (horário, estádio e emissora por jogo); paulistao2027.com.br (conferido em 3/12) e Portal do Palestra (atualizado em 19/12) seguem com 'horário a definir'. Só o HBO Max é garantido; Record/CazéTV/TNT dependem da escolha."
-    },
-    {
       "esporte": "rally",
       "categoria": {
         "chave": "rally",
@@ -5661,10 +5554,63 @@
         "seleção brasileira"
       ],
       "por_que_vale": [
-        "Os três primeiros do grupo D vão ao grupo II da fase principal, em Colônia, com os classificados do grupo C (Croácia, Espanha, Chile); a 1ª rodada é em 21/1 (Wikipedia, tabela IHF).",
+        "Os três primeiros do grupo D vão ao grupo II da fase principal, em Colônia, com os três classificados do grupo C (Croácia, Espanha, Chile e Turquia disputam); a 1ª rodada é em 21/1 (Wikipedia, tabela IHF).",
         "Adversário depende da posição: 1º do D pega o 2º do C, 2º do D pega o 3º do C, 3º do D pega o 1º do C (Wikipedia)."
       ],
       "observacao": "Só vale se o Brasil terminar entre os três primeiros do grupo D. Horário da fase principal não publicado; demais rodadas em 23 e 25/1 (fora da janela)."
+    },
+    {
+      "id": "paulista-2027-r04-guarani-palmeiras",
+      "esporte": "futebol",
+      "competicao": "Paulistão 2027 · 4ª rodada",
+      "titulo": "Guarani x Palmeiras",
+      "times": [
+        "Guarani",
+        "Palmeiras"
+      ],
+      "monogramas": [
+        "GUA",
+        "PAL"
+      ],
+      "inicio": "2027-01-21T19:30:00-03:00",
+      "horario_definido": true,
+      "situacao": "alterado",
+      "inicio_anterior": "2027-01-20",
+      "local": "Campinas (SP), mando do Guarani",
+      "pontos": 5,
+      "motivos": [
+        "meu time"
+      ],
+      "por_que_vale": [
+        "Quarto jogo do Palmeiras em 2027 e terceiro fora de casa nas quatro primeiras rodadas (tabela da FPF, Tribuna de Jundiaí e CNN Brasil, 22/12).",
+        "Na mesma rodada, Santos x São Paulo faz o clássico da 4ª rodada, em 20/1 (tabela da FPF, 22/12)."
+      ],
+      "onde_assistir": [
+        {
+          "canal": "Record",
+          "tipo": "tv_aberta",
+          "gratis": true
+        },
+        {
+          "canal": "CazéTV",
+          "tipo": "youtube",
+          "gratis": true
+        },
+        {
+          "canal": "HBO Max",
+          "tipo": "streaming",
+          "gratis": false,
+          "servico": "hbo_max"
+        }
+      ],
+      "status_canal": "confirmado",
+      "origem_canal": "tabela detalhada da FPF, 22/12 (Tribuna de Jundiaí, com emissoras por jogo): Record, CazéTV e HBO Max",
+      "meu_time": true,
+      "interesses": [
+        "palmeiras",
+        "futebol"
+      ],
+      "observacao": "A FPF publicou a tabela detalhada na tarde de 22/12, depois da última atualização da agenda. Segunda checagem em 24/12."
     },
     {
       "id": "nba-2027-01-21-phi-bos",

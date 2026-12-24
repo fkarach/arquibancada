@@ -9,6 +9,9 @@ on:
       - "*.md"
       - "scripts/**"
       - ".github/workflows/logos.yml"
+      - ".github/workflows/conferir.yml"
+      - ".github/workflows/apk.yml"
+      - "testes/**"
   workflow_dispatch:
 
 permissions:

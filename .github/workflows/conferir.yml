@@ -1,0 +1,33 @@
+name: Conferir agenda
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "dados/agenda.json"
+      - "dados/seguindo.json"
+      - "dados/times.json"
+      - "scripts/validar.py"
+      - "testes/**"
+      - ".github/workflows/conferir.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  conferir:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Testar o validador
+        run: python -m unittest discover -s testes
+
+      - name: Conferir a agenda publicada
+        run: python scripts/validar.py
