@@ -893,6 +893,16 @@
       "busca": "Guarani",
       "esporte": "futebol",
       "pais": "Brazil"
+    },
+    "Sunderland": {
+      "busca": "Sunderland",
+      "esporte": "futebol",
+      "pais": "England"
+    },
+    "Ferroviária": {
+      "busca": "Ferroviaria",
+      "esporte": "futebol",
+      "pais": "Brazil"
     }
   }
 }
