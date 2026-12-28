@@ -903,6 +903,11 @@
       "busca": "Ferroviaria",
       "esporte": "futebol",
       "pais": "Brazil"
+    },
+    "Galatasaray": {
+      "busca": "Galatasaray",
+      "esporte": "futebol",
+      "pais": "Turkey"
     }
   }
 }
