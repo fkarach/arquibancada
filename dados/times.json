@@ -908,6 +908,21 @@
       "busca": "Galatasaray",
       "esporte": "futebol",
       "pais": "Turkey"
+    },
+    "Atalanta": {
+      "busca": "Atalanta",
+      "esporte": "futebol",
+      "pais": "Italy"
+    },
+    "Augsburg": {
+      "busca": "FC Augsburg",
+      "esporte": "futebol",
+      "pais": "Germany"
+    },
+    "Botafogo-SP": {
+      "busca": "Botafogo SP",
+      "esporte": "futebol",
+      "pais": "Brasil"
     }
   }
 }
