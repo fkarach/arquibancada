@@ -1,12 +1,19 @@
 {
   "versao": 2,
-  "atualizado_em": "2026-12-31T06:40:00-03:00",
-  "proxima_atualizacao": "2027-01-03T06:00:00-03:00",
+  "atualizado_em": "2027-01-01T06:02:51-03:00",
+  "proxima_atualizacao": "2027-01-04T06:00:00-03:00",
   "janela": {
-    "de": "2026-12-31",
-    "ate": "2027-01-30"
+    "de": "2027-01-01",
+    "ate": "2027-01-31"
   },
   "observacoes": [
+    "Atualização de 01/01: janela 01/01 a 31/01/2027. Interesses sem mudança em seguindo.json (15, nenhum silenciado, nenhum novo). Base: atualização completa de 31/12 (menos de 24h antes); esta rodada tirou o que já passou, acrescentou o dia novo (31/1) e repesquisou as pendências.",
+    "Saíram (já disputados em 31/12): Timberwolves x Nuggets e Ravens @ Bengals. Placares não apurados nesta rodada.",
+    "Novos (7), todos em 31/1: Palmeiras x Corinthians (16h, TNT/HBO Max, confirmado pela tabela da FPF em ESPN Brasil e Tribuna de Jundiaí; o Lance! cita Record, voto vencido); Botafogo x Flamengo (18h, Engenhão, TV Globo prevista pela tabela da Ferj); Manchester City x Arsenal (13h30, 1º x 2º); Lyon x Lille (16h45, 4º x 7º); Thunder x Bulls (20h, em Oklahoma City); finais de conferência da NFL (sem horário); Brasil na final/bronze do Mundial de handebol (condicional).",
+    "Horários alterados: nenhum. Adiados: nada novo; Palmeiras x Ferroviária segue adiado (ESPN Brasil e Tribuna, de 22/12, e Lance!, de 25/12, ainda mostram 24/1 sem horário; a notícia de remarcação é posterior, Nosso Palestra 23/12).",
+    "Canais: nenhum novo confirmado nos próximos 7 dias. A grade brasileira dos jogos de domingo 3/1 da NFL (sportv, ESPN/Disney+, ge TV) segue não encontrada: LeiaJá (31/12) e Lance! deram erro ao abrir; theplayoffs.news bloqueado; Omelete e DGABC são da temporada 2025.",
+    "Ficaram fora em 31/1: Bundesliga 19ª de domingo (Union x Leverkusen, Dortmund x Hoffenheim, Köln x Stuttgart) e Serie A 22ª (Milan x Juventus, Napoli x Inter) sem horário verificável nesta rodada (fifplay sem horário, só TBC; fantacalcio com erro); LaLiga 22ª sem horário (Rayo x Real Madrid com 2 pts). Conferir na próxima.",
+    "Pisos: NFL 25–31/1 = 1 evento (finais de conferência, 2 jogos; não há outros jogos na semana). Futebol brasileiro 25–31/1 = 4 (Palmeiras x Fortaleza, São Paulo x Botafogo-SP, Palmeiras x Corinthians, Botafogo x Flamengo), ainda abaixo de 6 porque a 1ª rodada da Série A não tem tabela detalhada. Futebol europeu 25–31/1 = 9. NBA 25–31/1 = 7.",
     "Atualização de 31/12: janela 31/12/2026 a 30/01/2027. Interesses sem mudança em seguindo.json (15, nenhum silenciado, nenhum novo; Rocket League e G3X sem eventos na janela).",
     "Saiu (já disputado): nfl-2026-w16-nyg-det — Lions 17 x 10 Giants (seg 28/12); Giants caem para 8-6-1, seguem líderes da NFC East um jogo à frente dos Commanders (7-7-1), que têm o desempate (FanSided, 29/12).",
     "Novo: Ravens @ Bengals (qui 31/12, 22h15), Thursday Night com sportv e ge TV (YouTube, grátis) confirmados por duas agendas brasileiras; 4 pontos (ge TV + Bengals podem fechar a AFC North).",
@@ -95,6 +102,19 @@
     "Fonte bloqueada: olympics.com/pt (robots) e eventim.de; stuttgart.de sem horário."
   ],
   "fontes": [
+    "https://www.espn.com.br/futebol/paulista/artigo?id=17668662",
+    "https://tribunadejundiai.com.br/mais/esportes/paulistao-2027-fpf-detalha-datas-horarios-e-transmissoes/",
+    "https://abcdoabc.com.br/paulistao-2027-saiba-todas-as-datas-2/",
+    "https://www.lance.com.br/palmeiras/palmeiras-no-paulistao-2027-tabela-datas-horarios-e-onde-assistir.html",
+    "https://diariodorio.com/esporte/2026/12/24/cariocao-2027-veja-datas-e-horarios-dos-jogos-do-botafogo-na-taca-guanabara.html",
+    "https://sportscafe.in/football/live/england/premier-league/mci-vs-ars-7750926/match-details",
+    "https://www.oddscalendar.com/football/england/premier-league/manchester-city-vs-arsenal/1557594",
+    "https://www.livefoot.fr/direct/premier-league-angleterre/match-manchester-city-vs-arsenal-7b5677ca",
+    "https://www.livefoot.fr/direct/ligue-1-france/match-olympique-lyonnais-vs-lille-ea3d00bc",
+    "https://www.oddscalendar.com/football/france/ligue-1/lyon-vs-lille/1552885/predictions",
+    "https://surprisesports.com/scores/nba/bulls-vs-thunder-401910463",
+    "https://www.legz.com.au/nba/matches/6002/chicago-bulls-v-oklahoma-city-thunder",
+    "https://www.fifplay.com/bundesliga-2026-2027-matchday-19/",
     "https://www.foxsports.com/stories/nfl/new-york-giants-vs-detroit-lions-nfl-takeaways-december-28-2026",
     "https://abc7ny.com/post/gibbs-scores-2-tds-helps-lions-hold-17-10-win-giants-set-matchup-bears/20203470/",
     "https://media.nfl.com/news-and-releases/nfl-finalizes-week-17-schedule--broncos-patriots-to-sunday-night",
@@ -175,11 +195,8 @@
     "https://www.livefoot.fr/direct/ligue-1-france/match-monaco-vs-paris-saint-germain-97ecc5a3",
     "https://www.t-online.de/sport/live-ticker/fussball/french-ligue-1/sdc_fm-58298/monaco-paris-sg-french-ligue-1-im-liveticker.html",
     "https://www.fcbarcelona.es/es/noticias/4558958/la-supercopa-de-espana-2027-se-jugara-en-estambul",
-    "https://www.espn.com.br/futebol/paulista/artigo?id=17668662",
     "https://www.oficinadanet.com.br/entretenimento/75124-paulistao-2027-calendario-canais-datas-horarios-onde-assistir",
-    "https://www.lance.com.br/palmeiras/palmeiras-no-paulistao-2027-tabela-datas-horarios-e-onde-assistir.html",
     "https://www.itatiaia.com.br/esportes/futebol/futebol-nacional/futebol-paulista/palmeiras/fpf-detalha-paulistao-veja-datas-e-horarios-dos-jogos-do-palmeiras/",
-    "https://abcdoabc.com.br/paulistao-2027-saiba-todas-as-datas-2/",
     "https://revistaoeste.com/esporte/paulistao-2027-tabela-completa-jogos-datas-regulamento-onde-assistir/",
     "https://boca.com.br/esportes/palmeiras-pode-jogar-fora-de-casa-em-classicos-do-paulistao-2027",
     "https://tribunadejundiai.com.br/mais/esportes/palmeiras-vivera-maratona-entre-janeiro-e-fevereiro-de-2027-veja-o-calendario-atualizado/",
@@ -231,111 +248,6 @@
     "https://www.oliberal.com/esportes/maisesportes/wilson-caju-do-all-star-rodas-e-convocado-para-comandar-selecao-no-mundial-1.1203173"
   ],
   "eventos": [
-    {
-      "id": "nba-2026-12-31-den-min",
-      "esporte": "nba",
-      "competicao": "NBA · temporada regular",
-      "titulo": "Timberwolves x Nuggets",
-      "times": [
-        "Timberwolves",
-        "Nuggets"
-      ],
-      "monogramas": [
-        "MIN",
-        "DEN"
-      ],
-      "inicio": "2026-12-31T18:00:00-03:00",
-      "horario_definido": true,
-      "situacao": "agendado",
-      "inicio_anterior": null,
-      "local": "Minneapolis (Target Center)",
-      "onde_assistir": [
-        {
-          "canal": "Prime Video",
-          "tipo": "streaming",
-          "gratis": false,
-          "servico": "prime_video"
-        },
-        {
-          "canal": "NBA League Pass",
-          "tipo": "streaming",
-          "gratis": false,
-          "servico": "league_pass"
-        }
-      ],
-      "status_canal": "confirmado",
-      "origem_canal": "Hoop78 (30/12: 'No Brasil, a transmissão é do Prime Video', 18h) e guia diário do Hoops Brasil (atualizado 29/12); consta no calendário do Prime apurado pelo Hoops Brasil (01/10). League Pass tem todos",
-      "meu_time": false,
-      "pontos": 4,
-      "motivos": [
-        "dois times da metade de cima",
-        "no seu Prime (confirmado)"
-      ],
-      "por_que_vale": [
-        "Timberwolves 4º (22-12) e Nuggets 7º (18-13) do Oeste (ESPN, 30/12).",
-        "Jogo de véspera de Ano-Novo, 4pm ET (Hoops Nightly, Basketball Reference)."
-      ],
-      "interesses": [
-        "nba"
-      ],
-      "observacao": "Nuggets (7º, 18-13) estão meio jogo à frente do Thunder (8º, 19-14) no aproveitamento. A página do Prime Video mostra 15:00 EST, em conflito com 4pm ET das demais fontes; mantido 18h de Brasília (Hoop78, Hoops Brasil, Basketball Reference)."
-    },
-    {
-      "id": "nfl-2026-w17-bal-cin",
-      "competicao": "NFL · Thursday Night",
-      "titulo": "Ravens @ Bengals",
-      "times": [
-        "Ravens",
-        "Bengals"
-      ],
-      "inicio": "2026-12-31T22:15:00-03:00",
-      "horario_definido": true,
-      "local": "Cincinnati (Paycor Stadium)",
-      "pontos": 4,
-      "motivos": [
-        "passa no ge TV (YouTube, grátis)",
-        "clássico de divisão",
-        "Bengals podem garantir a AFC North"
-      ],
-      "por_que_vale": [
-        "Bengals (10-5), 4º da AFC, garantem o título da AFC North com uma vitória; os Ravens (5-9-1) estão eliminados (Goal EUA, 30/12).",
-        "Os Bengals venceram o primeiro duelo por 35 a 13 na semana 7."
-      ],
-      "esporte": "nfl",
-      "situacao": "agendado",
-      "inicio_anterior": null,
-      "onde_assistir": [
-        {
-          "canal": "ge TV (YouTube)",
-          "tipo": "youtube",
-          "gratis": true,
-          "servico": "youtube"
-        },
-        {
-          "canal": "sportv",
-          "tipo": "tv_fechada",
-          "gratis": false,
-          "servico": "globoplay"
-        },
-        {
-          "canal": "NFL Game Pass (DAZN)",
-          "tipo": "streaming",
-          "gratis": false,
-          "servico": "nfl_game_pass"
-        }
-      ],
-      "status_canal": "confirmado",
-      "origem_canal": "Antenados na TV & Streaming (agenda de 31/12): Bengals x Ravens 22h15 no sportv e na ge tv (YouTube); segunda checagem: GF Esporte (programação de 31/12) cita o mesmo jogo, 22h15, sportv e ge tv; Game Pass tem todos",
-      "interesses": [
-        "nfl"
-      ],
-      "meu_time": false,
-      "observacao": "Quinta 31/12 (réveillon), 20h15 ET (22h15 de Brasília), Prime Video nos EUA (NFL Media).",
-      "monogramas": [
-        "BAL",
-        "CIN"
-      ]
-    },
     {
       "id": "nba-2027-01-01-sas-was",
       "esporte": "nba",
@@ -7432,6 +7344,320 @@
         "mma"
       ],
       "observacao": "Data confirmada pelo UFC.com: sábado 30/1, Scotiabank Arena. Algumas listagens (AgentMMA, 7 e 13/12) dão 31/1, por causa do fuso; o card principal começa às 22h de 30/1 em Brasília. Também no card: o brasileiro José Montanha (peso pesado, contra Tanner Boser)."
+    },
+    {
+      "situacao": "agendado",
+      "inicio_anterior": null,
+      "horario_definido": false,
+      "meu_time": false,
+      "observacao": "Confrontos e horários só saem depois da rodada divisional (24/1). Evento genérico; se os Giants chegarem, o jogo deles entra como evento próprio.",
+      "id": "nfl-2026-conf-0131",
+      "esporte": "nfl",
+      "competicao": "NFL · playoffs (finais de conferência)",
+      "titulo": "Finais de conferência da NFL",
+      "times": [],
+      "monogramas": [
+        "NFL"
+      ],
+      "inicio": "2027-01-31",
+      "local": "a definir",
+      "onde_assistir": [
+        {
+          "canal": "sportv",
+          "tipo": "tv_fechada",
+          "gratis": false,
+          "servico": "globoplay"
+        },
+        {
+          "canal": "ESPN / Disney+",
+          "tipo": "tv_fechada",
+          "gratis": false,
+          "servico": "espn_disney"
+        },
+        {
+          "canal": "NFL Game Pass (DAZN)",
+          "tipo": "streaming",
+          "gratis": false,
+          "servico": "nfl_game_pass"
+        }
+      ],
+      "status_canal": "previsto",
+      "origem_canal": "pacote 2026/27: sportv e ESPN/Disney+ dividem os jogos de playoff e o ge TV (YouTube, grátis) tem 3 (MKT Esportivo, 9/9); divisão por jogo não divulgada; Game Pass tem todos",
+      "pontos": 4,
+      "motivos": [
+        "mata-mata",
+        "vaga no Super Bowl"
+      ],
+      "por_que_vale": [
+        "As finais da AFC e da NFC, que decidem quem vai ao Super Bowl, são no domingo 31/1/2027 (calendário dos playoffs 2026-27)."
+      ],
+      "interesses": [
+        "nfl"
+      ]
+    },
+    {
+      "esporte": "handebol",
+      "categoria": {
+        "chave": "handebol",
+        "sigla": "HAND",
+        "rotulo": "Handebol"
+      },
+      "competicao": "Mundial de Handebol masculino 2027 · final e bronze",
+      "horario_definido": false,
+      "situacao": "agendado",
+      "inicio_anterior": null,
+      "local": "Lanxess Arena, Colônia, Alemanha",
+      "onde_assistir": [],
+      "status_canal": "desconhecido",
+      "origem_canal": "nenhuma emissora brasileira anunciou os direitos de 2027 até 31/12 (Atleta Pro, 17/12; convocação na Olimpíada Todo Dia, 27/12, sem transmissão); em 2025 a seleção passou na CazéTV (YouTube; Olimpíada Todo Dia, 10/1/2025) e no SporTV, mas eram direitos daquela edição",
+      "meu_time": true,
+      "interesses": [
+        "brasil-grandes-eventos"
+      ],
+      "id": "handebol-2027-mundial-bra-final",
+      "titulo": "Brasil na final ou na disputa do bronze do Mundial de handebol",
+      "monogramas": [
+        "BRA"
+      ],
+      "inicio": "2027-01-31",
+      "pontos": 5,
+      "motivos": [
+        "Mundial",
+        "seleção brasileira"
+      ],
+      "por_que_vale": [
+        "A final e a disputa do 3º lugar são em 31/1 na Lanxess Arena, em Colônia (chave do Mundial, Wikipedia, conferido 31/12).",
+        "Em 2025 o Brasil fez a melhor campanha da história no Mundial, 7º lugar (O Povo, 2/2/2025)."
+      ],
+      "observacao": "Só vale se o Brasil chegar à semifinal (29/1). Horários não publicados. Sai na próxima rodada se o Brasil não chegar às quartas.",
+      "times": []
+    },
+    {
+      "situacao": "agendado",
+      "inicio_anterior": null,
+      "horario_definido": true,
+      "meu_time": false,
+      "observacao": "Rotowire mostra 4:30 PM ET, em conflito com as demais; mantido 16h30 GMT (13h30 de Brasília), que três fontes dão.",
+      "id": "pl-2027-r23-mci-ars",
+      "esporte": "futebol",
+      "competicao": "Premier League · 23ª rodada",
+      "titulo": "Manchester City x Arsenal",
+      "times": [
+        "Manchester City",
+        "Arsenal"
+      ],
+      "monogramas": [
+        "MCI",
+        "ARS"
+      ],
+      "inicio": "2027-01-31T13:30:00-03:00",
+      "local": "Etihad Stadium, Manchester",
+      "onde_assistir": [
+        {
+          "canal": "Disney+",
+          "tipo": "streaming",
+          "gratis": false,
+          "servico": "espn_disney"
+        },
+        {
+          "canal": "ESPN",
+          "tipo": "tv_fechada",
+          "gratis": false,
+          "servico": "espn_disney"
+        }
+      ],
+      "status_canal": "previsto",
+      "origem_canal": "Pacote 2026/27: Disney+ tem os 380 jogos; ESPN exibe jogos escolhidos por rodada; CazéTV exibe 1 jogo por rodada grátis (sublicença da ESPN). Escolha desta rodada não divulgada até 01/01",
+      "pontos": 6,
+      "motivos": [
+        "1º x 2º da Premier",
+        "topo de tabela sempre entra",
+        "briga direta pelo título"
+      ],
+      "por_que_vale": [
+        "Arsenal lidera com 41 pontos e City é 2º com 35 (tabela após a 18ª rodada, footballwebpages, 30/12).",
+        "Domingo 31/1, 16h30 no Reino Unido (SportsCafe; 17h30 CET em OddsCalendar e LiveFoot)."
+      ],
+      "interesses": [
+        "futebol"
+      ]
+    },
+    {
+      "situacao": "agendado",
+      "inicio_anterior": null,
+      "horario_definido": true,
+      "meu_time": true,
+      "observacao": "Sem TV aberta: TNT e HBO Max segundo ESPN Brasil, Tribuna de Jundiaí e ABC do ABC. O Lance! (25/12) cita Record e HBO Max; mantidas as três fontes que concordam. A FPF pode mudar datas e horários.",
+      "id": "paulista-2027-r06-palmeiras-corinthians",
+      "esporte": "futebol",
+      "competicao": "Paulistão 2027 · 6ª rodada",
+      "titulo": "Palmeiras x Corinthians",
+      "times": [
+        "Palmeiras",
+        "Corinthians"
+      ],
+      "monogramas": [
+        "PAL",
+        "COR"
+      ],
+      "inicio": "2027-01-31T16:00:00-03:00",
+      "local": "Mando do Palmeiras (estádio não divulgado)",
+      "onde_assistir": [
+        {
+          "canal": "TNT",
+          "tipo": "tv_fechada",
+          "gratis": false
+        },
+        {
+          "canal": "HBO Max",
+          "tipo": "streaming",
+          "gratis": false,
+          "servico": "hbo_max"
+        }
+      ],
+      "status_canal": "confirmado",
+      "origem_canal": "tabela detalhada da FPF com emissoras por jogo: TNT e HBO Max (ESPN Brasil, 22/12; Tribuna de Jundiaí, 22/12; ABC do ABC, 22/12)",
+      "pontos": 7,
+      "motivos": [
+        "meu time",
+        "clássico (Derby)"
+      ],
+      "por_que_vale": [
+        "Derby paulista no domingo 31/1, às 16h, pela 6ª rodada do Paulistão (tabela da FPF, ESPN Brasil, 22/12).",
+        "Uma semana depois da Supercopa Rei contra o Flamengo (24/1) e dias depois da estreia no Brasileirão (Palmeiras x Fortaleza, 27/1)."
+      ],
+      "interesses": [
+        "palmeiras",
+        "futebol"
+      ]
+    },
+    {
+      "situacao": "agendado",
+      "inicio_anterior": null,
+      "horario_definido": true,
+      "meu_time": false,
+      "observacao": null,
+      "id": "ligue1-2027-r18-lyo-lil",
+      "esporte": "futebol",
+      "competicao": "Ligue 1 · 18ª rodada",
+      "titulo": "Lyon x Lille",
+      "times": [
+        "Lyon",
+        "Lille"
+      ],
+      "monogramas": [
+        "LYO",
+        "LIL"
+      ],
+      "inicio": "2027-01-31T16:45:00-03:00",
+      "local": "Groupama Stadium, Lyon",
+      "onde_assistir": [
+        {
+          "canal": "CazéTV (YouTube)",
+          "tipo": "youtube",
+          "gratis": true,
+          "servico": "cazetv"
+        }
+      ],
+      "status_canal": "previsto",
+      "origem_canal": "Pacote 2026/27: CazéTV exibe a Ligue 1 no YouTube e o Xsports escolhe 3 jogos por rodada na TV aberta; canal de cada jogo só é certo perto da data",
+      "pontos": 4,
+      "motivos": [
+        "dá pra ver (YouTube, previsto)",
+        "os dois na metade de cima"
+      ],
+      "por_que_vale": [
+        "Lyon é 4º e Lille 7º da Ligue 1 (LiveFoot e Fox Sports, prévia do jogo).",
+        "Domingo 31/1, 20h45 na França (OddsCalendar: 20:45 CET; LiveFoot)."
+      ],
+      "interesses": [
+        "futebol"
+      ]
+    },
+    {
+      "situacao": "agendado",
+      "inicio_anterior": null,
+      "horario_definido": true,
+      "meu_time": false,
+      "observacao": null,
+      "id": "carioca-2027-r05-botafogo-flamengo",
+      "esporte": "futebol",
+      "competicao": "Carioca 2027 · Taça Guanabara, 5ª rodada",
+      "titulo": "Botafogo x Flamengo",
+      "times": [
+        "Botafogo",
+        "Flamengo"
+      ],
+      "monogramas": [
+        "BOT",
+        "FLA"
+      ],
+      "inicio": "2027-01-31T18:00:00-03:00",
+      "local": "Engenhão (Estádio Nilton Santos), Rio de Janeiro (RJ)",
+      "onde_assistir": [
+        {
+          "canal": "TV Globo",
+          "tipo": "tv_aberta",
+          "gratis": true
+        }
+      ],
+      "status_canal": "previsto",
+      "origem_canal": "tabela da Ferj com emissoras por jogo, apurada na atualização de 31/12 (Flashscore 23/12; Portal Mídia Esporte 24/12): TV Globo. Não relida nesta rodada; Diário do Rio (24/12) confirma data, hora e local, sem canal",
+      "pontos": 4,
+      "motivos": [
+        "clássico",
+        "TV aberta prevista (TV Globo)"
+      ],
+      "por_que_vale": [
+        "Clássico Botafogo x Flamengo no domingo 31/1, 18h, no Engenhão (Diário do Rio, 24/12, tabela da Ferj).",
+        "É um dos clássicos da fase de grupos escalados para a TV Globo pela Ferj."
+      ],
+      "interesses": [
+        "futebol"
+      ]
+    },
+    {
+      "situacao": "agendado",
+      "inicio_anterior": null,
+      "horario_definido": true,
+      "meu_time": true,
+      "observacao": null,
+      "id": "nba-2027-01-31-chi-okc",
+      "esporte": "nba",
+      "competicao": "NBA · temporada regular",
+      "titulo": "Thunder x Bulls",
+      "times": [
+        "Thunder",
+        "Bulls"
+      ],
+      "monogramas": [
+        "OKC",
+        "CHI"
+      ],
+      "inicio": "2027-01-31T20:00:00-03:00",
+      "local": "Oklahoma City (Paycom Center)",
+      "onde_assistir": [
+        {
+          "canal": "NBA League Pass",
+          "tipo": "streaming",
+          "gratis": false,
+          "servico": "league_pass"
+        }
+      ],
+      "status_canal": "previsto",
+      "origem_canal": "regra de pacote: League Pass tem todos; Prime Video e ESPN Brasil não publicaram lista própria de janeiro até 01/01",
+      "pontos": 6,
+      "motivos": [
+        "meu time"
+      ],
+      "por_que_vale": [
+        "Domingo 31/1, 6pm ET (20h de Brasília), em Oklahoma City (Surprise Sports; Legz).",
+        "Thunder eram 8º do Oeste (19-14) e Bulls 12º do Leste (13-20) (ESPN, 30/12)."
+      ],
+      "interesses": [
+        "chicago-bulls",
+        "nba"
+      ]
     }
   ]
 }
